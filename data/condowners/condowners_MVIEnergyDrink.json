@@ -1,0 +1,49 @@
+[
+    {
+        "strName":  "ItmMVIEnergyDrink",
+        "strNameShort":  "能量饮料",
+        "strItemDef":  "ItmMVIEnergyDrink",
+        "strNameFriendly":  "“铅酸” 能量饮料",
+        "strDesc":  "富含牛磺酸、维生素B、咖啡因的能量饮料，以在太空中坚持使用金属易拉罐包装闻名\n在提供咖啡因效果的同时可补充水分\n\n“身体电量告急时，喝点铅酸，重新充电”\n“不含真正的铅酸电池溶液，不可用于替代真正的铅酸电池”",
+        "strType":  "Item",
+        "strLoot":  null,
+        "nStackLimit":  5,
+        "aInteractions":  [
+                              "SeekDrink",
+                              "SeekDrinkGluttonously",
+                              "SeekDrinkHydratorNotThirstyPlayer",
+                              "DropItem",
+                              "DropItemStack",
+                              "PickupItem",
+                              "PickupItemStack"
+                          ],
+        "aStartingConds":  [
+                               "IsMVIEnergyDrink=1.0x1",
+                               "IsBrown=1.0x1",
+                               "IsCaffeine=1.0x1",
+                               "IsDrug=1.0x1",
+                               "IsFireproof=1.0x1",
+                               "IsHydrator=1.0x1",
+                               "IsLiquid=1.0x1.0",
+                               "IsWet=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "IsPocketable=1.0x1.0",
+                               "StatBasePrice=1.0x31.0",
+                               "StatMass=1.0x0.25",
+                               "StatDamageMax=1.0x1",
+                               "IsCategoryLuxuryGoods=1.0x1",
+                               "IsAutoSlotWoundForbid=1.0x1"
+                           ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTDefaultDestroy,StatDamageMax,1.0"
+                            ],
+        "mapSlotEffects":  [
+                               "heldL",
+                               "HeldItmMVIEnergyDrinkL",
+                               "heldR",
+                               "HeldItmMVIEnergyDrinkR"
+                           ],
+        "strPortraitImg":  "ItmMVIEnergyDrink",
+        "jsonPI":  null
+    }
+]

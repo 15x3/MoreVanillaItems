@@ -1,0 +1,34 @@
+[
+  {
+    "strName": "ACTMVICryoTank01Dmg",
+    "aCOs": [
+      "MSMVICryoTank01Dmg=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ACTMVICryoTank01LooseDmg",
+    "aCOs": [
+      "MSMVICryoTank01LooseDmg=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ItmMVICryoTank01Dmg",
+    "aCOs": [
+      "ItmMVICryoTank01Dmg=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVICryoTank01DmgLoose",
+    "aCOs": [
+      "ItmMVICryoTank01DmgLoose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  }
+]

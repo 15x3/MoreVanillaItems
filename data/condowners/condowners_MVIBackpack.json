@@ -1,0 +1,72 @@
+[
+    {
+        "strName":  "ItmMVIBackpack01",
+        "strNameShort":  "远征背包",
+        "strItemDef":  "ItmMVIBackpack01",
+        "strNameFriendly":  "远征背包",
+        "strDesc":  "超大容量的远征级背包，主舱为 5×5 格，另附 4 个侧袋。深空拾荒者需要的一切都装得下，还有富余。",
+        "strType":  "Item",
+        "strLoot":  "ItmPocketsPouchSmx4",
+        "strContainerCT":  "TIsFitContainerBackpack",
+        "nContainerHeight":  5,
+        "nContainerWidth":  5,
+        "aInteractions":  [
+                              "Inventory",
+                              "EquipItem",
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsMVI=1.0x1",
+                               "IsBurnable=1.0x1.0",
+                               "IsContainer=1.0x1",
+                               "IsCushion=1.0x1.0",
+                               "IsBackpack=1.0x1.0",
+                               "IsFlexible=1.0x1.0",
+                               "IsSheet=1.0x1.0",
+                               "IsTempInsulator=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "StatMass=1.0x2.8",
+                               "StatBasePrice=1.0x380.0",
+                               "StatDamageMax=1.0x4",
+                               "StatDismantleProgressMax=1.0x55",
+                               "IsCategoryTextiles=1.0x1.0"
+                           ],
+        "mapCondTolerance":  [],
+        "mapPoints":  [],
+        "aSlotsWeHave":  [
+                              "pocket_pouchSm01",
+                              "pocket_pouchSm02",
+                              "pocket_pouchSm03",
+                              "pocket_pouchSm04"
+                          ],
+        "dictSlotsLayout":  {
+                                "self":  { "x": 5.0, "y": 0.0, "z": 0.0 },
+                                "pocket_pouchSm01":  { "x": 0.0, "y": -68.0, "z": 0.0 },
+                                "pocket_pouchSm02":  { "x": 20.0, "y": -68.0, "z": 0.0 },
+                                "pocket_pouchSm03":  { "x": 40.0, "y": -68.0, "z": 0.0 },
+                                "pocket_pouchSm04":  { "x": 60.0, "y": -68.0, "z": 0.0 }
+                            },
+        "mapChargeProfiles":  [
+                                  "Melee",
+                                  "MeleeAttackDefault"
+                              ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTClothesDestroy,StatDamageMax,1.0"
+                            ],
+        "mapGUIPropMaps":  null,
+        "strPortraitImg":  "ItmMVIBackpack01",
+        "strAudioEmitter":  "ItmBackpackSound",
+        "mapSlotEffects":  [
+                               "back",
+                               "BackpackMVIFull",
+                               "heldL",
+                               "HeldBackpackMVIL",
+                               "heldR",
+                               "HeldBackpackMVIR",
+                               "drag",
+                               "BackpackMVIFull"
+                           ],
+        "jsonPI":  null
+    }
+]

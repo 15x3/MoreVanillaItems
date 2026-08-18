@@ -1,0 +1,29 @@
+[
+    {
+        "strName":  "TIsMVILamp01Off",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVILamp01",
+                      "IsOff"
+                  ],
+        "aForbids":  [],
+        "aTriggers":  [],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVILamp01On",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVILamp01"
+                  ],
+        "aForbids":  [
+                         "IsOff"
+                     ],
+        "aTriggers":  [],
+        "bAND":  true
+    }
+]

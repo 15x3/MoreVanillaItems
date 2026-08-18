@@ -1,0 +1,158 @@
+[
+  {
+    "strName": "MVICryoTank01DmgRepair",
+    "strActionCO": "ItmMVICryoTank01Dmg",
+    "strActionGroup": "Work",
+    "strTooltip": "Repairs the Cryo Storage Tank to a functional state.",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsMVICryoTank01InstalledDmg",
+    "aInputs": [
+      "TIsScrapSteel=1.0x2"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolWelding"
+    ],
+    "aLootCOs": [
+      "ItmMVICryoTank01"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressHVAC",
+    "strAllowLootCTsThem": "CONDRepairProgressx5",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolWelding",
+    "strCTThemMultCondUs": "StatInstallRateHVAC"
+  },
+  {
+    "strName": "MVICryoTank01DmgLooseRepair",
+    "strActionCO": "ItmMVICryoTank01DmgLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Repairs the loose Cryo Storage Tank to a functional state.",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsMVICryoTank01UninstalledDmgNotInContainer",
+    "aInputs": [
+      "TIsScrapSteel=1.0x2"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolWelding"
+    ],
+    "aLootCOs": [
+      "ItmMVICryoTank01Loose"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressHVAC",
+    "strAllowLootCTsThem": "CONDRepairProgressx5",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolWelding",
+    "strCTThemMultCondUs": "StatInstallRateHVAC"
+  },
+  {
+    "strName": "MVICooker01DmgRepair",
+    "strActionCO": "ItmMVICooker01Dmg",
+    "strActionGroup": "Work",
+    "strTooltip": "Repairs the MVI Cooker to a functional state.",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsRepairableNotContained",
+    "aInputs": [
+      "TIsScrapSteel=1.0x2"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolWelding"
+    ],
+    "aLootCOs": [
+      "ItmMVICooker01"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDRepairProgressx5",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolWelding",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "MVICooker01DmgLooseRepair",
+    "strActionCO": "ItmMVICooker01DmgLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Repairs the loose MVI Cooker to a functional state.",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsRepairableNotContained",
+    "aInputs": [
+      "TIsScrapSteel=1.0x2"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolWelding"
+    ],
+    "aLootCOs": [
+      "ItmMVICooker01Loose"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDRepairProgressx5",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolWelding",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "MVICoffeeMachine01DmgRepair",
+    "strActionCO": "ItmMVICoffeeMachine01Dmg",
+    "strActionGroup": "Work",
+    "strTooltip": "Repairs the MVI Coffee Machine to a functional state.",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsRepairableNotContained",
+    "aInputs": [
+      "TIsScrapSteel=1.0x2"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolWelding"
+    ],
+    "aLootCOs": [
+      "ItmMVICoffeeMachine01"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDRepairProgressx5",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolWelding",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "MVICoffeeMachine01DmgLooseRepair",
+    "strActionCO": "ItmMVICoffeeMachine01DmgLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "Repairs the loose MVI Coffee Machine to a functional state.",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsRepairableNotContained",
+    "aInputs": [
+      "TIsScrapSteel=1.0x2"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolWelding"
+    ],
+    "aLootCOs": [
+      "ItmMVICoffeeMachine01Loose"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDRepairProgressx5",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolWelding",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  }
+]

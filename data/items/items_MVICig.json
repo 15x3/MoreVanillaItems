@@ -1,0 +1,71 @@
+[
+    {
+        "strName":  "ItmMVICig01",
+        "strImg":  "ItmMVICig01",
+        "strImgNorm":  "ItmCigarettesn",
+        "strImgDamaged":  "",
+        "strDmgColor":  "DamageTintDefault",
+        "fZScale":  0.02,
+        "nCols":  1,
+        "aSocketAdds":  [
+                            "TILItemAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank", "Blank", "Blank",
+                               "Blank", "TILItemForbids", "Blank",
+                               "Blank", "Blank", "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank"
+                        ]
+    },
+    {
+        "strName":  "ItmMVICig01Lit",
+        "strImg":  "ItmMVICig01Lit",
+        "strImgNorm":  "ItmCigarettesLitn",
+        "strImgDamaged":  "",
+        "strDmgColor":  "DamageTintDefault",
+        "fZScale":  0.02,
+        "nCols":  1,
+        "aLights":  [
+                        "MVICigEmber"
+                    ],
+        "aSocketAdds":  [
+                            "TILItemAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank", "Blank", "Blank",
+                               "Blank", "TILItemForbids", "Blank",
+                               "Blank", "Blank", "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank"
+                        ]
+    },
+    {
+        "strName":  "ItmMVICigBox01",
+        "strImg":  "ItmMVICigBox01",
+        "strImgNorm":  "ItmCigaretteBoxn",
+        "strImgDamaged":  "",
+        "strDmgColor":  "DamageTintDefault",
+        "fZScale":  0.02,
+        "nCols":  1,
+        "aSocketAdds":  [
+                            "TILItemAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank", "Blank", "Blank",
+                               "Blank", "TILItemForbids", "Blank",
+                               "Blank", "Blank", "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank"
+                        ]
+    }
+]

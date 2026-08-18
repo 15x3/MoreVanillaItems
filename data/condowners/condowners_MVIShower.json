@@ -1,0 +1,83 @@
+[
+    {
+        "strName":  "ItmMVIShower01",
+        "strNameShort":  "淋浴设备",
+        "strItemDef":  "ItmMVIShower01",
+        "strNameFriendly":  "自循环 “淋浴” 设备",
+        "strDesc":  "一种可以安装在太空船上的单人淋浴设备，不需要水源，通过使用超声波机来清洁皮肤\n\n超声波机不可插入体内，自循环公司不对将超声波机插入体内使用造成的意外内伤负责",
+        "strType":  "Item",
+        "strLoot":  null,
+        "aInteractions":  [
+                              "ACTShowerMVI"
+                          ],
+        "aStartingConds":  [
+                               "IsMVIShower01=1.0x1",
+                               "IsHiddenInv=1.0x1",
+                               "IsInstalled=1.0x1",
+                               "IsMVI=1.0x1",
+                               "IsSalvageValueHigh=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "IsRigid=1.0x1",
+                               "StatBasePrice=1.0x9500.0",
+                               "StatDismantleProgressMax=1.0x300",
+                               "StatInstallProgressMax=1.0x600",
+                               "StatUninstallProgressMax=1.0x600",
+                               "StatMass=1.0x60.0",
+                               "StatDamageMax=1.0x20",
+                               "IsMechanical=1.0x1",
+                               "IsCategoryFurniture=1.0x1"
+                           ],
+        "mapCondTolerance":  [],
+        "mapPoints":  [
+                          "use,0,-16"
+                      ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTMechDestroy,StatDamageMax,1.0"
+                            ],
+        "mapGUIPropMaps":  [],
+        "strPortraitImg":  "ItmMVIShower01",
+        "jsonPI":  null
+    },
+    {
+        "strName":  "ItmMVIShower01Loose",
+        "strNameShort":  "淋浴设备",
+        "strItemDef":  "ItmMVIShower01Loose",
+        "strNameFriendly":  "自循环 “淋浴” 设备",
+        "strDesc":  "一种可以安装在太空船上的单人淋浴设备，不需要水源，通过使用超声波机来清洁皮肤\n\n超声波机不可插入体内，自循环公司不对将超声波机插入体内使用造成的意外内伤负责",
+        "strType":  "Item",
+        "strLoot":  null,
+        "aInteractions":  [
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsMVIShower01=1.0x1",
+                               "IsMVI=1.0x1",
+                               "IsSalvageValueHigh=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "IsRigid=1.0x1",
+                               "IsCumbersome=1.0x1.0",
+                               "IsOversized=1.0x1.0",
+                               "StatBasePrice=1.0x950.0",
+                               "StatDismantleProgressMax=1.0x300",
+                               "StatInstallProgressMax=1.0x600",
+                               "StatUninstallProgressMax=1.0x600",
+                               "StatMass=1.0x60.0",
+                               "StatDamageMax=1.0x20",
+                               "IsMechanical=1.0x1",
+                               "IsCategoryFurniture=1.0x1"
+                           ],
+        "mapPoints":  [
+                          "use,0,-16"
+                      ],
+        "mapSlotEffects":  [
+                               "drag",
+                               "Blank"
+                           ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTMechDestroy,StatDamageMax,1.0"
+                            ],
+        "strPortraitImg":  "ItmMVIShower01Loose",
+        "jsonPI":  null
+    }
+]

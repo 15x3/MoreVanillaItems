@@ -1,0 +1,17 @@
+[
+  {
+    "strName": "MVIVentSignal",
+    "dictGUIPropMap": [
+      "strGUIPrefab", "GUIAirPump",
+      "strFriendlyName", "MVI Signal Vent",
+      "strGUIPrefabRight", null,
+      "strGUIPrefabLeft", null,
+      "strGUIPrefabUp", null,
+      "strGUIPrefabDown", null,
+      "strTitle", "Unscrew for Pressure Sensor Input Signal",
+      "strValidCOTrigger01", "TIsAlarm2",
+      "strCondMonitor01", "IsReadyPumpAir",
+      "strInput01", ""
+    ]
+  }
+]

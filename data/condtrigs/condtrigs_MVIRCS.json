@@ -1,0 +1,75 @@
+[
+    {
+        "strName":  "TIsMVIRCS01Uninstalled",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVIRCS01"
+                  ],
+        "aForbids":  [
+                         "IsInstalled",
+                         "IsDamaged"
+                     ],
+        "aTriggers":  [],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVIRCS01UninstalledDmg",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVIRCS01",
+                      "IsDamaged"
+                  ],
+        "aForbids":  [
+                         "IsInstalled"
+                     ],
+        "aTriggers":  [],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVIRCS01Installed",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVIRCS01",
+                      "IsInstalled"
+                  ],
+        "aForbids":  [
+                         "IsOff"
+                     ],
+        "aTriggers":  [],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVIRCS01InstalledOff",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVIRCS01",
+                      "IsInstalled",
+                      "IsOff"
+                  ],
+        "aForbids":  [],
+        "aTriggers":  [],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVIRCS01InstalledDmg",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVIRCS01",
+                      "IsInstalled",
+                      "IsDamaged"
+                  ],
+        "aForbids":  [],
+        "aTriggers":  [],
+        "bAND":  true
+    }
+]

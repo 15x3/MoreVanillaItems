@@ -1,0 +1,345 @@
+[
+    {
+        "strName":  "ItmMVICryoTank01",
+        "strImg":  "ItmMVICryoTank01",
+        "strImgNorm":  "ItmMVICryoTank01n",
+        "strImgDamaged":  "ItmMVICryoTank01Dmg",
+        "strDmgColor":  "DamageTintNone",
+        "fZScale":  0.5,
+        "nCols":  1,
+        "aSocketAdds":  [
+                            "TILFixtureAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "TILObstruction",
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "TILFloor",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank"
+                        ]
+    },
+    {
+        "strName":  "ItmMVICryoTank01Loose",
+        "strImg":  "ItmMVICryoTank01Loose",
+        "strImgNorm":  "ItmMVICryoTank01n",
+        "strImgDamaged":  "ItmMVICryoTank01DmgLoose",
+        "strDmgColor":  "DamageTintNone",
+        "fZScale":  0.5,
+        "nCols":  1,
+        "aSocketAdds":  [
+                            "TILItemAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "TILItemForbids",
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank"
+                        ]
+    },
+    {
+        "strName":  "ItmMVICryoTank01Dmg",
+        "strImg":  "ItmMVICryoTank01Dmg",
+        "strImgNorm":  "ItmMVICryoTank01n",
+        "strImgDamaged":  "",
+        "strDmgColor":  "DamageTintDarkGrey",
+        "fZScale":  0.5,
+        "nCols":  1,
+        "aSocketAdds":  [
+                            "TILFixtureAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "TILObstruction",
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "TILFloor",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank"
+                        ]
+    },
+    {
+        "strName":  "ItmMVICryoTank01DmgLoose",
+        "strImg":  "ItmMVICryoTank01DmgLoose",
+        "strImgNorm":  "ItmMVICryoTank01n",
+        "strImgDamaged":  "",
+        "strDmgColor":  "DamageTintDarkGrey",
+        "fZScale":  0.5,
+        "nCols":  1,
+        "aSocketAdds":  [
+                            "TILItemAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "TILItemForbids",
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank"
+                        ]
+    },
+    {
+        "strName":  "ItmMVID2OTank01",
+        "strImg":  "ItmMVID2OTank01",
+        "strImgNorm":  "ItmMVID2OTank01n",
+        "strImgDamaged":  "ItmMVID2OTank01Dmg",
+        "strDmgColor":  "DamageTintNone",
+        "fZScale":  0.5,
+        "nCols":  1,
+        "aSocketAdds":  [
+                            "TILFixtureAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "TILObstruction",
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "TILFloor",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank"
+                        ]
+    },
+    {
+        "strName":  "ItmMVID2OTank01Loose",
+        "strImg":  "ItmMVID2OTank01Loose",
+        "strImgNorm":  "ItmMVID2OTank01n",
+        "strImgDamaged":  "ItmMVID2OTank01DmgLoose",
+        "strDmgColor":  "DamageTintNone",
+        "fZScale":  0.5,
+        "nCols":  1,
+        "aSocketAdds":  [
+                            "TILItemAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "TILItemForbids",
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank"
+                        ]
+    },
+    {
+        "strName":  "ItmMVIHe3Tank01",
+        "strImg":  "ItmMVIHe3Tank01",
+        "strImgNorm":  "ItmMVIHe3Tank01n",
+        "strImgDamaged":  "ItmMVIHe3Tank01Dmg",
+        "strDmgColor":  "DamageTintNone",
+        "fZScale":  0.5,
+        "nCols":  1,
+        "aSocketAdds":  [
+                            "TILFixtureAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "TILObstruction",
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "TILFloor",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank"
+                        ]
+    },
+    {
+        "strName":  "ItmMVIHe3Tank01Loose",
+        "strImg":  "ItmMVIHe3Tank01Loose",
+        "strImgNorm":  "ItmMVIHe3Tank01n",
+        "strImgDamaged":  "ItmMVIHe3Tank01DmgLoose",
+        "strDmgColor":  "DamageTintNone",
+        "fZScale":  0.5,
+        "nCols":  1,
+        "aSocketAdds":  [
+                            "TILItemAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "TILItemForbids",
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank"
+                        ]
+    },
+    {
+        "strName":  "ItmMVIGlowStick01",
+        "strImg":  "ItmMVIGlowStick01",
+        "strImgNorm":  "ItmMVIGlowStick01n",
+        "strImgDamaged":  "",
+        "strDmgColor":  "DamageTintDarkGrey",
+        "fZScale":  0.25,
+        "nCols":  1,
+        "aSocketAdds":  [
+                            "TILItemAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "TILItemForbids",
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "TILFloor",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank"
+                        ]
+    },
+    {
+        "strName":  "ItmMVIGlowStick01On",
+        "strImg":  "ItmMVIGlowStick01On",
+        "strImgNorm":  "ItmMVIGlowStick01n",
+        "strImgDamaged":  "",
+        "strDmgColor":  "DamageTintDarkGrey",
+        "fZScale":  0.25,
+        "nCols":  1,
+        "aSocketAdds":  [
+                            "TILItemAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "TILItemForbids",
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "TILFloor",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank"
+                        ],
+        "aLights":  [
+                        "MVIGlowStick01"
+                    ]
+    }
+]

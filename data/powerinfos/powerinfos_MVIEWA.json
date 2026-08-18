@@ -1,0 +1,24 @@
+[
+  {
+    "strName": "MVIEVAHeavy",
+    "aInputPts": [],
+    "fAmount": 0.0000278,
+    "strIntPowerOn": "MSMVIHeavyEVAOnAllow",
+    "strIntPowerOff": "MSMVIHeavyEVAOffAllow",
+    "strUsePowerCT": "TIsReadyUsePowerEVA",
+    "strRechargeCT": null,
+    "bAllowExtPower": false,
+    "strPowerSourceCT": "TIsPowerStorageEVA"
+  },
+  {
+    "strName": "MVIEVACargo",
+    "aInputPts": [],
+    "fAmount": 0.0000278,
+    "strIntPowerOn": "MSMVICargoEVAOnAllow",
+    "strIntPowerOff": "MSMVICargoEVAOffAllow",
+    "strUsePowerCT": "TIsReadyUsePowerEVA",
+    "strRechargeCT": null,
+    "bAllowExtPower": false,
+    "strPowerSourceCT": "TIsPowerStorageEVA"
+  }
+]

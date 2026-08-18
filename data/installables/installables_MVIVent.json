@@ -1,0 +1,102 @@
+[
+  {
+    "strName": "MVIVent01Install",
+    "strActionCO": "ItmMVIVent01Loose",
+    "strActionGroup": "Work",
+    "strTooltip": "Installs the MVI Signal Vent.",
+    "strInteractionTemplate": "ACTInstallTEMP",
+    "CTThem": "TIsMVIVent01Uninstalled",
+    "aInputs": [
+      "TIsMVIVent01Uninstalled=1.0x1"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmMVIVent01"
+    ],
+    "strStartInstall": "ItmMVIVent01Off",
+    "strBuildType": "HVAC",
+    "strJobType": "install",
+    "strAllowLootCTsUs": "CTWorkProgressHVAC",
+    "strAllowLootCTsThem": "CONDInstallProgressx5",
+    "strProgressStat": "StatInstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateHVAC"
+  },
+  {
+    "strName": "MVIVent01ClosedUninstall",
+    "strActionCO": "ItmMVIVent01",
+    "strActionGroup": "Work",
+    "strTooltip": "Uninstalls the MVI Signal Vent.",
+    "strInteractionTemplate": "ACTUninstallTEMP",
+    "CTThem": "TIsMVIVent01Installed",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmMVIVent01Loose"
+    ],
+    "strJobType": "uninstall",
+    "strAllowLootCTsUs": "CTWorkProgressHVAC",
+    "strAllowLootCTsThem": "CONDUninstallProgressx5",
+    "strProgressStat": "StatUninstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateHVAC"
+  },
+  {
+    "strName": "MVIVent01OpenUninstall",
+    "strActionCO": "ItmMVIVent01Open",
+    "strActionGroup": "Work",
+    "strTooltip": "Uninstalls the MVI Signal Vent.",
+    "strInteractionTemplate": "ACTUninstallTEMP",
+    "CTThem": "TIsMVIVent01Installed",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmMVIVent01Loose"
+    ],
+    "strJobType": "uninstall",
+    "strAllowLootCTsUs": "CTWorkProgressHVAC",
+    "strAllowLootCTsThem": "CONDUninstallProgressx5",
+    "strProgressStat": "StatUninstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateHVAC"
+  },
+  {
+    "strName": "MVIVent01OffUninstall",
+    "strActionCO": "ItmMVIVent01Off",
+    "strActionGroup": "Work",
+    "strTooltip": "Uninstalls the MVI Signal Vent.",
+    "strInteractionTemplate": "ACTUninstallTEMP",
+    "CTThem": "TIsMVIVent01Installed",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmMVIVent01Loose"
+    ],
+    "strJobType": "uninstall",
+    "strAllowLootCTsUs": "CTWorkProgressHVAC",
+    "strAllowLootCTsThem": "CONDUninstallProgressx5",
+    "strProgressStat": "StatUninstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateHVAC"
+  }
+]

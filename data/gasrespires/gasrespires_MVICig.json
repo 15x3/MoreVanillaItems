@@ -1,0 +1,25 @@
+[
+  {
+    "strName": "MVICig01Smokeless",
+    "strPtA": "",
+    "strPtB": "",
+    "strCTA": "TIsAirtightCigaretteOrRoom",
+    "strCTB": "TIsAirtightCigaretteOrRoom",
+    "fVol": 0.001,
+    "fSignalCheckRate": 1.0,
+    "strSignalCTMain": "TIsCigaretteLit",
+    "bAllowExternA": true,
+    "bAllowExternB": true,
+    "aGases": [
+      {
+        "strName": "MVICig01Data",
+        "strGasIn": "O2",
+        "strGasOut": "Nothing",
+        "fConvRate": 0.3,
+        "fGasPressTotalRef": 101.3,
+        "fStatRate": -5.0,
+        "strLootConds": "CONDRespireCigarette01"
+      }
+    ]
+  }
+]

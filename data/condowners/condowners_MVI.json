@@ -1,0 +1,529 @@
+﻿[
+    {
+        "strName":  "ItmMVICryoTank01",
+        "strNameShort":  "深冷罐",
+        "strItemDef":  "ItmMVICryoTank01",
+        "strNameFriendly":  "深冷储液罐",
+        "strDesc":  "设计用于小型船只的低温储液罐，它与氧气罐和氮气罐的大小一致，可以在极低的温度下高密度地储存气体。",
+        "strType":  "Item",
+        "aInteractions":  [
+
+                          ],
+        "aStartingConds":  [
+                               "IsAirtight=1.0x1",
+                               "IsHiddenInv=1.0x1",
+                               "IsInstalled=1.0x1",
+                               "IsMVICryoTank01=1.0x1",
+                               "IsShipSpecialItem=1.0x1.0",
+                               "IsVesselHe=1.0x1",
+                               "IsSolid=1.0x1.0",
+                               "StatBasePrice=1.0x1800.0",
+                               "StatGasPressureMax=1.0x41400.0",
+                               "StatGasTemp=1.0x100.0",
+                               "StatInstallProgressMax=1.0x180",
+                               "StatUninstallProgressMax=1.0x180",
+                               "StatRepairProgressMax=1.0x300",
+                               "StatVolume=1.0x0.787",
+                               "StatMass=1.0x115.0",
+                               "StatLiqHe=1.0x1304.0",
+                               "IsGasMolChanged=1.0x1",
+                               "StatDamageMax=1.0x4",
+                               "IsMechanical=1.0x1",
+                               "IsCategoryFusionParts=1.0x1"
+                           ],
+        "aStartingCondRules":  [
+                                   "DcGasTemp=1",
+                                   "DcGasPressure=1",
+                                   "DcGasPressureCan=1",
+                                   "DcGasPpCH4=1",
+                                   "DcGasPpCO=1",
+                                   "DcGasPpCO2=1",
+                                   "DcGasPpH2SO4=1",
+                                   "DcGasPpN2=1",
+                                   "DcGasPpNH3=1",
+                                   "DcGasPpO2=1",
+                                   "DcGasPpSmoke=1"
+                               ],
+        "mapPoints":  [
+
+                      ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTMVICryoTank01Dmg,StatDamageMax,1.0"
+                            ],
+        "mapGUIPropMaps":  null,
+        "strPortraitImg":  "ItmMVICryoTank01",
+        "jsonPI":  null,
+        "strAudioEmitter":  "ItmMetalDrumSound"
+    },
+    {
+        "strName":  "ItmMVICryoTank01Loose",
+        "strNameShort":  "深冷罐",
+        "strItemDef":  "ItmMVICryoTank01Loose",
+        "strNameFriendly":  "深冷储液罐（未安装）",
+        "strDesc":  "设计用于小型船只的低温储液罐，它与氧气罐和氮气罐的大小一致，可以在极低的温度下高密度地储存气体。",
+        "strType":  "Item",
+        "aInteractions":  [
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsAirtight=1.0x1",
+                               "IsMVICryoTank01=1.0x1",
+                               "IsShipSpecialItem=1.0x1.0",
+                               "IsVesselHe=1.0x1",
+                               "IsSolid=1.0x1.0",
+                               "IsCumbersome=1.0x1.0",
+                               "StatBasePrice=1.0x1800.0",
+                               "StatGasPressureMax=1.0x41400.0",
+                               "StatGasTemp=1.0x100.0",
+                               "StatInstallProgressMax=1.0x180",
+                               "StatUninstallProgressMax=1.0x180",
+                               "StatRepairProgressMax=1.0x300",
+                               "StatVolume=1.0x0.787",
+                               "StatMass=1.0x115.0",
+                               "StatLiqHe=1.0x1304.0",
+                               "IsGasMolChanged=1.0x1",
+                               "StatDamageMax=1.0x4",
+                               "IsMechanical=1.0x1",
+                               "IsCategoryFusionParts=1.0x1"
+                           ],
+        "aStartingCondRules":  [
+                                   "DcGasTemp=1",
+                                   "DcGasPressure=1",
+                                   "DcGasPressureCan=1",
+                                   "DcGasPpCH4=1",
+                                   "DcGasPpCO=1",
+                                   "DcGasPpCO2=1",
+                                   "DcGasPpH2SO4=1",
+                                   "DcGasPpN2=1",
+                                   "DcGasPpNH3=1",
+                                   "DcGasPpO2=1",
+                                   "DcGasPpSmoke=1"
+                               ],
+        "mapPoints":  [
+
+                      ],
+        "mapSlotEffects":  [
+                               "drag",
+                               "Blank"
+                           ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTMVICryoTank01LooseDmg,StatDamageMax,1.0"
+                            ],
+        "strPortraitImg":  "ItmMVICryoTank01Loose",
+        "jsonPI":  null,
+        "strAudioEmitter":  "ItmMetalDrumSound"
+    },
+    {
+        "strName":  "ItmMVICryoTank01Dmg",
+        "strNameShort":  "深冷罐",
+        "strItemDef":  "ItmMVICryoTank01Dmg",
+        "strNameFriendly":  "深冷储液罐（受损）",
+        "strDesc":  "设计用于小型船只的低温储液罐，它与氧气罐和氮气罐的大小一致，这个已经损坏，并且正在流出液体。",
+        "strType":  "Item",
+        "aInteractions":  [
+
+                          ],
+        "aStartingConds":  [
+                               "IsAirtight=1.0x1",
+                               "IsDamaged=1.0x1",
+                               "IsHiddenInv=1.0x1",
+                               "IsInstalled=1.0x1",
+                               "IsMVICryoTank01=1.0x1",
+                               "IsShipSpecialItem=1.0x1.0",
+                               "IsVesselHe=1.0x1",
+                               "IsSolid=1.0x1.0",
+                               "StatBasePrice=1.0x234.0",
+                               "StatGasPressureMax=1.0x41400.0",
+                               "StatGasTemp=1.0x100.0",
+                               "StatInstallProgressMax=1.0x180",
+                               "StatUninstallProgressMax=1.0x180",
+                               "StatRepairProgressMax=1.0x600",
+                               "StatVolume=1.0x0.787",
+                               "StatMass=1.0x115.0",
+                               "StatLiqHe=1.0x1304.0",
+                               "IsGasMolChanged=1.0x1",
+                               "StatDamageMax=1.0x4",
+                               "IsMechanical=1.0x1",
+                               "IsCategoryFusionParts=1.0x1"
+                           ],
+        "aStartingCondRules":  [
+                                   "DcGasTemp=1",
+                                   "DcGasPressure=1",
+                                   "DcGasPressureCan=1",
+                                   "DcGasPpCH4=1",
+                                   "DcGasPpCO=1",
+                                   "DcGasPpCO2=1",
+                                   "DcGasPpH2SO4=1",
+                                   "DcGasPpN2=1",
+                                   "DcGasPpNH3=1",
+                                   "DcGasPpO2=1",
+                                   "DcGasPpSmoke=1"
+                               ],
+        "mapPoints":  [
+
+                      ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTMechDestroy,StatDamageMax,1.0"
+                            ],
+        "mapGUIPropMaps":  null,
+        "strPortraitImg":  "ItmMVICryoTank01Dmg",
+        "jsonPI":  null
+    },
+    {
+        "strName":  "ItmMVICryoTank01DmgLoose",
+        "strNameShort":  "深冷罐",
+        "strItemDef":  "ItmMVICryoTank01DmgLoose",
+        "strNameFriendly":  "深冷储液罐（未安装，受损）",
+        "strDesc":  "设计用于小型船只的低温储液罐，它与氧气罐和氮气罐的大小一致，这个已经损坏，并且正在流出液体。",
+        "strType":  "Item",
+        "aInteractions":  [
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsAirtight=1.0x1",
+                               "IsDamaged=1.0x1",
+                               "IsMVICryoTank01=1.0x1",
+                               "IsShipSpecialItem=1.0x1.0",
+                               "IsVesselHe=1.0x1",
+                               "IsSolid=1.0x1.0",
+                               "IsCumbersome=1.0x1.0",
+                               "StatBasePrice=1.0x234.0",
+                               "StatGasPressureMax=1.0x41400.0",
+                               "StatGasTemp=1.0x100.0",
+                               "StatInstallProgressMax=1.0x180",
+                               "StatUninstallProgressMax=1.0x180",
+                               "StatRepairProgressMax=1.0x600",
+                               "StatVolume=1.0x0.787",
+                               "StatMass=1.0x115.0",
+                               "StatLiqHe=1.0x1304.0",
+                               "IsGasMolChanged=1.0x1",
+                               "StatDamageMax=1.0x4",
+                               "IsMechanical=1.0x1",
+                               "IsCategoryFusionParts=1.0x1"
+                           ],
+        "aStartingCondRules":  [
+                                   "DcGasTemp=1",
+                                   "DcGasPressure=1",
+                                   "DcGasPressureCan=1",
+                                   "DcGasPpCH4=1",
+                                   "DcGasPpCO=1",
+                                   "DcGasPpCO2=1",
+                                   "DcGasPpH2SO4=1",
+                                   "DcGasPpN2=1",
+                                   "DcGasPpNH3=1",
+                                   "DcGasPpO2=1",
+                                   "DcGasPpSmoke=1"
+                               ],
+        "mapPoints":  [
+
+                      ],
+        "mapSlotEffects":  [
+                               "drag",
+                               "Blank"
+                           ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTMechDestroy,StatDamageMax,1.0"
+                            ],
+        "strPortraitImg":  "ItmMVICryoTank01DmgLoose",
+        "jsonPI":  null
+    },
+    {
+        "strName":  "ItmMVID2OTank01",
+        "strNameShort":  "重水罐",
+        "strItemDef":  "ItmMVID2OTank01",
+        "strNameFriendly":  "重水储罐",
+        "strDesc":  "一种紧凑的单格储罐，用于储存氧化氘（重水）。重水是驱动惯性约束聚变反应堆的双组分燃料之一。",
+        "strType":  "Item",
+        "aInteractions":  [
+
+                          ],
+        "aStartingConds":  [
+                               "IsHiddenInv=1.0x1",
+                               "IsInstalled=1.0x1",
+                               "IsAirtight=1.0x1",
+                               "IsMVID2OTank01=1.0x1",
+                               "IsSalvageValueHigh=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "IsVesselH2=1.0x1",
+                               "StatBasePrice=1.0x6542.0",
+                               "StatGasMolN2=1.0x0.0001",
+                               "StatGasPressureMax=1.0x500.0",
+                               "StatGasTemp=1.0x4.00",
+                               "StatInstallProgressMax=1.0x1400",
+                               "StatUninstallProgressMax=1.0x1400",
+                               "StatVolume=1.0x40.4",
+                               "StatMass=1.0x1500.0",
+                               "StatLiqD2O=1.0x44722.8",
+                               "IsGasMolChanged=1.0x1",
+                               "StatDamageMax=1.0x40",
+                               "IsMechanical=1.0x1",
+                               "IsCategoryFusionParts=1.0x1"
+                           ],
+        "aStartingCondRules":  [
+                                   "DcGasTemp=1",
+                                   "DcGasPressure=1",
+                                   "DcGasPpCH4=1",
+                                   "DcGasPpCO=1",
+                                   "DcGasPpCO2=1",
+                                   "DcGasPpH2SO4=1",
+                                   "DcGasPpN2=1",
+                                   "DcGasPpNH3=1",
+                                   "DcGasPpO2=1",
+                                   "DcGasPpSmoke=1"
+                               ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTCanisterDestroy,StatDamageMax,1.0"
+                            ],
+        "mapPoints":  [
+
+                      ],
+        "mapGUIPropMaps":  null,
+        "jsonPI":  null,
+        "strPortraitImg":  "ItmMVID2OTank01",
+        "strAudioEmitter":  "ItmCanisterLH02Sound"
+    },
+    {
+        "strName":  "ItmMVID2OTank01Loose",
+        "strNameShort":  "重水罐",
+        "strItemDef":  "ItmMVID2OTank01Loose",
+        "strNameFriendly":  "重水储罐（未安装）",
+        "strDesc":  "一种紧凑的单格储罐，用于储存氧化氘（重水）。重水是驱动惯性约束聚变反应堆的双组分燃料之一。",
+        "strType":  "Item",
+        "aInteractions":  [
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsAirtight=1.0x1",
+                               "IsMVID2OTank01=1.0x1",
+                               "IsSalvageValueHigh=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "IsCumbersome=1.0x1.0",
+                               "IsOversized=1.0x1.0",
+                               "IsVesselH2=1.0x1",
+                               "StatBasePrice=1.0x6542.0",
+                               "StatGasMolN2=1.0x0.0001",
+                               "StatGasPressureMax=1.0x500.0",
+                               "StatGasTemp=1.0x4.00",
+                               "StatInstallProgressMax=1.0x1400",
+                               "StatUninstallProgressMax=1.0x1400",
+                               "StatVolume=1.0x40.4",
+                               "StatMass=1.0x1500.0",
+                               "IsGasMolChanged=1.0x1",
+                               "StatDamageMax=1.0x40",
+                               "IsMechanical=1.0x1",
+                               "IsCategoryFusionParts=1.0x1"
+                           ],
+        "aStartingCondRules":  [
+                                   "DcGasTemp=1",
+                                   "DcGasPressure=1",
+                                   "DcGasPpCH4=1",
+                                   "DcGasPpCO=1",
+                                   "DcGasPpCO2=1",
+                                   "DcGasPpH2SO4=1",
+                                   "DcGasPpN2=1",
+                                   "DcGasPpNH3=1",
+                                   "DcGasPpO2=1",
+                                   "DcGasPpSmoke=1"
+                               ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTCanisterDestroy,StatDamageMax,1.0"
+                            ],
+        "mapSlotEffects":  [
+                               "drag",
+                               "Blank"
+                           ],
+        "strPortraitImg":  "ItmMVID2OTank01Loose",
+        "jsonPI":  null
+    },
+    {
+        "strName":  "ItmMVIHe3Tank01",
+        "strNameShort":  "氦-3罐",
+        "strItemDef":  "ItmMVIHe3Tank01",
+        "strNameFriendly":  "氦-3储罐",
+        "strDesc":  "一种紧凑的单格储罐，用于储存氦-3（氦的稳定同位素）。氦-3是驱动惯性约束聚变反应堆的双组分燃料之一。",
+        "strType":  "Item",
+        "aInteractions":  [
+
+                          ],
+        "aStartingConds":  [
+                               "IsHiddenInv=1.0x1",
+                               "IsInstalled=1.0x1",
+                               "IsAirtight=1.0x1",
+                               "IsMVIHe3Tank01=1.0x1",
+                               "IsSalvageValueHigh=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "IsVesselHe3=1.0x1",
+                               "StatBasePrice=1.0x6542.0",
+                               "StatGasMolN2=1.0x0.0001",
+                               "StatGasPressureMax=1.0x500.0",
+                               "StatGasTemp=1.0x4.00",
+                               "StatInstallProgressMax=1.0x1400",
+                               "StatUninstallProgressMax=1.0x1400",
+                               "StatVolume=1.0x40.4",
+                               "StatMass=1.0x1500.0",
+                               "StatSolidHe3=1.0x5216.0",
+                               "IsGasMolChanged=1.0x1",
+                               "StatDamageMax=1.0x40",
+                               "IsMechanical=1.0x1",
+                               "IsCategoryFusionParts=1.0x1"
+                           ],
+        "aStartingCondRules":  [
+                                   "DcGasTemp=1",
+                                   "DcGasPressure=1",
+                                   "DcGasPpCH4=1",
+                                   "DcGasPpCO=1",
+                                   "DcGasPpCO2=1",
+                                   "DcGasPpH2SO4=1",
+                                   "DcGasPpN2=1",
+                                   "DcGasPpNH3=1",
+                                   "DcGasPpO2=1",
+                                   "DcGasPpSmoke=1"
+                               ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTCanisterDestroy,StatDamageMax,1.0"
+                            ],
+        "mapPoints":  [
+
+                      ],
+        "mapGUIPropMaps":  null,
+        "jsonPI":  null,
+        "strPortraitImg":  "ItmMVIHe3Tank01",
+        "strAudioEmitter":  "ItmCanisterLHe02Sound"
+    },
+    {
+        "strName":  "ItmMVIHe3Tank01Loose",
+        "strNameShort":  "氦-3罐",
+        "strItemDef":  "ItmMVIHe3Tank01Loose",
+        "strNameFriendly":  "氦-3储罐（未安装）",
+        "strDesc":  "一种紧凑的单格储罐，用于储存氦-3（氦的稳定同位素）。氦-3是驱动惯性约束聚变反应堆的双组分燃料之一。",
+        "strType":  "Item",
+        "aInteractions":  [
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsAirtight=1.0x1",
+                               "IsMVIHe3Tank01=1.0x1",
+                               "IsSalvageValueHigh=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "IsCumbersome=1.0x1.0",
+                               "IsOversized=1.0x1.0",
+                               "IsVesselHe3=1.0x1",
+                               "StatBasePrice=1.0x6542.0",
+                               "StatGasMolN2=1.0x0.0001",
+                               "StatGasPressureMax=1.0x500.0",
+                               "StatGasTemp=1.0x4.00",
+                               "StatInstallProgressMax=1.0x1400",
+                               "StatUninstallProgressMax=1.0x1400",
+                               "StatVolume=1.0x40.4",
+                               "StatMass=1.0x1500.0",
+                               "IsGasMolChanged=1.0x1",
+                               "StatDamageMax=1.0x40",
+                               "IsMechanical=1.0x1",
+                               "IsCategoryFusionParts=1.0x1"
+                           ],
+        "aStartingCondRules":  [
+                                   "DcGasTemp=1",
+                                   "DcGasPressure=1",
+                                   "DcGasPpCH4=1",
+                                   "DcGasPpCO=1",
+                                   "DcGasPpCO2=1",
+                                   "DcGasPpH2SO4=1",
+                                   "DcGasPpN2=1",
+                                   "DcGasPpNH3=1",
+                                   "DcGasPpO2=1",
+                                   "DcGasPpSmoke=1"
+                               ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTCanisterDestroy,StatDamageMax,1.0"
+                            ],
+        "mapSlotEffects":  [
+                               "drag",
+                               "Blank"
+                           ],
+        "strPortraitImg":  "ItmMVIHe3Tank01Loose",
+        "jsonPI":  null
+    },
+    {
+        "strName":  "ItmMVIGlowStick01",
+        "strNameShort":  "一次性荧光棒",
+        "strItemDef":  "ItmMVIGlowStick01",
+        "strNameFriendly":  "太阳神 一次性电子荧光棒",
+        "strDesc":  "一次性使用的电子荧光棒，可以提供持续数小时的照明，通常用于临时标记",
+        "strType":  "Item",
+        "aInteractions":  [
+                              "ACTActivateMVIGlowStick",
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsHandheld=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "IsRigid=1.0x1.0",
+                               "IsPocketable=1.0x1.0",
+                               "IsMVIGlowStick01=1.0x1.0",
+                               "StatBasePrice=1.0x55.0",
+                               "StatMass=1.0x0.1",
+                               "StatDamageMax=1.0x2",
+                               "StatTimerMax=1.0x18000",
+                               "IsCategoryTools=1.0x1"
+                           ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTDefaultDestroy,StatDamageMax,1.0"
+                            ],
+        "mapSlotEffects":  [
+                               "heldL",
+                               "HeldItmMVIGlowStick01L",
+                               "heldR",
+                               "HeldItmMVIGlowStick01R"
+                           ],
+        "strPortraitImg":  "ItmMVIGlowStick01",
+        "jsonPI":  null,
+        "strAudioEmitter":  "ItmToolGeneralSound"
+    },
+    {
+        "strName":  "ItmMVIGlowStick01On",
+        "strNameShort":  "一次性荧光棒",
+        "strItemDef":  "ItmMVIGlowStick01On",
+        "strNameFriendly":  "太阳神 一次性电子荧光棒",
+        "strDesc":  "一次性使用的电子荧光棒，可以提供持续数小时的照明，通常用于临时标记",
+        "strType":  "Item",
+        "aInteractions":  [
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsHandheld=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "IsRigid=1.0x1.0",
+                               "IsPocketable=1.0x1.0",
+                               "IsMVIGlowStick01=1.0x1.0",
+                               "IsLightSource=1.0x1.0",
+                               "IsNotForSale=1.0x1",
+                               "StatBasePrice=1.0x55.0",
+                               "StatMass=1.0x0.1",
+                               "StatDamageMax=1.0x2",
+                               "StatTimerMax=1.0x18000",
+                               "IsCategoryTools=1.0x1"
+                           ],
+        "aTickers":  [
+                         "Timer1s"
+                     ],
+        "aUpdateCommands":  [
+                                "Destructable,StatTimer,ACTDefaultDestroy,StatTimerMax,1.0",
+                                "Destructable,StatDamage,ACTDefaultDestroy,StatDamageMax,1.0"
+                            ],
+        "mapSlotEffects":  [
+                               "heldL",
+                               "HeldItmMVIGlowStick01OnL",
+                               "heldR",
+                               "HeldItmMVIGlowStick01OnR"
+                           ],
+        "strPortraitImg":  "ItmMVIGlowStick01On",
+        "jsonPI":  null,
+        "strAudioEmitter":  "ItmToolGeneralSound"
+    }
+]

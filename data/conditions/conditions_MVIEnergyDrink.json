@@ -1,0 +1,11 @@
+[
+    {
+        "strName":  "IsMVIEnergyDrink",
+        "strNameFriendly":  "MVI Energy Drink",
+        "strColor":  "Goodish",
+        "strDesc":  "This object is an MVI-brand energy drink.",
+        "nDisplaySelf":  0,
+        "nDisplayOther":  0,
+        "bPersists":  true
+    }
+]

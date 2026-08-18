@@ -1,0 +1,467 @@
+[
+    {
+        "strName":  "OutfitMVIHeavyEVA",
+        "strNameShort":  "重装EVA服",
+        "strItemDef":  "OutfitMVIHeavyEVA",
+        "strNameFriendly":  "MVI 重装EVA服",
+        "strDesc":  "在宾厄姆-12标准EVA服基础上加装复合装甲板的重型变体，结构耐久翻倍，但额外的重量使穿戴者的移动速度降低至七成。",
+        "strType":  "Item",
+        "strLoot":  "ItmPocketsEVA01",
+        "aSlotsWeHave":  [
+                              "pocket_clip01",
+                              "pocket_EVABatt",
+                              "pocket_EVAO2",
+                              "pocket_EVACO2"
+                          ],
+        "dictSlotsLayout":  {
+                                "pocket_clip01":  { "x": 0.0, "y": 0.0, "z": 0.0 },
+                                "pocket_EVABatt":  { "x": 20.0, "y": 0.0, "z": 0.0 },
+                                "pocket_EVAO2":  { "x": 40.0, "y": 0.0, "z": 0.0 },
+                                "pocket_EVACO2":  { "x": 60.0, "y": 0.0, "z": 0.0 }
+                            },
+        "aInteractions":  [
+                              "Inventory",
+                              "EquipItem",
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsBingham=1.0x1",
+                               "IsCushion=1.0x1.0",
+                               "IsEVASuit=1.0x1.0",
+                               "IsFlexible=1.0x1.0",
+                               "IsFireproof=1.0x1",
+                               "IsMVI=1.0x1",
+                               "IsMVIHeavyEVA=1.0x1",
+                               "IsPowered=1.0x1",
+                               "IsReadyPumpAir=1.0x1.0",
+                               "IsSheet=1.0x1.0",
+                               "IsTempInsulator=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "StatMass=1.0x50.0",
+                               "StatBasePrice=1.0x14000.0",
+                               "StatDamageMax=1.0x12",
+                               "StatDismantleProgressMax=1.0x130",
+                               "IsPowerObservable=1.0x1",
+                               "StatArmorBlunt=1.0x0.6",
+                               "StatArmorCut=1.0x1.0",
+                               "IsCategorySpaceSuits=1.0x1"
+                           ],
+        "mapCondTolerance":  [],
+        "mapPoints":  [],
+        "mapChargeProfiles":  [
+                                  "Melee",
+                                  "MeleeAttackDefault"
+                              ],
+        "aUpdateCommands":  [
+                                "GasRespire2,HelmetCO2,null",
+                                "GasPump,HelmetO2,null",
+                                "Destructable,StatDamage,ACTMVIHeavyEVADestroy,StatDamageMax,1.0"
+                            ],
+        "mapGUIPropMaps":  null,
+        "strPortraitImg":  "paperdoll/clothing/portMVIEVASuitHeavy",
+        "strAudioEmitter":  "ItmBodyGeneralSound",
+        "mapSlotEffects":  [
+                               "shirt_out",
+                               "BodyMVIHeavyEVA",
+                               "heldL",
+                               "HeldItmDefaultSoftL",
+                               "heldR",
+                               "HeldItmDefaultSoftR"
+                           ],
+        "aTickers":  [
+                         "Power"
+                     ],
+        "jsonPI":  "MVIEVAHeavy"
+    },
+    {
+        "strName":  "OutfitMVIHeavyEVAOff",
+        "strNameShort":  "重装EVA服",
+        "strItemDef":  "OutfitMVIHeavyEVAOff",
+        "strNameFriendly":  "MVI 重装EVA服（关闭）",
+        "strDesc":  "在宾厄姆-12标准EVA服基础上加装复合装甲板的重型变体，结构耐久翻倍，但额外的重量使穿戴者的移动速度降低至七成。",
+        "strType":  "Item",
+        "strLoot":  "ItmPocketsEVA01",
+        "aSlotsWeHave":  [
+                              "pocket_clip01",
+                              "pocket_EVABatt",
+                              "pocket_EVAO2",
+                              "pocket_EVACO2"
+                          ],
+        "dictSlotsLayout":  {
+                                "pocket_clip01":  { "x": 0.0, "y": 0.0, "z": 0.0 },
+                                "pocket_EVABatt":  { "x": 20.0, "y": 0.0, "z": 0.0 },
+                                "pocket_EVAO2":  { "x": 40.0, "y": 0.0, "z": 0.0 },
+                                "pocket_EVACO2":  { "x": 60.0, "y": 0.0, "z": 0.0 }
+                            },
+        "aInteractions":  [
+                              "Inventory",
+                              "EquipItem",
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsBingham=1.0x1",
+                               "IsCushion=1.0x1.0",
+                               "IsEVASuit=1.0x1.0",
+                               "IsFlexible=1.0x1.0",
+                               "IsFireproof=1.0x1",
+                               "IsMVI=1.0x1",
+                               "IsMVIHeavyEVA=1.0x1",
+                               "IsOff=1.0x1",
+                               "IsSheet=1.0x1.0",
+                               "IsTempInsulator=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "StatMass=1.0x50.0",
+                               "StatBasePrice=1.0x14000.0",
+                               "StatDamageMax=1.0x12",
+                               "StatDismantleProgressMax=1.0x130",
+                               "IsPowerObservable=1.0x1",
+                               "StatArmorBlunt=1.0x0.6",
+                               "StatArmorCut=1.0x1.0",
+                               "IsCategorySpaceSuits=1.0x1"
+                           ],
+        "mapCondTolerance":  [],
+        "mapPoints":  [],
+        "mapChargeProfiles":  [
+                                  "Melee",
+                                  "MeleeAttackDefault"
+                              ],
+        "aUpdateCommands":  [
+                                "GasRespire2,HelmetCO2,null",
+                                "GasPump,HelmetO2,null",
+                                "Destructable,StatDamage,ACTMVIHeavyEVADestroy,StatDamageMax,1.0"
+                            ],
+        "mapGUIPropMaps":  null,
+        "strPortraitImg":  "paperdoll/clothing/portMVIEVASuitHeavy",
+        "strAudioEmitter":  "ItmBodyGeneralSound",
+        "mapSlotEffects":  [
+                               "shirt_out",
+                               "BodyMVIHeavyEVAOff",
+                               "heldL",
+                               "HeldItmDefaultSoftL",
+                               "heldR",
+                               "HeldItmDefaultSoftR"
+                           ],
+        "aTickers":  [
+                         "Power"
+                     ],
+        "jsonPI":  "MVIEVAHeavy"
+    },
+    {
+        "strName":  "OutfitMVIHeavyEVADmg",
+        "strNameShort":  "重装EVA服",
+        "strItemDef":  "OutfitMVIHeavyEVADmg",
+        "strNameFriendly":  "MVI 重装EVA服（受损）",
+        "strDesc":  "加装复合装甲板的重型EVA服。这个已经损坏，气密与生命维持系统全部失效，装甲板也大量脱落。",
+        "strType":  "Item",
+        "strLoot":  "ItmPocketsEVA01",
+        "aSlotsWeHave":  [
+                              "pocket_clip01",
+                              "pocket_EVABatt",
+                              "pocket_EVAO2",
+                              "pocket_EVACO2"
+                          ],
+        "dictSlotsLayout":  {
+                                "pocket_clip01":  { "x": 0.0, "y": 0.0, "z": 0.0 },
+                                "pocket_EVABatt":  { "x": 20.0, "y": 0.0, "z": 0.0 },
+                                "pocket_EVAO2":  { "x": 40.0, "y": 0.0, "z": 0.0 },
+                                "pocket_EVACO2":  { "x": 60.0, "y": 0.0, "z": 0.0 }
+                            },
+        "aInteractions":  [
+                              "Inventory",
+                              "EquipItem",
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsBingham=1.0x1",
+                               "IsCushion=1.0x1.0",
+                               "IsDamaged=1.0x1",
+                               "IsEVASuit=1.0x1.0",
+                               "IsFlexible=1.0x1.0",
+                               "IsFireproof=1.0x1",
+                               "IsMVI=1.0x1",
+                               "IsMVIHeavyEVA=1.0x1",
+                               "IsOff=1.0x1",
+                               "IsSheet=1.0x1.0",
+                               "IsTempInsulator=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "StatMass=1.0x50.0",
+                               "StatBasePrice=1.0x2800.0",
+                               "StatDamageMax=1.0x28",
+                               "StatDismantleProgressMax=1.0x130",
+                               "StatRepairProgressMax=1.0x2400",
+                               "IsPowerObservable=1.0x1",
+                               "StatArmorBlunt=1.0x0.6",
+                               "StatArmorCut=1.0x0.6",
+                               "IsCategorySpaceSuits=1.0x1"
+                           ],
+        "mapCondTolerance":  [],
+        "mapPoints":  [],
+        "mapChargeProfiles":  [
+                                  "Melee",
+                                  "MeleeAttackDefault"
+                              ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTMVIHeavyEVADestroyDmg,StatDamageMax,1.0"
+                            ],
+        "mapGUIPropMaps":  null,
+        "strPortraitImg":  "paperdoll/clothing/portMVIEVASuitHeavyDmg",
+        "strAudioEmitter":  "ItmBodyGeneralSound",
+        "mapSlotEffects":  [
+                               "shirt_out",
+                               "BodyMVIHeavyEVADmg",
+                               "heldL",
+                               "HeldItmDefaultSoftL",
+                               "heldR",
+                               "HeldItmDefaultSoftR"
+                           ]
+    },
+    {
+        "strName":  "OutfitMVICargoEVA",
+        "strNameShort":  "载货EVA服",
+        "strItemDef":  "OutfitMVICargoEVA",
+        "strNameFriendly":  "MVI 载货EVA服",
+        "strDesc":  "将标准EVA服的挂扣点扩展为大型货运挂载舱（3x4）的重型变体，可以携带大量物资出舱作业，不再局限于挂钩小件。",
+        "strType":  "Item",
+        "strLoot":  "ItmPocketsMVICargoEVA",
+        "aSlotsWeHave":  [
+                              "pocket_clip01",
+                              "pocket_EVABatt",
+                              "pocket_EVAO2",
+                              "pocket_EVACO2"
+                          ],
+        "dictSlotsLayout":  {
+                                "pocket_clip01":  { "x": 0.0, "y": 0.0, "z": 0.0 },
+                                "pocket_EVABatt":  { "x": 20.0, "y": 0.0, "z": 0.0 },
+                                "pocket_EVAO2":  { "x": 40.0, "y": 0.0, "z": 0.0 },
+                                "pocket_EVACO2":  { "x": 60.0, "y": 0.0, "z": 0.0 }
+                            },
+        "aInteractions":  [
+                              "Inventory",
+                              "EquipItem",
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsBingham=1.0x1",
+                               "IsCushion=1.0x1.0",
+                               "IsEVASuit=1.0x1.0",
+                               "IsFlexible=1.0x1.0",
+                               "IsFireproof=1.0x1",
+                               "IsMVI=1.0x1",
+                               "IsMVICargoEVA=1.0x1",
+                               "IsPowered=1.0x1",
+                               "IsReadyPumpAir=1.0x1.0",
+                               "IsSheet=1.0x1.0",
+                               "IsTempInsulator=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "StatMass=1.0x50.0",
+                               "StatBasePrice=1.0x14000.0",
+                               "StatDamageMax=1.0x6",
+                               "StatDismantleProgressMax=1.0x130",
+                               "IsPowerObservable=1.0x1",
+                               "StatArmorBlunt=1.0x0.6",
+                               "StatArmorCut=1.0x1.0",
+                               "IsCategorySpaceSuits=1.0x1"
+                           ],
+        "mapCondTolerance":  [],
+        "mapPoints":  [],
+        "mapChargeProfiles":  [
+                                  "Melee",
+                                  "MeleeAttackDefault"
+                              ],
+        "aUpdateCommands":  [
+                                "GasRespire2,HelmetCO2,null",
+                                "GasPump,HelmetO2,null",
+                                "Destructable,StatDamage,ACTMVICargoEVADestroy,StatDamageMax,1.0"
+                            ],
+        "mapGUIPropMaps":  null,
+        "strPortraitImg":  "paperdoll/clothing/portMVIEVASuitCargo",
+        "strAudioEmitter":  "ItmBodyGeneralSound",
+        "mapSlotEffects":  [
+                               "shirt_out",
+                               "BodyMVICargoEVA",
+                               "heldL",
+                               "HeldItmDefaultSoftL",
+                               "heldR",
+                               "HeldItmDefaultSoftR"
+                           ],
+        "aTickers":  [
+                         "Power"
+                     ],
+        "jsonPI":  "MVIEVACargo"
+    },
+    {
+        "strName":  "OutfitMVICargoEVAOff",
+        "strNameShort":  "载货EVA服",
+        "strItemDef":  "OutfitMVICargoEVAOff",
+        "strNameFriendly":  "MVI 载货EVA服（关闭）",
+        "strDesc":  "将标准EVA服的挂扣点扩展为大型货运挂载舱（3x4）的重型变体，可以携带大量物资出舱作业，不再局限于挂钩小件。",
+        "strType":  "Item",
+        "strLoot":  "ItmPocketsMVICargoEVA",
+        "aSlotsWeHave":  [
+                              "pocket_clip01",
+                              "pocket_EVABatt",
+                              "pocket_EVAO2",
+                              "pocket_EVACO2"
+                          ],
+        "dictSlotsLayout":  {
+                                "pocket_clip01":  { "x": 0.0, "y": 0.0, "z": 0.0 },
+                                "pocket_EVABatt":  { "x": 20.0, "y": 0.0, "z": 0.0 },
+                                "pocket_EVAO2":  { "x": 40.0, "y": 0.0, "z": 0.0 },
+                                "pocket_EVACO2":  { "x": 60.0, "y": 0.0, "z": 0.0 }
+                            },
+        "aInteractions":  [
+                              "Inventory",
+                              "EquipItem",
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsBingham=1.0x1",
+                               "IsCushion=1.0x1.0",
+                               "IsEVASuit=1.0x1.0",
+                               "IsFlexible=1.0x1.0",
+                               "IsFireproof=1.0x1",
+                               "IsMVI=1.0x1",
+                               "IsMVICargoEVA=1.0x1",
+                               "IsOff=1.0x1",
+                               "IsSheet=1.0x1.0",
+                               "IsTempInsulator=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "StatMass=1.0x50.0",
+                               "StatBasePrice=1.0x14000.0",
+                               "StatDamageMax=1.0x6",
+                               "StatDismantleProgressMax=1.0x130",
+                               "IsPowerObservable=1.0x1",
+                               "StatArmorBlunt=1.0x0.6",
+                               "StatArmorCut=1.0x1.0",
+                               "IsCategorySpaceSuits=1.0x1"
+                           ],
+        "mapCondTolerance":  [],
+        "mapPoints":  [],
+        "mapChargeProfiles":  [
+                                  "Melee",
+                                  "MeleeAttackDefault"
+                              ],
+        "aUpdateCommands":  [
+                                "GasRespire2,HelmetCO2,null",
+                                "GasPump,HelmetO2,null",
+                                "Destructable,StatDamage,ACTMVICargoEVADestroy,StatDamageMax,1.0"
+                            ],
+        "mapGUIPropMaps":  null,
+        "strPortraitImg":  "paperdoll/clothing/portMVIEVASuitCargo",
+        "strAudioEmitter":  "ItmBodyGeneralSound",
+        "mapSlotEffects":  [
+                               "shirt_out",
+                               "BodyMVICargoEVAOff",
+                               "heldL",
+                               "HeldItmDefaultSoftL",
+                               "heldR",
+                               "HeldItmDefaultSoftR"
+                           ],
+        "aTickers":  [
+                         "Power"
+                     ],
+        "jsonPI":  "MVIEVACargo"
+    },
+    {
+        "strName":  "OutfitMVICargoEVADmg",
+        "strNameShort":  "载货EVA服",
+        "strItemDef":  "OutfitMVICargoEVADmg",
+        "strNameFriendly":  "MVI 载货EVA服（受损）",
+        "strDesc":  "带大型货运挂载舱的EVA服。这个已经损坏，气密与生命维持系统全部失效。",
+        "strType":  "Item",
+        "strLoot":  "ItmPocketsMVICargoEVA",
+        "aSlotsWeHave":  [
+                              "pocket_clip01",
+                              "pocket_EVABatt",
+                              "pocket_EVAO2",
+                              "pocket_EVACO2"
+                          ],
+        "dictSlotsLayout":  {
+                                "pocket_clip01":  { "x": 0.0, "y": 0.0, "z": 0.0 },
+                                "pocket_EVABatt":  { "x": 20.0, "y": 0.0, "z": 0.0 },
+                                "pocket_EVAO2":  { "x": 40.0, "y": 0.0, "z": 0.0 },
+                                "pocket_EVACO2":  { "x": 60.0, "y": 0.0, "z": 0.0 }
+                            },
+        "aInteractions":  [
+                              "Inventory",
+                              "EquipItem",
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsBingham=1.0x1",
+                               "IsCushion=1.0x1.0",
+                               "IsDamaged=1.0x1",
+                               "IsEVASuit=1.0x1.0",
+                               "IsFlexible=1.0x1.0",
+                               "IsFireproof=1.0x1",
+                               "IsMVI=1.0x1",
+                               "IsMVICargoEVA=1.0x1",
+                               "IsOff=1.0x1",
+                               "IsSheet=1.0x1.0",
+                               "IsTempInsulator=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "StatMass=1.0x50.0",
+                               "StatBasePrice=1.0x2800.0",
+                               "StatDamageMax=1.0x14",
+                               "StatDismantleProgressMax=1.0x130",
+                               "StatRepairProgressMax=1.0x1200",
+                               "IsPowerObservable=1.0x1",
+                               "StatArmorBlunt=1.0x0.6",
+                               "StatArmorCut=1.0x0.6",
+                               "IsCategorySpaceSuits=1.0x1"
+                           ],
+        "mapCondTolerance":  [],
+        "mapPoints":  [],
+        "mapChargeProfiles":  [
+                                  "Melee",
+                                  "MeleeAttackDefault"
+                              ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTMVICargoEVADestroyDmg,StatDamageMax,1.0"
+                            ],
+        "mapGUIPropMaps":  null,
+        "strPortraitImg":  "paperdoll/clothing/portMVIEVASuitCargoDmg",
+        "strAudioEmitter":  "ItmBodyGeneralSound",
+        "mapSlotEffects":  [
+                               "shirt_out",
+                               "BodyMVICargoEVADmg",
+                               "heldL",
+                               "HeldItmDefaultSoftL",
+                               "heldR",
+                               "HeldItmDefaultSoftR"
+                           ]
+    },
+    {
+        "strName":  "PocketMVICargoHold",
+        "strNameShort":  "货运挂载舱",
+        "strItemDef":  "Blank",
+        "strDesc":  "A large cargo hold mounted in place of the standard clip point. 3x4 capacity, accepts most solid goods.",
+        "strNameFriendly":  "MVI 货运挂载舱",
+        "strType":  "Item",
+        "strLoot":  null,
+        "nStackLimit":  1,
+        "aInteractions":  [],
+        "aStartingConds":  [
+                               "IsContainer=1.0x1",
+                               "IsSystem=1.0x1"
+                           ],
+        "bSlotLocked":  true,
+        "strContainerCT":  "TIsFitContainerBackpack",
+        "nContainerHeight":  4,
+        "nContainerWidth":  3,
+        "mapPoints":  [],
+        "mapGUIPropMaps":  null,
+        "strPortraitImg":  "blank",
+        "mapSlotEffects":  [
+                               "pocket_clip01",
+                               "Blank"
+                           ],
+        "jsonPI":  null
+    }
+]

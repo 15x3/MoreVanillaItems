@@ -1,0 +1,32 @@
+[
+    {
+        "strName":  "TIsMVIShower01Installed",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVIShower01",
+                      "IsInstalled"
+                  ],
+        "aForbids":  [
+                         "IsDamaged"
+                     ],
+        "aTriggers":  [],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVIShower01Uninstalled",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVIShower01"
+                  ],
+        "aForbids":  [
+                         "IsInstalled",
+                         "IsDamaged"
+                     ],
+        "aTriggers":  [],
+        "bAND":  true
+    }
+]

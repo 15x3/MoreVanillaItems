@@ -1,0 +1,11 @@
+[
+    {
+        "strName":  "IsMVILamp01",
+        "strNameFriendly":  "MVI Flood Lamp",
+        "strColor":  "Neutral",
+        "strDesc":  "This object is an MVI-brand wide-radius flood lamp. Too bulky to hold or store - drag it into position.",
+        "nDisplaySelf":  0,
+        "nDisplayOther":  0,
+        "bPersists":  true
+    }
+]

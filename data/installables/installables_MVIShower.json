@@ -1,0 +1,54 @@
+[
+  {
+    "strName": "MVIShower01Install",
+    "strActionCO": "ItmMVIShower01Loose",
+    "strActionGroup": "Work",
+    "strTooltip": "Installs the MVI Shower Stall.",
+    "strInteractionTemplate": "ACTInstallTEMP",
+    "CTThem": "TIsMVIShower01Uninstalled",
+    "aInputs": [
+      "TIsMVIShower01Uninstalled=1.0x1"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmMVIShower01"
+    ],
+    "strStartInstall": "ItmMVIShower01",
+    "strBuildType": "APPS",
+    "strJobType": "install",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDInstallProgressx5",
+    "strProgressStat": "StatInstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  },
+  {
+    "strName": "MVIShower01Uninstall",
+    "strActionCO": "ItmMVIShower01",
+    "strActionGroup": "Work",
+    "strTooltip": "Uninstalls the MVI Shower Stall.",
+    "strInteractionTemplate": "ACTUninstallTEMP",
+    "CTThem": "TIsMVIShower01Installed",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmMVIShower01Loose"
+    ],
+    "strJobType": "uninstall",
+    "strAllowLootCTsUs": "CTWorkProgressAPPS",
+    "strAllowLootCTsThem": "CONDUninstallProgressx5",
+    "strProgressStat": "StatUninstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateAPPS"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "strName": "MVICryoTank01Undamage",
+    "strActionCO": "ItmMVICryoTank01",
+    "strActionGroup": "Work",
+    "strTooltip": "Restores wear and tear on the Cryo Storage Tank.",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolWelding"
+    ],
+    "aLootCOs": [
+      "ItmMVICryoTank01"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressHVAC",
+    "strAllowLootCTsThem": "CONDUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateHVAC"
+  },
+  {
+    "strName": "MVICryoTank01LooseUndamage",
+    "strActionCO": "ItmMVICryoTank01Loose",
+    "strActionGroup": "Work",
+    "strTooltip": "Restores wear and tear on the loose Cryo Storage Tank.",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolWelding"
+    ],
+    "aLootCOs": [
+      "ItmMVICryoTank01Loose"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressHVAC",
+    "strAllowLootCTsThem": "CONDUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateHVAC"
+  }
+]

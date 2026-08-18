@@ -1,0 +1,86 @@
+[
+  {
+    "strName": "MSMVIHeavyEVAOnAllow",
+    "strTitle": "",
+    "strDesc": "[us] 通电启动。",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "CTTestUs": "TIsMVIHeavyEVAOff",
+    "objLootModeSwitch": "ItmMVIHeavyEVAEmpty"
+  },
+  {
+    "strName": "MSMVIHeavyEVAOffAllow",
+    "strTitle": "",
+    "strDesc": "[us] 关闭。",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "CTTestUs": "TIsMVIHeavyEVAOn",
+    "objLootModeSwitch": "ItmMVIHeavyEVAOffEmpty"
+  },
+  {
+    "strName": "MSMVICargoEVAOnAllow",
+    "strTitle": "",
+    "strDesc": "[us] 通电启动。",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "CTTestUs": "TIsMVICargoEVAOff",
+    "objLootModeSwitch": "ItmMVICargoEVAEmpty"
+  },
+  {
+    "strName": "MSMVICargoEVAOffAllow",
+    "strTitle": "",
+    "strDesc": "[us] 关闭。",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "CTTestUs": "TIsMVICargoEVAOn",
+    "objLootModeSwitch": "ItmMVICargoEVAOffEmpty"
+  },
+  {
+    "strName": "MSMVIHeavyEVADestroy",
+    "strTitle": "",
+    "strDesc": "[us] 受损。",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmMVIHeavyEVAComponentsAndSelf"
+  },
+  {
+    "strName": "MSMVIHeavyEVADestroyDmg",
+    "strTitle": "",
+    "strDesc": "[us] 被摧毁。",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmEVASuitComponentsShell"
+  },
+  {
+    "strName": "MSMVICargoEVADestroy",
+    "strTitle": "",
+    "strDesc": "[us] 受损。",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmMVICargoEVAComponentsAndSelf"
+  },
+  {
+    "strName": "MSMVICargoEVADestroyDmg",
+    "strTitle": "",
+    "strDesc": "[us] 被摧毁。",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmEVASuitComponentsShell"
+  }
+]

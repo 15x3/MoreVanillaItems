@@ -1,0 +1,204 @@
+[
+    {
+        "strName":  "ItmMVIVent01",
+        "strNameShort":  "信号通气口",
+        "strItemDef":  "ItmMVIVent01",
+        "strNameFriendly":  "信号通气口",
+        "strDesc":  "由信号控制的通气口。在面板输入端接入任意警报器（氧气/二氧化碳/烟雾/污染物/氮气）：警报触发时自动开启通风，警报解除后自动密封。不接线时作为普通电源通气口使用。",
+        "strType":  "Item",
+        "strLoot":  null,
+        "aInteractions":  [
+                              "MSMVIVent01OpenStart",
+                              "GUIMVIVent"
+                          ],
+        "aStartingConds":  [
+                               "IsHiddenInv=1.0x1",
+                               "IsInstalled=1.0x1",
+                               "IsAirVent=1.0x1",
+                               "IsMVIVent01=1.0x1",
+                               "IsAutomated=1.0x1",
+                               "IsSalvageValueHigh=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "IsRigid=1.0x1",
+                               "IsPowered=1.0x1",
+                               "StatBasePrice=1.0x2335.0",
+                               "StatDismantleProgressMax=1.0x120",
+                               "StatInstallProgressMax=1.0x600",
+                               "StatUninstallProgressMax=1.0x600",
+                               "StatMass=1.0x10",
+                               "StatDamageMax=1.0x10",
+                               "IsCategoryHVAC=1.0x1",
+                               "IsSignalable=1.0x1"
+                           ],
+        "mapCondTolerance":  [],
+        "mapPoints":  [
+                          "RoomA,0,16",
+                          "RoomB,0,-16",
+                          "PowerSource,0,0",
+                          "use,0,0"
+                      ],
+        "mapGUIPropMaps":  [
+                               "Panel A",
+                               "MVIVentSignal",
+                               "Electrical"
+                           ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTMechDestroy,StatDamageMax,1.0",
+                                "Electrical,Electrical"
+                            ],
+        "aTickers":  [
+                         "Power"
+                     ],
+        "strPortraitImg":  "ItmMVIVent01",
+        "jsonPI":  "MVIVent01"
+    },
+    {
+        "strName":  "ItmMVIVent01Off",
+        "strNameShort":  "信号通气口",
+        "strItemDef":  "ItmMVIVent01Off",
+        "strNameFriendly":  "信号通气口（断电）",
+        "strDesc":  "由信号控制的通气口。在面板输入端接入任意警报器（氧气/二氧化碳/烟雾/污染物/氮气）：警报触发时自动开启通风，警报解除后自动密封。不接线时作为普通电源通气口使用。",
+        "strType":  "Item",
+        "strLoot":  null,
+        "aInteractions":  [
+                              "MSMVIVent01OpenStart",
+                              "GUIMVIVent"
+                          ],
+        "aStartingConds":  [
+                               "IsHiddenInv=1.0x1",
+                               "IsInstalled=1.0x1",
+                               "IsAirVent=1.0x1",
+                               "IsMVIVent01=1.0x1",
+                               "IsAutomated=1.0x1",
+                               "IsSalvageValueHigh=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "IsRigid=1.0x1",
+                               "IsOff=1.0x1",
+                               "StatBasePrice=1.0x2335.0",
+                               "StatDismantleProgressMax=1.0x120",
+                               "StatInstallProgressMax=1.0x600",
+                               "StatUninstallProgressMax=1.0x600",
+                               "StatMass=1.0x10",
+                               "StatDamageMax=1.0x10",
+                               "IsCategoryHVAC=1.0x1",
+                               "IsSignalable=1.0x1"
+                           ],
+        "mapCondTolerance":  [],
+        "mapPoints":  [
+                          "RoomA,0,16",
+                          "RoomB,0,-16",
+                          "PowerSource,0,0",
+                          "use,0,0"
+                      ],
+        "mapGUIPropMaps":  [
+                               "Panel A",
+                               "MVIVentSignal",
+                               "Electrical"
+                           ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTMechDestroy,StatDamageMax,1.0",
+                                "Electrical,Electrical"
+                            ],
+        "aTickers":  [
+                         "Power"
+                     ],
+        "strPortraitImg":  "ItmMVIVent01Off",
+        "jsonPI":  "MVIVent01"
+    },
+    {
+        "strName":  "ItmMVIVent01Open",
+        "strNameShort":  "信号通气口",
+        "strItemDef":  "ItmMVIVent01Open",
+        "strNameFriendly":  "信号通气口（开启）",
+        "strDesc":  "由信号控制的通气口，当前处于开启状态，正在舱室之间交换气体。在面板输入端接入任意警报器即可实现自动通风控制。",
+        "strType":  "Item",
+        "strLoot":  null,
+        "aInteractions":  [
+                              "MSMVIVent01CloseStart",
+                              "GUIMVIVent"
+                          ],
+        "aStartingConds":  [
+                               "IsHiddenInv=1.0x1",
+                               "IsInstalled=1.0x1",
+                               "IsAirVent=1.0x1",
+                               "IsMVIVent01=1.0x1",
+                               "IsAutomated=1.0x1",
+                               "IsOpen=1.0x1",
+                               "IsPowered=1.0x1",
+                               "IsSalvageValueHigh=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "IsRigid=1.0x1",
+                               "StatBasePrice=1.0x2335.0",
+                               "StatDismantleProgressMax=1.0x120",
+                               "StatInstallProgressMax=1.0x600",
+                               "StatUninstallProgressMax=1.0x600",
+                               "StatMass=1.0x10",
+                               "StatDamageMax=1.0x10",
+                               "IsCategoryHVAC=1.0x1",
+                               "IsSignalable=1.0x1"
+                           ],
+        "mapCondTolerance":  [],
+        "mapPoints":  [
+                          "RoomA,0,16",
+                          "RoomB,0,-16",
+                          "PowerSource,0,0",
+                          "use,0,0"
+                      ],
+        "aUpdateCommands":  [
+                                "GasExchange,RoomA,RoomB,0.2",
+                                "Destructable,StatDamage,ACTMechDestroy,StatDamageMax,1.0",
+                                "Electrical,Electrical"
+                            ],
+        "mapGUIPropMaps":  [
+                               "Panel A",
+                               "MVIVentSignal",
+                               "Electrical"
+                           ],
+        "aTickers":  [
+                         "Power"
+                     ],
+        "strPortraitImg":  "ItmMVIVent01Open",
+        "jsonPI":  "MVIVent01"
+    },
+    {
+        "strName":  "ItmMVIVent01Loose",
+        "strNameShort":  "信号通气口",
+        "strItemDef":  "ItmMVIVent01Loose",
+        "strNameFriendly":  "信号通气口（未安装）",
+        "strDesc":  "由信号控制的通气口。在面板输入端接入任意警报器（氧气/二氧化碳/烟雾/污染物/氮气）：警报触发时自动开启通风，警报解除后自动密封。不接线时作为普通电源通气口使用。",
+        "strType":  "Item",
+        "aInteractions":  [
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsAirVent=1.0x1",
+                               "IsMVIVent01=1.0x1",
+                               "IsAutomated=1.0x1",
+                               "IsSalvageValueHigh=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "IsRigid=1.0x1",
+                               "IsOff=1.0x1",
+                               "IsCumbersome=1.0x1.0",
+                               "StatBasePrice=1.0x2335.0",
+                               "StatDismantleProgressMax=1.0x120",
+                               "StatInstallProgressMax=1.0x600",
+                               "StatUninstallProgressMax=1.0x600",
+                               "StatMass=1.0x10",
+                               "StatDamageMax=1.0x10",
+                               "IsCategoryHVAC=1.0x1"
+                           ],
+        "mapPoints":  [
+                          "use,0,0"
+                      ],
+        "mapGUIPropMaps":  [],
+        "mapSlotEffects":  [
+                               "drag",
+                               "Blank"
+                           ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTMechDestroy,StatDamageMax,1.0"
+                            ],
+        "strPortraitImg":  "ItmMVIVent01Loose"
+    }
+]

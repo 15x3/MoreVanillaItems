@@ -1,0 +1,36 @@
+[
+    {
+        "strName":  "TIsMVICig01UnlitSlotted",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsCigarette",
+                      "IsMVICig",
+                      "IsSlotted"
+                  ],
+        "aForbids":  [
+                         "IsLit",
+                         "IsInContainer"
+                     ],
+        "aTriggers":  [],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVICigSmokeable",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsCigarette",
+                      "IsMVICig",
+                      "IsSlotted",
+                      "IsLit"
+                  ],
+        "aForbids":  [
+                         "IsStub"
+                     ],
+        "aTriggers":  [],
+        "bAND":  true
+    }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "strName": "MVIVent01",
+    "aInputPts": [
+      "PowerSource"
+    ],
+    "fAmount": 7.6e-5,
+    "strIntPowerOn": "MSMVIVent01OnAllow",
+    "strIntPowerOff": "MSMVIVent01OffAllow",
+    "strShutDownCT": "TIsConnctedSignalledOff",
+    "strUsePowerCT": "TIsReadyUsePower",
+    "strRechargeCT": null,
+    "bAllowExtPower": true
+  }
+]

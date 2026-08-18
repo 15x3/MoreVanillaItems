@@ -1,0 +1,11 @@
+[
+    {
+        "strName":  "IsMVIShower01",
+        "strNameFriendly":  "MVI Shower",
+        "strColor":  "Neutral",
+        "strDesc":  "This object is an MVI-brand sonic shower stall. Cleans without water or power.",
+        "nDisplaySelf":  0,
+        "nDisplayOther":  0,
+        "bPersists":  true
+    }
+]

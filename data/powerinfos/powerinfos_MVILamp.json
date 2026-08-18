@@ -1,0 +1,13 @@
+[
+  {
+    "strName": "MVILamp01",
+    "aInputPts": [],
+    "fAmount": 0.0000000625,
+    "strIntPowerOn": "MSMVILamp01SwitchOnAllow",
+    "strIntPowerOff": "MSMVILamp01SwitchOffAllow",
+    "strUsePowerCT": "TIsReadyUsePower",
+    "strRechargeCT": null,
+    "bAllowExtPower": false,
+    "strPowerSourceCT": "TIsPowerStorageBatteryDisp"
+  }
+]

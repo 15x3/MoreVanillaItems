@@ -1,0 +1,60 @@
+[
+  {
+    "strName": "ACTCookMVICooker01",
+    "strTitle": "烹饪",
+    "strDesc": "[us] 开始用 [them] 烹饪一份热餐。",
+    "strTooltip": "合成一份随机的未来食品热餐。需要几秒钟。",
+    "strActionGroup": "Use",
+    "strTargetPoint": "use",
+    "fTargetPointRange": 2,
+    "strAnim": "Tooling",
+    "strBubble": null,
+    "aInverse": [
+      "ACTCookMVICooker01Allow,[us],[them]"
+    ],
+    "fDuration": 0.00015,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "strRaiseUI": null,
+    "nLogging": 1,
+    "bHumanOnly": true,
+    "bOpener": true,
+    "LootCTsUs": null,
+    "LootCTsThem": null,
+    "LootCondsUs": null,
+    "LootCondsThem": null,
+    "CTTestUs": "TIsHumanAwake",
+    "CTTestThem": "TIsMVICooker01Installed",
+    "aLootItms": [],
+    "objLootModeSwitch": null
+  },
+  {
+    "strName": "ACTCookMVICooker01Allow",
+    "strTitle": "",
+    "strDesc": "[us] 用 [them] 烹饪好了一份热餐。",
+    "strTooltip": "",
+    "strActionGroup": "Use",
+    "strTargetPoint": null,
+    "fTargetPointRange": 2,
+    "strAnim": "Tooling",
+    "strBubble": null,
+    "aInverse": [],
+    "fDuration": 0.003,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "strRaiseUI": null,
+    "nLogging": 1,
+    "bHumanOnly": true,
+    "bOpener": true,
+    "LootCTsUs": null,
+    "LootCTsThem": null,
+    "LootCondsUs": null,
+    "LootCondsThem": null,
+    "CTTestUs": "TIsHumanAwake",
+    "CTTestThem": "TIsMVICooker01Installed",
+    "aLootItms": [
+      "addus,ItmMVICookedFood"
+    ],
+    "objLootModeSwitch": null
+  }
+]

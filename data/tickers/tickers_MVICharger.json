@@ -1,0 +1,9 @@
+[
+  {
+    "strName": "MVIChargerUniFireRisk",
+    "strCondLoot": "CONDTickMVIChargerUniFireRisk",
+    "fPeriod": 0.000278,
+    "fTimeLeft": 0.000278,
+    "bRepeat": true
+  }
+]

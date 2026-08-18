@@ -1,0 +1,22 @@
+[
+  {
+    "strName": "MSDamagePDAMVI",
+    "strTitle": "",
+    "strDesc": "[us] [is] damaged.",
+    "strTargetPoint": null,
+    "fTargetPointRange": 0,
+    "strAnim": null,
+    "strBubble": null,
+    "aInverse": [],
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "LootCTsUs": null,
+    "LootCTsThem": null,
+    "CTTestUs": null,
+    "CTTestThem": null,
+    "aLootItms": [],
+    "objLootModeSwitch": "ItmMVIPDAComponentsAndSelf"
+  }
+]

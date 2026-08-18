@@ -1,0 +1,72 @@
+[
+    {
+        "strName":  "TIsMVICooker01Uninstalled",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVICooker01"
+                  ],
+        "aForbids":  [
+                         "IsInstalled",
+                         "IsDamaged"
+                     ],
+        "aTriggers":  [
+
+                      ],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVICooker01UninstalledDmg",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVICooker01",
+                      "IsDamaged"
+                  ],
+        "aForbids":  [
+                         "IsInstalled"
+                     ],
+        "aTriggers":  [
+
+                      ],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVICooker01Installed",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVICooker01",
+                      "IsInstalled",
+                      "IsPowered"
+                  ],
+        "aForbids":  [
+
+                     ],
+        "aTriggers":  [
+
+                      ],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVICooker01InstalledDmg",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVICooker01",
+                      "IsInstalled",
+                      "IsDamaged"
+                  ],
+        "aForbids":  [
+
+                     ],
+        "aTriggers":  [
+
+                      ],
+        "bAND":  true
+    }
+]

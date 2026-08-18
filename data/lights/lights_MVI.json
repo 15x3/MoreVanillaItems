@@ -1,0 +1,11 @@
+[
+  {
+    "strName": "MVIGlowStick01",
+    "strColor": "SignalGreen",
+    "strImg": "ItmLitGreen",
+    "ptPos": {
+      "x": 0,
+      "y": 0
+    }
+  }
+]

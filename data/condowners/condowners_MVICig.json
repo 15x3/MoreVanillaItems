@@ -1,0 +1,176 @@
+[
+    {
+        "strName":  "ItmMVICig01",
+        "strNameShort":  "孤星香烟",
+        "strItemDef":  "ItmMVICig01",
+        "strNameFriendly":  "孤星武装 “无烟火药” 香烟",
+        "strDesc":  "闻起来有强烈的火药味，抽起来非常容易呛到，但是几乎不会释放任何烟雾，通常抽这种烟——或是能付得起夸张价格的——都是狠人。\n\n“太空陆战队员首选”",
+        "strType":  "Item",
+        "strLoot":  null,
+        "nStackLimit":  20,
+        "aInteractions":  [
+                              "EquipItem",
+                              "ACTLightCigMVI",
+                              "DropItem",
+                              "DropItemStack",
+                              "PickupItem",
+                              "PickupItemStack"
+                          ],
+        "aStartingConds":  [
+                               "IsBurnable=1.0x1.0",
+                               "IsFlexible=1.0x1",
+                               "IsHandheld=1.0x1",
+                               "IsMVI=1.0x1",
+                               "IsMVICig=1.0x1",
+                               "IsCigarette=1.0x1",
+                               "IsNicotine=1.0x1",
+                               "IsDrug=1.0x1",
+                               "IsPartsSmall=1.0x1",
+                               "IsSolid=1.0x1.0",
+                               "StatBasePrice=1.0x15.0",
+                               "StatMass=1.0x0.005",
+                               "StatDamageMax=1.0x1",
+                               "IsCategoryIntoxicants=1.0x1"
+                           ],
+        "mapCondTolerance":  [],
+        "mapPoints":  [],
+        "mapChargeProfiles":  [
+                                  "Melee",
+                                  "MeleeAttackDefaultExtraFragile"
+                              ],
+        "aUpdateCommands":  [],
+        "mapGUIPropMaps":  [],
+        "strPortraitImg":  "ItmMVICig01",
+        "mapSlotEffects":  [
+                               "head_in",
+                               "head_inCigViceroy01",
+                               "heldL",
+                               "Blank",
+                               "heldR",
+                               "Blank"
+                           ],
+        "jsonPI":  null
+    },
+    {
+        "strName":  "ItmMVICig01Lit",
+        "strNameShort":  "孤星香烟",
+        "strItemDef":  "ItmMVICig01Lit",
+        "strNameFriendly":  "孤星武装 “无烟火药” 香烟（点燃）",
+        "strDesc":  "闻起来有强烈的火药味，抽起来非常容易呛到，但是几乎不会释放任何烟雾，通常抽这种烟——或是能付得起夸张价格的——都是狠人。\n\n“太空陆战队员首选”",
+        "strType":  "Item",
+        "strLoot":  null,
+        "aInteractions":  [
+                              "ACTSmokeCigMVI",
+                              "ACTSnuffCig",
+                              "EquipItem",
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsBurnable=1.0x1.0",
+                               "IsIgniter=1.0x1.0",
+                               "IsFlexible=1.0x1",
+                               "IsHandheld=1.0x1",
+                               "IsMVI=1.0x1",
+                               "IsMVICig=1.0x1",
+                               "IsCigarette=1.0x1",
+                               "IsPartsSmall=1.0x1",
+                               "IsNicotine=1.0x1",
+                               "IsDrug=1.0x1",
+                               "IsLit=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "StatBasePrice=1.0x0.0",
+                               "IsNotForSale=1.0x1",
+                               "StatMass=1.0x0.001",
+                               "IsReadyHeat=1.0x1",
+                               "StatHeatArea=1.0x0.000001",
+                               "StatHeatVol=1.0x0.1",
+                               "StatSolidTemp=1.0x400.0",
+                               "StatDamageMax=1.0x1.0",
+                               "StatNicotineUsedMax=1.0x1.0",
+                               "IsCategoryTrash=1.0x1"
+                           ],
+        "aStartingCondRules":  [],
+        "mapCondTolerance":  [],
+        "mapPoints":  [],
+        "mapChargeProfiles":  [
+                                  "Melee",
+                                  "MeleeAttackDefaultExtraFragile"
+                              ],
+        "aUpdateCommands":  [
+                                "GasRespire2,MVICig01Smokeless,null",
+                                "Heater,TIsAirtightNoHuman",
+                                "Destructable,StatNicotineUsed,ACTCigToStub,StatNicotineUsedMax,1.0"
+                            ],
+        "mapGUIPropMaps":  [],
+        "strPortraitImg":  "ItmMVICig01Lit",
+        "mapSlotEffects":  [
+                               "head_in",
+                               "head_inCigViceroy01Lit",
+                               "heldL",
+                               "HeldItmDefaultSoftL",
+                               "heldR",
+                               "HeldItmDefaultSoftR"
+                           ],
+        "aTickers":  [
+                         "CigBurning"
+                     ],
+        "strAudioEmitter":  "",
+        "jsonPI":  null
+    },
+    {
+        "strName":  "ItmMVICigBox01",
+        "strNameShort":  "孤星香烟盒",
+        "strItemDef":  "ItmMVICigBox01",
+        "strNameFriendly":  "孤星武装 “无烟火药” 香烟盒",
+        "strDesc":  "20支装的孤星牌香烟盒\n\n一个非常朴素的，只印着公司logo的香烟盒，为什么一家军火商会推出香烟产品，这一点众说纷纭。几乎不会产生烟雾的特点，让它成为重度烟民在太空中缓解烟瘾的良药。\n\n“当你在太空中缺乏火力、缺乏防御、缺乏尼古丁补给时，切记：孤星武装永远罩着你”",
+        "strType":  "Item",
+        "strLoot":  null,
+        "aInteractions":  [
+                              "Inventory",
+                              "DrawCig",
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsBurnable=1.0x1.0",
+                               "IsFlexible=1.0x1",
+                               "IsHandheld=1.0x1",
+                               "IsMVI=1.0x1",
+                               "IsMVICig=1.0x1",
+                               "IsContainer=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "IsPocketable=1.0x1",
+                               "StatBasePrice=1.0x510.0",
+                               "StatMass=1.0x0.025",
+                               "StatDamageMax=1.0x2",
+                               "IsCategoryIntoxicants=1.0x1"
+                           ],
+        "strContainerCT":  "TIsFitContainerPartsSmall",
+        "nContainerHeight":  1,
+        "nContainerWidth":  1,
+        "mapCondTolerance":  [],
+        "mapPoints":  [],
+        "mapChargeProfiles":  [
+                                  "Melee",
+                                  "MeleeAttackDefaultExtraFragile"
+                              ],
+        "mapAltItemDefs":  [
+                               "IsSolid",
+                               "ItmMVICigBox01"
+                           ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTDefaultDestroy,StatDamageMax,1.0"
+                            ],
+        "mapGUIPropMaps":  [],
+        "strPortraitImg":  "ItmMVICigBox01",
+        "strAudioEmitter":  "ItmMediumPartsGeneralSound03",
+        "mapSlotEffects":  [
+                               "heldL",
+                               "HeldItmDefaultSoftL",
+                               "heldR",
+                               "HeldItmDefaultSoftR"
+                           ],
+        "jsonPI":  null
+    }
+]

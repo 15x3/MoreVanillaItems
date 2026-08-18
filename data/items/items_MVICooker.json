@@ -1,0 +1,102 @@
+[
+    {
+        "strName":  "ItmMVICooker01",
+        "strImg":  "ItmMVICooker01",
+        "strImgNorm":  "ItmMVICooker01n",
+        "strImgDamaged":  "ItmMVICooker01Dmg",
+        "strDmgColor":  "DamageTintNone",
+        "fZScale":  0.74,
+        "nCols":  3,
+        "aSocketAdds":  [
+                            "TILFixtureAdds", "TILFixtureAdds", "TILFixtureAdds",
+                            "TILFixtureAdds", "TILFixtureAdds", "TILFixtureAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank", "Blank", "Blank", "Blank", "Blank",
+                               "Blank", "TILObstruction", "TILObstruction", "TILObstruction", "Blank",
+                               "Blank", "TILObstruction", "TILObstruction", "TILObstruction", "Blank",
+                               "Blank", "Blank", "Blank", "Blank", "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank", "Blank", "Blank", "Blank", "Blank",
+                            "Blank", "TILFloor", "TILFloor", "TILFloor", "Blank",
+                            "Blank", "TILFloor", "TILFloor", "TILFloor", "Blank",
+                            "Blank", "Blank", "Blank", "Blank", "Blank"
+                        ]
+    },
+    {
+        "strName":  "ItmMVICooker01Loose",
+        "strImg":  "ItmMVICooker01Loose",
+        "strImgNorm":  "ItmMVICooker01Loosen",
+        "strImgDamaged":  "ItmMVICooker01DmgLoose",
+        "strDmgColor":  "DamageTintNone",
+        "fZScale":  0.5,
+        "nCols":  3,
+        "aSocketAdds":  [
+                            "TILItemAdds", "TILItemAdds", "TILItemAdds",
+                            "TILItemAdds", "TILItemAdds", "TILItemAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank", "Blank", "Blank", "Blank", "Blank",
+                               "Blank", "TILItemForbids", "TILItemForbids", "TILItemForbids", "Blank",
+                               "Blank", "TILItemForbids", "TILItemForbids", "TILItemForbids", "Blank",
+                               "Blank", "Blank", "Blank", "Blank", "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank", "Blank", "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank", "Blank", "Blank"
+                        ]
+    },
+    {
+        "strName":  "ItmMVICooker01Dmg",
+        "strImg":  "ItmMVICooker01Dmg",
+        "strImgNorm":  "ItmMVICooker01n",
+        "strImgDamaged":  "",
+        "strDmgColor":  "DamageTintDarkGrey",
+        "fZScale":  0.74,
+        "nCols":  3,
+        "aSocketAdds":  [
+                            "TILFixtureAdds", "TILFixtureAdds", "TILFixtureAdds",
+                            "TILFixtureAdds", "TILFixtureAdds", "TILFixtureAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank", "Blank", "Blank", "Blank", "Blank",
+                               "Blank", "TILObstruction", "TILObstruction", "TILObstruction", "Blank",
+                               "Blank", "TILObstruction", "TILObstruction", "TILObstruction", "Blank",
+                               "Blank", "Blank", "Blank", "Blank", "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank", "Blank", "Blank", "Blank", "Blank",
+                            "Blank", "TILFloor", "TILFloor", "TILFloor", "Blank",
+                            "Blank", "TILFloor", "TILFloor", "TILFloor", "Blank",
+                            "Blank", "Blank", "Blank", "Blank", "Blank"
+                        ]
+    },
+    {
+        "strName":  "ItmMVICooker01DmgLoose",
+        "strImg":  "ItmMVICooker01DmgLoose",
+        "strImgNorm":  "ItmMVICooker01Loosen",
+        "strImgDamaged":  "",
+        "strDmgColor":  "DamageTintDarkGrey",
+        "fZScale":  0.5,
+        "nCols":  3,
+        "aSocketAdds":  [
+                            "TILItemAdds", "TILItemAdds", "TILItemAdds",
+                            "TILItemAdds", "TILItemAdds", "TILItemAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank", "Blank", "Blank", "Blank", "Blank",
+                               "Blank", "TILItemForbids", "TILItemForbids", "TILItemForbids", "Blank",
+                               "Blank", "TILItemForbids", "TILItemForbids", "TILItemForbids", "Blank",
+                               "Blank", "Blank", "Blank", "Blank", "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank", "Blank", "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank", "Blank", "Blank"
+                        ]
+    }
+]

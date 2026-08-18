@@ -1,0 +1,78 @@
+[
+  {
+    "strName": "MVIPDA01DmgRepair",
+    "strActionCO": "ItmMVIPDA01Dmg",
+    "strActionGroup": "Work",
+    "strTooltip": "Repairs the MVI Portal-X4 PDA to a functional state.",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsRepairableNotContained",
+    "aInputs": [
+      "TIsScreen=1.0x1",
+      "TIsMobo=1.0x1",
+      "TIsPartsElecSmall=1.0x3"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmMVIPDA01"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressELECTRICS",
+    "strAllowLootCTsThem": "CONDRepairProgressx5",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolSoldering",
+    "strCTThemMultCondUs": "StatInstallRateELECTRICS"
+  },
+  {
+    "strName": "MVIPDA01Dismantle",
+    "strActionCO": "ItmMVIPDA01",
+    "strActionGroup": "Work",
+    "strTooltip": "Carefully deconstructs the MVI Portal-X4 PDA into component parts (Non-reversible).",
+    "strInteractionTemplate": "ACTDismantleTEMP",
+    "CTThem": "TCanBeDismantled",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "strLootOut": "ItmPDAComponents",
+    "strJobType": "dismantle",
+    "strAllowLootCTsUs": "CTWorkProgressELECTRICS",
+    "strAllowLootCTsThem": "CONDDismantleProgress",
+    "strProgressStat": "StatDismantleProgress",
+    "strCTThemMultCondTools": "IsToolSoldering",
+    "strCTThemMultCondUs": "StatInstallRateELECTRICS"
+  },
+  {
+    "strName": "MVIPDA01Undamage",
+    "strActionCO": "ItmMVIPDA01",
+    "strActionGroup": "Work",
+    "strTooltip": "Restores wear and tear on the MVI Portal-X4 PDA.",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmMVIPDA01"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressELECTRICS",
+    "strAllowLootCTsThem": "CONDUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateELECTRICS"
+  }
+]

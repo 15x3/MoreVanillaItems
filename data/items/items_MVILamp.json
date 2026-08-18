@@ -1,0 +1,50 @@
+[
+    {
+        "strName":  "ItmMVILamp01",
+        "strImg":  "ItmMVILamp01",
+        "strImgNorm":  "ItmMVILamp01n",
+        "strImgDamaged":  "",
+        "strDmgColor":  "DamageTintDefault",
+        "fZScale":  0.5,
+        "nCols":  1,
+        "aLights":  [],
+        "aSocketAdds":  [
+                            "TILItemAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank", "Blank", "Blank",
+                               "Blank", "TILItemForbids", "Blank",
+                               "Blank", "Blank", "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank", "Blank", "Blank",
+                            "Blank", "TILFloor", "Blank",
+                            "Blank", "Blank", "Blank"
+                        ]
+    },
+    {
+        "strName":  "ItmMVILamp01On",
+        "strImg":  "ItmMVILamp01On",
+        "strImgNorm":  "ItmMVILamp01n",
+        "strImgDamaged":  "",
+        "strDmgColor":  "DamageTintDefault",
+        "fZScale":  0.5,
+        "nCols":  1,
+        "aLights":  [
+                        "MVILamp01Wide"
+                    ],
+        "aSocketAdds":  [
+                            "TILItemAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank", "Blank", "Blank",
+                               "Blank", "TILItemForbids", "Blank",
+                               "Blank", "Blank", "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank", "Blank", "Blank",
+                            "Blank", "TILFloor", "Blank",
+                            "Blank", "Blank", "Blank"
+                        ]
+    }
+]

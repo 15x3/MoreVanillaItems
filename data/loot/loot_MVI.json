@@ -1,0 +1,542 @@
+[
+  {
+    "strName": "CONDTickMVIChargerUniFireRisk",
+    "aCOs": [
+      "StatFireRisk=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "condition"
+  },
+  {
+    "strName": "ACTMVIChargerUniFireRoll",
+    "aCOs": [
+      "MSMVIChargerUniFireRoll=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ItmMVIChargerUniFireRoll",
+    "aCOs": [
+      "ItmChargerMVIUni=1.0x1",
+      "SysFire=0.04x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ACTMVIChargerUniDamage",
+    "aCOs": [
+      "MSMVIChargerUniDamage=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ACTMVIChargerUniLooseDamage",
+    "aCOs": [
+      "MSMVIChargerUniLooseDamage=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ACTMVIChargerUniDestroy",
+    "aCOs": [
+      "MSMVIChargerUniDestroy=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ACTMVIChargerUniLooseDestroy",
+    "aCOs": [
+      "MSMVIChargerUniLooseDestroy=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ItmMVIChargerUniDamage",
+    "aCOs": [
+      "ItmChargerMVIUniDmg=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVIChargerUniLooseDamage",
+    "aCOs": [
+      "ItmChargerMVIUniDmgLoose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "CONDMVIHeavyEVA",
+    "aCOs": [
+      "IsCrewHeadLamp=1.0x12",
+      "IsWearingEVASuit=1.0x1",
+      "IsBodySealed=1.0x1",
+      "IsFireproof=1.0x1",
+      "IsWearingSuitCooled=1.0x1",
+      "StatBodyInsulation=1.0x0.75",
+      "StatFatigueCoeff=1.0x0.5",
+      "StatSafeTempMax=1.0x100",
+      "-StatSafeTempMin=1.0x207",
+      "-IsBarefoot=1.0x2",
+      "IsWearingPants=1.0x1",
+      "StatMovSpeedPenalty=1.0x0.3"
+    ],
+    "aLoots": [],
+    "strType": "condition"
+  },
+  {
+    "strName": "CONDMVIHeavyEVARemove",
+    "aCOs": [
+      "-IsCrewHeadLamp=1.0x12",
+      "-IsWearingEVASuit=1.0x1",
+      "-IsBodySealed=1.0x1",
+      "-IsFireproof=1.0x1",
+      "-IsWearingSuitCooled=1.0x1",
+      "-StatBodyInsulation=1.0x0.75",
+      "-StatFatigueCoeff=1.0x0.5",
+      "-StatSafeTempMax=1.0x100",
+      "StatSafeTempMin=1.0x207",
+      "IsBarefoot=1.0x2",
+      "-IsWearingPants=1.0x1",
+      "-StatMovSpeedPenalty=1.0x0.3"
+    ],
+    "aLoots": [],
+    "strType": "condition"
+  },
+  {
+    "strName": "CONDMVIHeavyEVAOff",
+    "aCOs": [
+      "IsWearingEVASuit=1.0x1",
+      "IsFireproof=1.0x1",
+      "StatBodyInsulation=1.0x0.75",
+      "StatFatigueCoeff=1.0x0.5",
+      "StatSafeTempMax=1.0x100",
+      "-StatSafeTempMin=1.0x207",
+      "-IsBarefoot=1.0x2",
+      "IsWearingPants=1.0x1",
+      "StatMovSpeedPenalty=1.0x0.3"
+    ],
+    "aLoots": [],
+    "strType": "condition"
+  },
+  {
+    "strName": "CONDMVIHeavyEVAOffRemove",
+    "aCOs": [
+      "-IsWearingEVASuit=1.0x1",
+      "-IsFireproof=1.0x1",
+      "-StatBodyInsulation=1.0x0.75",
+      "-StatFatigueCoeff=1.0x0.5",
+      "-StatSafeTempMax=1.0x100",
+      "StatSafeTempMin=1.0x207",
+      "IsBarefoot=1.0x2",
+      "-IsWearingPants=1.0x1",
+      "-StatMovSpeedPenalty=1.0x0.3"
+    ],
+    "aLoots": [],
+    "strType": "condition"
+  },
+  {
+    "strName": "ItmPocketsMVICargoEVA",
+    "aCOs": [
+      "PocketMVICargoHold=1x1",
+      "PocketEVABatt01=1x1",
+      "PocketEVAO201=1x1",
+      "PocketEVACO201=1x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVIHeavyEVAEmpty",
+    "aCOs": [
+      "OutfitMVIHeavyEVA=1.0x1"
+    ],
+    "aLoots": [],
+    "bSuppress": true,
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVIHeavyEVAOffEmpty",
+    "aCOs": [
+      "OutfitMVIHeavyEVAOff=1.0x1"
+    ],
+    "aLoots": [],
+    "bSuppress": true,
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVICargoEVAEmpty",
+    "aCOs": [
+      "OutfitMVICargoEVA=1.0x1"
+    ],
+    "aLoots": [],
+    "bSuppress": true,
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVICargoEVAOffEmpty",
+    "aCOs": [
+      "OutfitMVICargoEVAOff=1.0x1"
+    ],
+    "aLoots": [],
+    "bSuppress": true,
+    "strType": "item"
+  },
+  {
+    "strName": "ACTMVIHeavyEVADestroy",
+    "aCOs": [
+      "MSMVIHeavyEVADestroy=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ACTMVIHeavyEVADestroyDmg",
+    "aCOs": [
+      "MSMVIHeavyEVADestroyDmg=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ACTMVICargoEVADestroy",
+    "aCOs": [
+      "MSMVICargoEVADestroy=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ACTMVICargoEVADestroyDmg",
+    "aCOs": [
+      "MSMVICargoEVADestroyDmg=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ItmMVIHeavyEVAComponentsAndSelf",
+    "aCOs": [
+      "OutfitMVIHeavyEVADmg=1.0x1"
+    ],
+    "aLoots": [
+      "ItmEVASuitComponents=1.0x1"
+    ],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVICargoEVAComponentsAndSelf",
+    "aCOs": [
+      "OutfitMVICargoEVADmg=1.0x1"
+    ],
+    "aLoots": [
+      "ItmEVASuitComponents=1.0x1"
+    ],
+    "strType": "item"
+  },
+  {
+    "strName": "OutfitMVIHeavyEVAFull",
+    "aCOs": [
+      "OutfitMVIHeavyEVA=1.0x1"
+    ],
+    "aLoots": [
+      "OutfitEVAContents=1.0x1"
+    ],
+    "bNested": true,
+    "strType": "item"
+  },
+  {
+    "strName": "OutfitMVICargoEVAFull",
+    "aCOs": [
+      "OutfitMVICargoEVA=1.0x1"
+    ],
+    "aLoots": [
+      "OutfitEVAContents=1.0x1"
+    ],
+    "bNested": true,
+    "strType": "item"
+  },
+  {
+    "strName": "ACTMVIRCS01Damage",
+    "aCOs": [
+      "MSMVIRCS01Damage=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ACTMVIRCS01LooseDamage",
+    "aCOs": [
+      "MSMVIRCS01LooseDamage=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ItmMVIRCS01Damage",
+    "aCOs": [
+      "ItmMVIRCS01Dmg=1.0x1"
+    ],
+    "aLoots": [
+      "ItmThrusterComponents=1.0x1"
+    ],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVIRCS01LooseDamage",
+    "aCOs": [
+      "ItmMVIRCS01DmgLoose=1.0x1"
+    ],
+    "aLoots": [
+      "ItmThrusterComponents=1.0x1"
+    ],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmTraderSanDiegoMiuraInv",
+    "aCOs": [],
+    "aLoots": [
+      "ItmRCSDistro01Loose=1.0x1",
+      "ItmMVIRCS01Loose=1.0x1"
+    ],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmRandomDamagedParts",
+    "aCOs": [],
+    "aLoots": [
+      "ItmAirPump01DmgLoose=0.03125x1|ItmAlarmCO2DmgLoose=0.03125x1|ItmAlarmN2DmgLoose=0.03125x1|ItmAlarmO2DmgLoose=0.03125x1|ItmAlarmTempDmgLoose=0.03125x1|ItmAntenna01DmgLoose=0.03125x1|ItmAtmoScrubber01DmgLoose=0.03125x1|ItmBattery02DmgLoose=0.03125x1|ItmBedMedical01DmgLoose=0.03125x1|ItmBed01DmgLoose=0.03125x1|ItmChair01DmgLoose=0.03125x1|ItmChair02DmgLoose=0.03125x1|ItmChairStrap01DmgLoose=0.03125x1|ItmCooler01DmgLoose=0.03125x1|ItmHeater01DmgLoose=0.03125x1|ItmFridge01DmgLoose=0.03125x1|ItmDoor01ClosedDmgLoose=0.03125x1|ItmStationNavDmgLoose=0.03125x1|ItmSwitch01DmgLoose=0.03125x1|ItmElectricalBox01DmgLoose=0.03125x1|ItmTowingBrace01DmgLoose=0.03125x1|ItmStrengthTrainer01DmgLoose=0.03125x1|ItmTreadmill01DmgLoose=0.03125x1|ItmChargerBattEVADmgLoose=0.03125x1|ItmArcadeGame01DmgLoose=0.03125x1|ItmRCSCluster01DmgLoose=0.03125x1|ItmBattery02bDmgLoose=0.03125x1|ItmBattery02cDmgLoose=0.03125x1|ItmRCSDistro01DmgLoose=0.03125x1|ItmRCSDistro02DmgLoose=0.03125x1|ItmRandomFusionPart=0.03125x1|ItmNavStationModsRandomAllDmg=0.03125x1|ItmMVIRCS01DmgLoose=0.03125x1"
+    ],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVIPDADataStorageNew",
+    "aCOs": [
+      "DataStore=1x1"
+    ],
+    "aLoots": [
+      "ItmMVIPDACartContainer=1x1"
+    ],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVIPDACartContainer",
+    "aCOs": [
+      "PocketPDACarts01MVI=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ACTPDADamageMVI",
+    "aCOs": [
+      "MSDamagePDAMVI=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "interaction"
+  },
+  {
+    "strName": "ItmMVIPDAComponentsAndSelf",
+    "aCOs": [
+      "ItmMVIPDA01Dmg=1.0x1"
+    ],
+    "aLoots": [
+      "ItmPDAComponents=1.0x1"
+    ],
+    "strType": "item"
+  },
+  {
+    "strName": "CONDMVIShowerClean",
+    "aCOs": [
+      "-StatHygiene=1.0x100",
+      "-StatSelfRespect=1.0x3",
+      "StatPrivacy=1.0x6"
+    ],
+    "aLoots": [],
+    "strType": "condition"
+  },
+  {
+    "strName": "ItmMVICigBox01Contents",
+    "aCOs": [
+      "ItmMVICig01=1.0x20"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVICigBox01New",
+    "aCOs": [
+      "ItmMVICigBox01=1.0x1"
+    ],
+    "aLoots": [
+      "ItmMVICigBox01Contents=1.0x1"
+    ],
+    "bSuppress": true,
+    "bNested": true,
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVICookedFood",
+    "aCOs": [
+      "ItmTrencherKungPaoChicken=0.2x1|ItmTrencherMysteryMeatInSurpriseSauce=0.15x1|ItmTrencherNachoFiesta=0.15x1|ItmTrencherPizzaPouch=0.12x1|ItmTrencherSpicyBuffaloWings=0.1x1|ItmTrencherSweetPotatoCakeGardenSalad=0.1x1|ItmTrencherAcceptableAlgae=0.09x1|ItmTrencherChipotlePorkCheeseSpread=0.09x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVIModKioskAdditions",
+    "aCOs": [],
+    "aLoots": [
+      "ItmMVICryoTank01Loose=1.0x1-2",
+      "ItmMVID2OTank01Loose=1.0x1-2",
+      "ItmMVIHe3Tank01Loose=1.0x1-2",
+      "ItmMVIGlowStick01=1.0x2-6",
+      "ItmMVICooker01Loose=1.0x1-2",
+      "ItmMVICoffeeMachine01Loose=1.0x1",
+      "ItmMVIEnergyDrink=1.0x2-4",
+      "ItmMVIBackpack01=0.5x1",
+      "ItmMVICigBox01New=1.0x1-2",
+      "ItmMVIShower01Loose=1.0x1",
+      "OutfitMVIHeavyEVAFull=0.5x1",
+      "OutfitMVICargoEVAFull=0.5x1",
+      "ItmChargerMVIUniOffLoose=1.0x1"
+    ],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVIBlackMarketAdditions",
+    "aCOs": [],
+    "aLoots": [
+      "ItmMVIPDA01=1.0x1"
+    ],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmOKLGFixer",
+    "aCOs": [
+      "OutfitPS01=0.2x1",
+      "OutfitHelmet02=0.2x1",
+      "OutfitHelmet03=0.2x1",
+      "OutfitHelmet04=0.05x1",
+      "OutfitSuit07=0.15x1",
+      "ItmRCSDistro01Loose=0.2x1",
+      "ItmMVIRCS01Loose=0.2x1",
+      "ItmChargerBattery04OffLoose=0.2x1",
+      "ItmStationNavLoose=0.2x1",
+      "ItmChargerBattEVAOffLoose=0.2x1",
+      "DataBINPDACracker=0.2x1|DataBINRobotCracker=0.2x1"
+    ],
+    "aLoots": [
+      "OutfitEVA01Full=0.2x1|OutfitEVA05Full=0.11x1|OutfitEVA07Full=0.03x1|OutfitEVA08Full=0.03x1|OutfitEVA09Full=0.03x1",
+      "OutfitEVA03Full=0.045x1|OutfitEVA06Full=0.005x1",
+      "ItmWeaponPistolEnergy01=1.0x1-2",
+      "ItmAmmoHullsafe=1.0x20-40",
+      "ItmWeaponShiv01=1.0x1-2",
+      "ItmRandomWeaponMelee=0.7x1-2",
+      "ItmNavStationModsRandomAll=0.7x1-2",
+      "ItmFusionReactorCore01Loose=0.5x1-4",
+      "ItmRandomFusionPart=0.5x1-3",
+      "ItmMVIBlackMarketAdditions=1.0x1"
+    ],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmSupplyKioskInv",
+    "aCOs": [],
+    "aLoots": [
+      "OutfitSuit02=1.0x5",
+      "OutfitTShirt05=1.0x5",
+      "ItmShirtHoodie01=1.0x5",
+      "OutfitTShirtBrand11=1.0x3",
+      "ItmBackpack02=0.5x1",
+      "ItmCrate01=0.5x1-2",
+      "ItmToolBox01=0.5x1-2",
+      "ItmToolBox02=1.0x1-2",
+      "ItmDolly01=1.0x1",
+      "ItmToolWorkLamp01New=1.0x1-2",
+      "ItmToolCrowbar01=1.0x1",
+      "ItmToolScrewDriver01=1.0x1",
+      "ItmToolHacksaw01=1.0x1",
+      "ItmToolSolderingIron01New=1.0x1",
+      "ItmToolDrill01New=1.0x1",
+      "ItmToolGrinder02New=1.0x1",
+      "ItmToolWelder01New=1.0x1",
+      "ItmChargerBattDrill01OffLoose=1.0x1-2",
+      "ItmChargerBattWelder01OffLoose=1.0x1-2",
+      "ItmChargerBattery04OffLoose=1.0x1",
+      "ItmBatteryDrill01=1.0x1-2",
+      "ItmBatteryWelder01=1.0x1-2",
+      "ItmBatteryDisp01=1.0x3-8",
+      "ItmBattery03=1.0x1-3",
+      "ItmBattery02cLoose=1.0x3",
+      "ItmWristPDA01=1.0x1-2",
+      "ItmDataCard01=1.0x1-2",
+      "ItmRandomPDACartStock=1.0x1-2",
+      "ItmWeaponPocketKnife01=1.0x1-2",
+      "ItmOxygenCandle01=1.0x10",
+      "ItmCanisterO2Small=1.0x2-4",
+      "ItmAlarmSmokeOffLoose=1.0x1-3",
+      "ItmFilterCO202=1.0x2-4",
+      "OutfitEVA01Full=1.0x1",
+      "OutfitHelmet03=1.0x1",
+      "OutfitHelmet02=1.0x1",
+      "OutfitPS01=1.0x1-2",
+      "OutfitPS02=0.05x1",
+      "ItmFilterCO201=1.0x2-5",
+      "ItmRTAO2Loose=1.0x2",
+      "ItmRTAN2Loose=1.0x2",
+      "ItmRTACO2Loose=1.0x1-2",
+      "ItmAirPump03OffLoose=1.0x1",
+      "ItmCargoWeb01Loose=1.0x3-6",
+      "ItmRandomTrenchersOriginal=1.0x10",
+      "ItmDrinkPouchWaterNew=1.0x8-14",
+      "ItmRandomDrinkNew=0.25x1",
+      "ItmRandomDrinkNew=0.25x1",
+      "ItmRandomDrinkNew=0.25x1",
+      "ItmRandomDrinkNew=0.25x1",
+      "ItmRandomDrinkLiquor=1.0x1-2",
+      "ItmDrinkFlask01WaterNew=1.0x4-6",
+      "ItmDrinkFlask02WaterNew=1.0x4-8",
+      "ItmCigViceroyBox01New=1.0x2-5",
+      "ItmCigBoxNew=1.0x2-4",
+      "ItmScrapClothClean=1.0x3-6",
+      "ItmHygieneWipes01=1.0x4-10",
+      "ItmRandomToothbrush=0.1x2",
+      "ItmHullPatch01=1.0x8-12",
+      "ItmSealTemp01Loose=1.0x8-12",
+      "ItmToolFireEx01=1.0x1",
+      "ItmFusionABLWall01Loose=1.0x2-3",
+      "ItmRandomClothesSingleTraders=1.0x2-4",
+      "ItmBookEnvManual01=0.5x1-2",
+      "ItmBookFusionManual01=0.5x1-2",
+      "ItmBookPolarisNavManual01=0.5x1-2",
+      "ItmDocumentOgiso01Loose=1.0x1-3",
+      "ItmNavModMap=1.0x1",
+      "ItmNavModTargetData=1.0x1",
+      "ItmNavModControls=1.0x1",
+      "ItmNavModControlToggle=0.5x1",
+      "ItmNavModDiagnostics=0.5x1",
+      "ItmNavModEngineMode=0.5x1",
+      "ItmNavModWarnings=1.0x1",
+      "ItmNavModTransponder=1.0x1",
+      "ItmNavModTimeZoom=0.5x1",
+      "ItmNavModCoursePlot=0.5x1",
+      "ItmNavModTorchDrive=0.5x1",
+      "ItmNavModFlightDynamics=0.2x1",
+      "ItmNavModDisplayControls=0.5x1",
+      "ItmNavModReserves=1.0x1",
+      "ItmNavModSensorsMFD=0.5x1",
+      "ItmNavModDuhrt=0.3x1",
+      "ItmNavModMooringControl=0.5x1",
+      "ItmMVIModKioskAdditions=1.0x1"
+    ],
+    "strType": "item"
+  }
+]

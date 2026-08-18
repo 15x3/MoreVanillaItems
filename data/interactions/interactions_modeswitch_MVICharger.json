@@ -1,0 +1,74 @@
+[
+  {
+    "strName": "MSChargerMVIUniSwitchOffAllow",
+    "strTitle": "",
+    "strDesc": "[us] 关闭。",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "CTTestUs": "TIsChargerMVIUniOn",
+    "objLootModeSwitch": "ItmChargerMVIUniOff"
+  },
+  {
+    "strName": "MSChargerMVIUniSwitchOnAllow",
+    "strTitle": "",
+    "strDesc": "[us] 开机。",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "CTTestUs": "TIsChargerMVIUniOff",
+    "objLootModeSwitch": "ItmChargerMVIUni"
+  },
+  {
+    "strName": "MSMVIChargerUniDamage",
+    "strTitle": "",
+    "strDesc": "[us] 受损。",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmMVIChargerUniDamage"
+  },
+  {
+    "strName": "MSMVIChargerUniLooseDamage",
+    "strTitle": "",
+    "strDesc": "[us] 受损。",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmMVIChargerUniLooseDamage"
+  },
+  {
+    "strName": "MSMVIChargerUniDestroy",
+    "strTitle": "",
+    "strDesc": "[us] 被摧毁。",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmBattChargerComponentsShell"
+  },
+  {
+    "strName": "MSMVIChargerUniLooseDestroy",
+    "strTitle": "",
+    "strDesc": "[us] 被摧毁。",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmBattChargerComponentsShell"
+  },
+  {
+    "strName": "MSMVIChargerUniFireRoll",
+    "strTitle": "",
+    "strDesc": "[us] 内部过热。",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmMVIChargerUniFireRoll"
+  }
+]

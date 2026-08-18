@@ -1,0 +1,173 @@
+[
+    {
+        "strName":  "TIsMVICryoTank01Uninstalled",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVICryoTank01"
+                  ],
+        "aForbids":  [
+                         "IsInstalled",
+                         "IsDamaged"
+                     ],
+        "aTriggers":  [
+
+                      ],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVICryoTank01UninstalledDmg",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVICryoTank01",
+                      "IsDamaged"
+                  ],
+        "aForbids":  [
+                         "IsInstalled"
+                     ],
+        "aTriggers":  [
+
+                      ],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVICryoTank01UninstalledDmgNotInContainer",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVICryoTank01",
+                      "IsDamaged"
+                  ],
+        "aForbids":  [
+                         "IsInstalled",
+                         "IsInContainer"
+                     ],
+        "aTriggers":  [
+
+                      ],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVICryoTank01Installed",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVICryoTank01",
+                      "IsInstalled"
+                  ],
+        "aForbids":  [
+
+                     ],
+        "aTriggers":  [
+
+                      ],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVICryoTank01InstalledDmg",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVICryoTank01",
+                      "IsInstalled",
+                      "IsDamaged"
+                  ],
+        "aForbids":  [
+
+                     ],
+        "aTriggers":  [
+
+                      ],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVID2OTank01Uninstalled",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVID2OTank01"
+                  ],
+        "aForbids":  [
+                         "IsInstalled",
+                         "IsDamaged"
+                     ],
+        "aTriggers":  [
+
+                      ],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVID2OTank01Installed",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVID2OTank01",
+                      "IsInstalled"
+                  ],
+        "aForbids":  [
+
+                     ],
+        "aTriggers":  [
+
+                      ],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVIHe3Tank01Uninstalled",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVIHe3Tank01"
+                  ],
+        "aForbids":  [
+                         "IsInstalled",
+                         "IsDamaged"
+                     ],
+        "aTriggers":  [
+
+                      ],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVIHe3Tank01Installed",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVIHe3Tank01",
+                      "IsInstalled"
+                  ],
+        "aForbids":  [
+
+                     ],
+        "aTriggers":  [
+
+                      ],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVIGlowStick01",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVIGlowStick01"
+                  ],
+        "aForbids":  [
+
+                     ],
+        "aTriggers":  [
+
+                      ],
+        "bAND":  true
+    }
+]

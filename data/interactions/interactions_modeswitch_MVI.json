@@ -1,0 +1,22 @@
+[
+  {
+    "strName": "MSMVICryoTank01Dmg",
+    "strTitle": "",
+    "strDesc": "[us] [is] damaged.",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmMVICryoTank01Dmg"
+  },
+  {
+    "strName": "MSMVICryoTank01LooseDmg",
+    "strTitle": "",
+    "strDesc": "[us] [is] damaged.",
+    "fDuration": 0.0,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "nLogging": 1,
+    "objLootModeSwitch": "ItmMVICryoTank01DmgLoose"
+  }
+]

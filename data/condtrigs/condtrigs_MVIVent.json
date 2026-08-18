@@ -1,0 +1,85 @@
+[
+    {
+        "strName":  "TIsMVIVent01Uninstalled",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVIVent01"
+                  ],
+        "aForbids":  [
+                         "IsInstalled",
+                         "IsDamaged"
+                     ],
+        "aTriggers":  [],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVIVent01Installed",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVIVent01",
+                      "IsInstalled"
+                  ],
+        "aForbids":  [],
+        "aTriggers":  [],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVIVent01Off",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVIVent01",
+                      "IsOff"
+                  ],
+        "aForbids":  [],
+        "aTriggers":  [],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVIVent01NotOff",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVIVent01"
+                  ],
+        "aForbids":  [
+                         "IsOff"
+                     ],
+        "aTriggers":  [],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVIVent01Open",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVIVent01",
+                      "IsOpen"
+                  ],
+        "aForbids":  [],
+        "aTriggers":  [],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVIVent01Closed",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVIVent01",
+                      "IsInstalled"
+                  ],
+        "aForbids":  [
+                         "IsOpen"
+                     ],
+        "aTriggers":  [],
+        "bAND":  true
+    }
+]

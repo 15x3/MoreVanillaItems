@@ -1,0 +1,95 @@
+[
+  {
+    "strName": "HeldItmMVIGlowStick01L",
+    "strSlotImage": "paperdoll/held/bodyMVIGlowStick",
+    "strSlotImageUnder": null,
+    "strIASlot": null,
+    "strIAUnslot": null,
+    "strIASlotParents": "SLOTWieldDefaultL",
+    "strIAUnslotParents": "UNSLOTWieldDefaultL",
+    "mapMeshTextures": []
+  },
+  {
+    "strName": "HeldItmMVIGlowStick01R",
+    "strSlotImage": "paperdoll/held/bodyMVIGlowStick",
+    "strSlotImageUnder": null,
+    "strIASlot": null,
+    "strIAUnslot": null,
+    "strIASlotParents": "SLOTWieldDefaultR",
+    "strIAUnslotParents": "UNSLOTWieldDefaultR",
+    "bMirror": true,
+    "mapMeshTextures": []
+  },
+  {
+    "strName": "HeldItmMVIGlowStick01OnL",
+    "strSlotImage": "paperdoll/held/bodyMVIGlowStickOn",
+    "strSlotImageUnder": null,
+    "strIASlot": null,
+    "strIAUnslot": null,
+    "strIASlotParents": "SLOTWieldDefaultL",
+    "strIAUnslotParents": "UNSLOTWieldDefaultL",
+    "mapMeshTextures": []
+  },
+  {
+    "strName": "HeldItmMVIGlowStick01OnR",
+    "strSlotImage": "paperdoll/held/bodyMVIGlowStickOn",
+    "strSlotImageUnder": null,
+    "strIASlot": null,
+    "strIAUnslot": null,
+    "strIASlotParents": "SLOTWieldDefaultR",
+    "strIAUnslotParents": "UNSLOTWieldDefaultR",
+    "bMirror": true,
+    "mapMeshTextures": []
+  },
+  {
+    "strName": "HeldItmMVIEnergyDrinkL",
+    "strSlotImage": "paperdoll/held/bodyMVIEnergyDrink",
+    "strSlotImageUnder": null,
+    "strIASlot": null,
+    "strIAUnslot": null,
+    "strIASlotParents": "SLOTWieldDefaultL",
+    "strIAUnslotParents": "UNSLOTWieldDefaultL",
+    "mapMeshTextures": []
+  },
+  {
+    "strName": "HeldItmMVIEnergyDrinkR",
+    "strSlotImage": "paperdoll/held/bodyMVIEnergyDrink",
+    "strSlotImageUnder": null,
+    "strIASlot": null,
+    "strIAUnslot": null,
+    "strIASlotParents": "SLOTWieldDefaultR",
+    "strIAUnslotParents": "UNSLOTWieldDefaultR",
+    "bMirror": true,
+    "mapMeshTextures": []
+  },
+  {
+    "strName": "BackpackMVIFull",
+    "strSlotImage": "paperdoll/ItmMVIBackpack01Med",
+    "strSlotImageUnder": null,
+    "strIASlot": null,
+    "strIAUnslot": null,
+    "strIASlotParents": null,
+    "strIAUnslotParents": null,
+    "mapMeshTextures": []
+  },
+  {
+    "strName": "HeldBackpackMVIL",
+    "strSlotImage": "paperdoll/ItmMVIBackpack01Med",
+    "strSlotImageUnder": null,
+    "strIASlot": null,
+    "strIAUnslot": null,
+    "strIASlotParents": "SLOTWieldDefaultL",
+    "strIAUnslotParents": "UNSLOTWieldDefaultL",
+    "mapMeshTextures": []
+  },
+  {
+    "strName": "HeldBackpackMVIR",
+    "strSlotImage": "paperdoll/ItmMVIBackpack01Med",
+    "strSlotImageUnder": null,
+    "strIASlot": null,
+    "strIAUnslot": null,
+    "strIASlotParents": "SLOTWieldDefaultR",
+    "strIAUnslotParents": "UNSLOTWieldDefaultR",
+    "mapMeshTextures": []
+  }
+]

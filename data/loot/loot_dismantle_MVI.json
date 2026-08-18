@@ -1,0 +1,22 @@
+[
+  {
+    "strName": "CryoStorageTankIntactDismantle",
+    "aCOs": [
+      "ItmScrapSteel=1.0x4",
+      "ItmPartsMechSmall01=1.0x6",
+      "ItmHeatSink01=1.0x2",
+      "ItmScrapTrash=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "CryoStorageTankDamagedDismantle",
+    "aCOs": [
+      "ItmScrapSteel=1.0x2",
+      "ItmPartsMechSmall01=1.0x3"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  }
+]

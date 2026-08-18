@@ -1,0 +1,114 @@
+[
+    {
+        "strName":  "ItmMVIVent01",
+        "strImg":  "ItmMVIVent01",
+        "strImgNorm":  "ItmMVIVent01n",
+        "strImgDamaged":  "",
+        "strDmgColor":  "DamageTintLightBlack",
+        "fZScale":  0.75,
+        "nCols":  1,
+        "aLights":  [
+                        "BattRed2"
+                    ],
+        "aSocketAdds":  [
+                            "TILWallDecoAdds",
+                            "TILFixtureAdds",
+                            "TILWallDecoAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank", "Blank", "Blank",
+                               "Blank", "Blank", "Blank",
+                               "Blank", "TILFixture", "Blank",
+                               "Blank", "Blank", "Blank",
+                               "Blank", "Blank", "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank",
+                            "Blank", "TILWall", "Blank",
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank"
+                        ]
+    },
+    {
+        "strName":  "ItmMVIVent01Off",
+        "strImg":  "ItmMVIVent01Off",
+        "strImgNorm":  "ItmMVIVent01n",
+        "strImgDamaged":  "",
+        "strDmgColor":  "DamageTintLightBlack",
+        "fZScale":  0.75,
+        "nCols":  1,
+        "aSocketAdds":  [
+                            "TILWallDecoAdds",
+                            "TILFixtureAdds",
+                            "TILWallDecoAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank", "Blank", "Blank",
+                               "Blank", "Blank", "Blank",
+                               "Blank", "TILFixture", "Blank",
+                               "Blank", "Blank", "Blank",
+                               "Blank", "Blank", "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank",
+                            "Blank", "TILWall", "Blank",
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank"
+                        ]
+    },
+    {
+        "strName":  "ItmMVIVent01Open",
+        "strImg":  "ItmMVIVent01Open",
+        "strImgNorm":  "ItmMVIVent01n",
+        "strImgDamaged":  "",
+        "strDmgColor":  "DamageTintLightBlack",
+        "fZScale":  0.75,
+        "nCols":  1,
+        "aLights":  [
+                        "BattGreen2"
+                    ],
+        "aSocketAdds":  [
+                            "TILWallDecoAdds",
+                            "TILFixtureAdds",
+                            "TILWallDecoAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank", "Blank", "Blank",
+                               "Blank", "Blank", "Blank",
+                               "Blank", "TILFixture", "Blank",
+                               "Blank", "Blank", "Blank",
+                               "Blank", "Blank", "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank",
+                            "Blank", "TILWall", "Blank",
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank"
+                        ]
+    },
+    {
+        "strName":  "ItmMVIVent01Loose",
+        "strImg":  "ItmMVIVent01Loose",
+        "strImgNorm":  "ItmMVIVent01Loosen",
+        "strImgDamaged":  "",
+        "strDmgColor":  "DamageTintLightBlack",
+        "fZScale":  0.5,
+        "nCols":  1,
+        "aSocketAdds":  [
+                            "TILItemAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank", "Blank", "Blank",
+                               "Blank", "TILItemForbids", "Blank",
+                               "Blank", "Blank", "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank"
+                        ]
+    }
+]

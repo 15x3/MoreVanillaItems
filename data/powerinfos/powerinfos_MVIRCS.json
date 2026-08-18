@@ -1,0 +1,15 @@
+[
+  {
+    "strName": "MVIRCS01",
+    "aInputPts": [
+      "Power"
+    ],
+    "fAmount": 2.78e-6,
+    "strIntPowerOn": "MSMVIRCS01OnAllow",
+    "strIntPowerOff": "MSMVIRCS01OffAllow",
+    "strShutDownCT": "TIsConnctedSignalledOff",
+    "strUsePowerCT": "TIsReadyUsePower",
+    "strRechargeCT": null,
+    "bAllowExtPower": true
+  }
+]

@@ -1,0 +1,161 @@
+[
+    {
+        "strName":  "ItmMVIPDA01",
+        "strNameShort":  "改造款PDA",
+        "strItemDef":  "ItmWristPDA01",
+        "strNameFriendly":  "“X4” 改造款仁宝PDA",
+        "strDesc":  "针对芯片插槽进行了升级，可以支持同时插入4个芯片，仁宝的信息安全政策禁止任何用户私自修改产品，因此这种绕开监管的PDA只在黑市少量流通",
+        "strType":  "Item",
+        "strLoot":  "ItmMVIPDADataStorageNew",
+        "aInteractions":  [
+                              "GUIComputer",
+                              "Inventory",
+                              "SeekIntimacySolo",
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsComputer=1.0x1",
+                               "IsPDA=1.0x1",
+                               "IsPairable=1.0x1",
+                               "IsSolid=1.0x1.0",
+                               "IsRenbao=1.0x1.0",
+                               "IsMVI=1.0x1",
+                               "IsPocketable=1.0x1.0",
+                               "IsClippable=1.0x1.0",
+                               "StatComputerCPUArchitecture=1x0.5",
+                               "StatComputerCPUCores=1.0x32",
+                               "StatComputerDataStorage=1.0x4.0",
+                               "StatComputerNRAM=1.0x1",
+                               "StatBasePrice=1.0x15000",
+                               "StatDismantleProgressMax=1.0x230",
+                               "StatMass=1.0x0.45",
+                               "StatDamageMax=1.0x2",
+                               "IsTechnology=1.0x1",
+                               "IsCategoryElectronics=1.0x1"
+                           ],
+        "mapCondTolerance":  [],
+        "mapPoints":  [],
+        "mapChargeProfiles":  [
+                                  "HackPDA",
+                                  "ItmWristPDAHackPDA",
+                                  "HackRobot",
+                                  "ItmWristPDAHackRobot",
+                                  "Melee",
+                                  "MeleeAttackDefaultFragile"
+                              ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTPDADamageMVI,StatDamageMax,1.0"
+                            ],
+        "aSlotsWeHave":  [
+                              "data",
+                              "pdaCards"
+                          ],
+        "mapGUIPropMaps":  [
+                               "Computer",
+                               "Computer",
+                               "PDA Home",
+                               "PDA Home"
+                           ],
+        "strPortraitImg":  "paperdoll/held/portWristPDA01",
+        "strAudioEmitter":  "ItmMediumPartsGeneralSound01",
+        "mapSlotEffects":  [
+                               "wristL",
+                               "WristPDA01Full",
+                               "heldL",
+                               "HeldLWristPDA01On",
+                               "heldR",
+                               "HeldRWristPDA01On"
+                           ],
+        "jsonPI":  null
+    },
+    {
+        "strName":  "ItmMVIPDA01Dmg",
+        "strNameShort":  "改造款PDA",
+        "strItemDef":  "ItmWristPDA01Dmg",
+        "strNameFriendly":  "“X4” 改造款仁宝PDA",
+        "strDesc":  "针对芯片插槽进行了升级，可以支持同时插入4个芯片，仁宝的信息安全政策禁止任何用户私自修改产品，因此这种绕开监管的PDA只在黑市少量流通",
+        "strType":  "Item",
+        "strLoot":  "ItmMVIPDADataStorageNew",
+        "aInteractions":  [
+                              "Inventory",
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsDamaged=1.0x1",
+                               "IsComputer=1.0x1",
+                               "IsPDA=1.0x1",
+                               "IsPairable=1.0x1",
+                               "IsSolid=1.0x1.0",
+                               "IsRenbao=1.0x1.0",
+                               "IsMVI=1.0x1",
+                               "IsPocketable=1.0x1.0",
+                               "IsClippable=1.0x1.0",
+                               "StatComputerCPUArchitecture=1x0.5",
+                               "StatComputerCPUCores=1.0x32",
+                               "StatComputerDataStorage=1.0x4.0",
+                               "StatComputerNRAM=1.0x1",
+                               "StatBasePrice=1.0x32",
+                               "StatDismantleProgressMax=1.0x230",
+                               "StatRepairProgressMax=1.0x650",
+                               "StatMass=1.0x0.45",
+                               "StatDamageMax=1.0x6",
+                               "IsTechnology=1.0x1",
+                               "IsCategoryElectronics=1.0x1"
+                           ],
+        "mapCondTolerance":  [],
+        "mapPoints":  [],
+        "mapChargeProfiles":  [
+                                  "Melee",
+                                  "MeleeAttackDefault"
+                              ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTPDADestroy,StatDamageMax,1.0"
+                            ],
+        "aSlotsWeHave":  [
+                              "data",
+                              "pdaCards"
+                          ],
+        "mapGUIPropMaps":  [],
+        "strPortraitImg":  "paperdoll/held/portWristPDA01Dmg02",
+        "mapSlotEffects":  [
+                               "wristL",
+                               "WristPDA01DmgFull",
+                               "heldL",
+                               "HeldLWristPDA01Dmg",
+                               "heldR",
+                               "HeldRWristPDA01Dmg"
+                           ],
+        "jsonPI":  null
+    },
+    {
+        "strName":  "PocketPDACarts01MVI",
+        "strNameShort":  "芯片舱",
+        "strItemDef":  "Blank",
+        "strDesc":  "扩展的四格芯片舱。",
+        "strNameFriendly":  "“X4” 芯片舱",
+        "strType":  "Item",
+        "strLoot":  null,
+        "nStackLimit":  1,
+        "aInteractions":  [],
+        "aStartingConds":  [
+                               "IsContainer=1.0x1",
+                               "IsPDACartContainer=1.0x1",
+                               "IsSystem=1.0x1"
+                           ],
+        "bSlotLocked":  true,
+        "strContainerCT":  "TIsPDACartridge",
+        "nContainerHeight":  2,
+        "nContainerWidth":  2,
+        "mapPoints":  [],
+        "mapGUIPropMaps":  null,
+        "strPortraitImg":  "blank",
+        "strAudioEmitter":  "ItmBatteryGeneralSound",
+        "mapSlotEffects":  [
+                               "pdaCards",
+                               "Blank"
+                           ],
+        "jsonPI":  null
+    }
+]

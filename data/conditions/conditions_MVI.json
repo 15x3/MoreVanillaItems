@@ -1,0 +1,38 @@
+[
+    {
+        "strName":  "IsMVICryoTank01",
+        "strNameFriendly":  "Cryo Storage Tank",
+        "strColor":  "CryoBlue",
+        "strDesc":  "This object is a cryogenic storage tank, maintaining gases at extremely low temperatures for high-density storage.",
+        "nDisplaySelf":  0,
+        "nDisplayOther":  0,
+        "bPersists":  true
+    },
+    {
+        "strName":  "IsMVID2OTank01",
+        "strNameFriendly":  "D2O Storage Tank",
+        "strColor":  "Neutral",
+        "strDesc":  "This object is a D2O (heavy water) storage tank for fusion reactor fuel.",
+        "nDisplaySelf":  0,
+        "nDisplayOther":  0,
+        "bPersists":  true
+    },
+    {
+        "strName":  "IsMVIHe3Tank01",
+        "strNameFriendly":  "He3 Storage Tank",
+        "strColor":  "Neutral",
+        "strDesc":  "This object is a Helium-3 storage tank for fusion reactor fuel.",
+        "nDisplaySelf":  0,
+        "nDisplayOther":  0,
+        "bPersists":  true
+    },
+    {
+        "strName":  "IsMVIGlowStick01",
+        "strNameFriendly":  "Glow Stick",
+        "strColor":  "Neutral",
+        "strDesc":  "This object is a chemical glow stick.",
+        "nDisplaySelf":  0,
+        "nDisplayOther":  0,
+        "bPersists":  true
+    }
+]

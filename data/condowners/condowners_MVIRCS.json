@@ -1,0 +1,230 @@
+[
+    {
+        "strName":  "ItmMVIRCS01",
+        "strNameShort":  "推进器",
+        "strItemDef":  "ItmMVIRCS01",
+        "strNameFriendly":  "三浦 “台风” RCS推进器组件",
+        "strDesc":  "三浦公司倒闭前的最后一款产品：“台风” 竞速级RCS推进器。\n拥有比哈沃森推进器多50%的推力，三浦原希望借助这款推进器一举占领竞速赛艇的改装市场，但推出后却受到了同样推崇速度的金星海盗的欢迎。\n由于大多数台风RCS不是在竞速事故中彻底报废就是在战斗中被激光打穿，目前存世量比“九头蛇”还要稀少。",
+        "strType":  "Item",
+        "strLoot":  null,
+        "aInteractions":  [],
+        "aStartingConds":  [
+                               "IsHalvorson=1.0x1",
+                               "IsHiddenInv=1.0x1",
+                               "IsInstalled=1.0x1",
+                               "IsMVI=1.0x1",
+                               "IsMVIRCS01=1.0x1",
+                               "IsNonHighlightable=1.0x1",
+                               "IsRCSCluster=1.0x1",
+                               "IsSalvageValueHigh=1.0x1.0",
+                               "IsShipSpecialItem=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "StatThrustStrength=1.0x1.5",
+                               "StatBasePrice=1.0x16133.00",
+                               "StatDismantleProgressMax=1.0x150",
+                               "StatInstallProgressMax=1.0x1000",
+                               "StatUninstallProgressMax=1.0x1000",
+                               "StatMass=1.0x28.0",
+                               "IsPowered=1.0x1",
+                               "StatDamageMax=1.0x6",
+                               "IsMechanical=1.0x1",
+                               "IsCategoryControlSystems=1.0x1",
+                               "IsSignalable=1.0x1"
+                           ],
+        "mapCondTolerance":  [],
+        "mapPoints":  [
+                          "Power,0,0"
+                      ],
+        "mapGUIPropMaps":  [
+                               "Electrical"
+                           ],
+        "strPortraitImg":  "ItmMVIRCS01",
+        "aTickers":  [
+                         "Power"
+                     ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTMVIRCS01Damage,StatDamageMax,1.0",
+                                "Electrical,Electrical"
+                            ],
+        "jsonPI":  "MVIRCS01",
+        "strAudioEmitter":  null
+    },
+    {
+        "strName":  "ItmMVIRCS01Off",
+        "strNameShort":  "推进器",
+        "strItemDef":  "ItmMVIRCS01Off",
+        "strNameFriendly":  "三浦 “台风” RCS推进器组件（关闭）",
+        "strDesc":  "三浦公司倒闭前的最后一款产品：“台风” 竞速级RCS推进器。\n拥有比哈沃森推进器多50%的推力，三浦原希望借助这款推进器一举占领竞速赛艇的改装市场，但推出后却受到了同样推崇速度的金星海盗的欢迎。\n由于大多数台风RCS不是在竞速事故中彻底报废就是在战斗中被激光打穿，目前存世量比“九头蛇”还要稀少。",
+        "strType":  "Item",
+        "strLoot":  null,
+        "aInteractions":  [],
+        "aStartingConds":  [
+                               "IsHalvorson=1.0x1",
+                               "IsHiddenInv=1.0x1",
+                               "IsInstalled=1.0x1",
+                               "IsMVI=1.0x1",
+                               "IsMVIRCS01=1.0x1",
+                               "IsNonHighlightable=1.0x1",
+                               "IsOff=1.0x1",
+                               "IsRCSCluster=1.0x1",
+                               "IsSalvageValueHigh=1.0x1.0",
+                               "IsShipSpecialItem=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "StatThrustStrength=1.0x1.5",
+                               "StatBasePrice=1.0x16133.00",
+                               "StatDismantleProgressMax=1.0x150",
+                               "StatInstallProgressMax=1.0x1000",
+                               "StatUninstallProgressMax=1.0x1000",
+                               "StatMass=1.0x28.0",
+                               "StatDamageMax=1.0x6",
+                               "IsMechanical=1.0x1",
+                               "IsCategoryControlSystems=1.0x1",
+                               "IsSignalable=1.0x1"
+                           ],
+        "mapCondTolerance":  [],
+        "mapPoints":  [
+                          "Power,0,0"
+                      ],
+        "mapGUIPropMaps":  [
+                               "Electrical"
+                           ],
+        "strPortraitImg":  "ItmMVIRCS01",
+        "aTickers":  [
+                         "Power"
+                     ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTMVIRCS01Damage,StatDamageMax,1.0",
+                                "Electrical,Electrical"
+                            ],
+        "jsonPI":  "MVIRCS01",
+        "strAudioEmitter":  null
+    },
+    {
+        "strName":  "ItmMVIRCS01Loose",
+        "strNameShort":  "推进器",
+        "strItemDef":  "ItmMVIRCS01Loose",
+        "strNameFriendly":  "三浦 “台风” RCS推进器组件（未安装）",
+        "strDesc":  "三浦公司倒闭前的最后一款产品：“台风” 竞速级RCS推进器。\n拥有比哈沃森推进器多50%的推力，三浦原希望借助这款推进器一举占领竞速赛艇的改装市场，但推出后却受到了同样推崇速度的金星海盗的欢迎。\n由于大多数台风RCS不是在竞速事故中彻底报废就是在战斗中被激光打穿，目前存世量比“九头蛇”还要稀少。",
+        "strType":  "Item",
+        "aInteractions":  [
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsHalvorson=1.0x1",
+                               "IsMVI=1.0x1",
+                               "IsMVIRCS01=1.0x1",
+                               "IsOff=1.0x1",
+                               "IsRCSCluster=1.0x1",
+                               "IsSalvageValueHigh=1.0x1.0",
+                               "IsShipSpecialItem=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "IsCumbersome=1.0x1.0",
+                               "StatThrustStrength=1.0x1.5",
+                               "StatBasePrice=1.0x16133.00",
+                               "StatDismantleProgressMax=1.0x150",
+                               "StatInstallProgressMax=1.0x1000",
+                               "StatUninstallProgressMax=1.0x1000",
+                               "StatMass=1.0x28.0",
+                               "StatDamageMax=1.0x6",
+                               "IsMechanical=1.0x1",
+                               "IsCategoryControlSystems=1.0x1"
+                           ],
+        "mapPoints":  [],
+        "mapGUIPropMaps":  [],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTMVIRCS01LooseDamage,StatDamageMax,1.0"
+                            ],
+        "mapSlotEffects":  [
+                               "drag",
+                               "Blank"
+                           ],
+        "strPortraitImg":  "ItmMVIRCS01Loose"
+    },
+    {
+        "strName":  "ItmMVIRCS01Dmg",
+        "strNameShort":  "推进器",
+        "strItemDef":  "ItmMVIRCS01Dmg",
+        "strNameFriendly":  "三浦 “台风” RCS推进器组件（受损）",
+        "strDesc":  "三浦公司倒闭前的最后一款产品：“台风” 竞速级RCS推进器。\n拥有比哈沃森推进器多50%的推力，三浦原希望借助这款推进器一举占领竞速赛艇的改装市场，但推出后却受到了同样推崇速度的金星海盗的欢迎。\n由于大多数台风RCS不是在竞速事故中彻底报废就是在战斗中被激光打穿，目前存世量比“九头蛇”还要稀少。",
+        "strType":  "Item",
+        "strLoot":  null,
+        "aInteractions":  [],
+        "aStartingConds":  [
+                               "IsHalvorson=1.0x1",
+                               "IsHiddenInv=1.0x1",
+                               "IsInstalled=1.0x1",
+                               "IsMVI=1.0x1",
+                               "IsMVIRCS01=1.0x1",
+                               "IsNonHighlightable=1.0x1",
+                               "IsOff=1.0x1",
+                               "IsRCSCluster=1.0x1",
+                               "IsSalvageValueHigh=1.0x1.0",
+                               "IsShipSpecialItem=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "StatBasePrice=1.0x3665.00",
+                               "StatDismantleProgressMax=1.0x50",
+                               "StatInstallProgressMax=1.0x1000",
+                               "StatUninstallProgressMax=1.0x1000",
+                               "StatRepairProgressMax=1.0x3000",
+                               "StatMass=1.0x28.0",
+                               "StatDamageMax=1.0x25",
+                               "IsMechanical=1.0x1",
+                               "IsCategoryControlSystems=1.0x1"
+                           ],
+        "mapCondTolerance":  [],
+        "mapPoints":  [],
+        "mapGUIPropMaps":  [
+                               "Electrical"
+                           ],
+        "strPortraitImg":  "ItmMVIRCS01Dmg",
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTRCSCluster01Destroy,StatDamageMax,1.0"
+                            ],
+        "jsonPI":  "MVIRCS01",
+        "strAudioEmitter":  null
+    },
+    {
+        "strName":  "ItmMVIRCS01DmgLoose",
+        "strNameShort":  "推进器",
+        "strItemDef":  "ItmMVIRCS01DmgLoose",
+        "strNameFriendly":  "三浦 “台风” RCS推进器组件（未安装，受损）",
+        "strDesc":  "三浦公司倒闭前的最后一款产品：“台风” 竞速级RCS推进器。\n拥有比哈沃森推进器多50%的推力，三浦原希望借助这款推进器一举占领竞速赛艇的改装市场，但推出后却受到了同样推崇速度的金星海盗的欢迎。\n由于大多数台风RCS不是在竞速事故中彻底报废就是在战斗中被激光打穿，目前存世量比“九头蛇”还要稀少。",
+        "strType":  "Item",
+        "aInteractions":  [
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsHalvorson=1.0x1",
+                               "IsMVI=1.0x1",
+                               "IsMVIRCS01=1.0x1",
+                               "IsOff=1.0x1",
+                               "IsDamaged=1.0x1",
+                               "IsRCSCluster=1.0x1",
+                               "IsSalvageValueHigh=1.0x1.0",
+                               "IsShipSpecialItem=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "IsCumbersome=1.0x1.0",
+                               "StatBasePrice=1.0x3665.00",
+                               "StatDismantleProgressMax=1.0x50",
+                               "StatInstallProgressMax=1.0x1000",
+                               "StatUninstallProgressMax=1.0x1000",
+                               "StatRepairProgressMax=1.0x3000",
+                               "StatMass=1.0x28.0",
+                               "StatDamageMax=1.0x25",
+                               "IsMechanical=1.0x1",
+                               "IsCategoryControlSystems=1.0x1"
+                           ],
+        "mapPoints":  [],
+        "mapGUIPropMaps":  [],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTRCSCluster01LooseDestroy,StatDamageMax,1.0"
+                            ],
+        "mapSlotEffects":  [
+                               "drag",
+                               "Blank"
+                           ],
+        "strPortraitImg":  "ItmMVIRCS01DmgLoose"
+    }
+]

@@ -1,0 +1,200 @@
+[
+  {
+    "strName": "MVIHeavyEVADmgRepair",
+    "strActionCO": "OutfitMVIHeavyEVADmg",
+    "strActionGroup": "Work",
+    "strTooltip": "修复 MVI 重装EVA服。",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsRepairableNotContained",
+    "aInputs": [
+      "TIsMobo=1.0x1",
+      "TIsPartsElecSmall=1.0x2",
+      "TIsPartsMechSmall=1.0x1"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolWelding"
+    ],
+    "aLootCOs": [
+      "OutfitMVIHeavyEVAOff"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressSUIT",
+    "strAllowLootCTsThem": "CONDRepairProgressx5",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateSUIT"
+  },
+  {
+    "strName": "MVIHeavyEVAOffDismantle",
+    "strActionCO": "OutfitMVIHeavyEVAOff",
+    "strActionGroup": "Work",
+    "strTooltip": "拆解 MVI 重装EVA服（不可逆）。",
+    "strInteractionTemplate": "ACTDismantleTEMP",
+    "CTThem": "TCanBeDismantled",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "strLootOut": "ItmEVASuitDismantle",
+    "strJobType": "dismantle",
+    "strAllowLootCTsUs": "CTWorkProgressSUIT",
+    "strAllowLootCTsThem": "CONDDismantleProgress",
+    "strProgressStat": "StatDismantleProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateSUIT"
+  },
+  {
+    "strName": "MVIHeavyEVAUndamage",
+    "strActionCO": "OutfitMVIHeavyEVA",
+    "strActionGroup": "Work",
+    "strTooltip": "维护 MVI 重装EVA服。",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "OutfitMVIHeavyEVA"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressSUIT",
+    "strAllowLootCTsThem": "CONDUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateSUIT"
+  },
+  {
+    "strName": "MVIHeavyEVAOffUndamage",
+    "strActionCO": "OutfitMVIHeavyEVAOff",
+    "strActionGroup": "Work",
+    "strTooltip": "维护 MVI 重装EVA服。",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "OutfitMVIHeavyEVAOff"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressSUIT",
+    "strAllowLootCTsThem": "CONDUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateSUIT"
+  },
+  {
+    "strName": "MVICargoEVADmgRepair",
+    "strActionCO": "OutfitMVICargoEVADmg",
+    "strActionGroup": "Work",
+    "strTooltip": "修复 MVI 载货EVA服。",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsRepairableNotContained",
+    "aInputs": [
+      "TIsMobo=1.0x1",
+      "TIsPartsElecSmall=1.0x2",
+      "TIsPartsMechSmall=1.0x1"
+    ],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolWelding"
+    ],
+    "aLootCOs": [
+      "OutfitMVICargoEVAOff"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressSUIT",
+    "strAllowLootCTsThem": "CONDRepairProgressx5",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateSUIT"
+  },
+  {
+    "strName": "MVICargoEVAOffDismantle",
+    "strActionCO": "OutfitMVICargoEVAOff",
+    "strActionGroup": "Work",
+    "strTooltip": "拆解 MVI 载货EVA服（不可逆）。",
+    "strInteractionTemplate": "ACTDismantleTEMP",
+    "CTThem": "TCanBeDismantled",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "strLootOut": "ItmEVASuitDismantle",
+    "strJobType": "dismantle",
+    "strAllowLootCTsUs": "CTWorkProgressSUIT",
+    "strAllowLootCTsThem": "CONDDismantleProgress",
+    "strProgressStat": "StatDismantleProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateSUIT"
+  },
+  {
+    "strName": "MVICargoEVAUndamage",
+    "strActionCO": "OutfitMVICargoEVA",
+    "strActionGroup": "Work",
+    "strTooltip": "维护 MVI 载货EVA服。",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "OutfitMVICargoEVA"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressSUIT",
+    "strAllowLootCTsThem": "CONDUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateSUIT"
+  },
+  {
+    "strName": "MVICargoEVAOffUndamage",
+    "strActionCO": "OutfitMVICargoEVAOff",
+    "strActionGroup": "Work",
+    "strTooltip": "维护 MVI 载货EVA服。",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 2.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "OutfitMVICargoEVAOff"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressSUIT",
+    "strAllowLootCTsThem": "CONDUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateSUIT"
+  }
+]

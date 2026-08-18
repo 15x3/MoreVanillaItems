@@ -1,0 +1,11 @@
+[
+    {
+        "strName":  "IsMVIVent01",
+        "strNameFriendly":  "MVI Signal Vent",
+        "strColor":  "Neutral",
+        "strDesc":  "This object is an MVI-brand signal-controlled air vent that opens automatically when a wired alarm fires.",
+        "nDisplaySelf":  0,
+        "nDisplayOther":  0,
+        "bPersists":  true
+    }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "strName": "MVILamp01Wide",
+    "strColor": "HeadLamp",
+    "strImg": "ItmLitMVILamp01",
+    "fRadius": 18,
+    "ptPos": {
+      "x": 0,
+      "y": 0
+    }
+  }
+]

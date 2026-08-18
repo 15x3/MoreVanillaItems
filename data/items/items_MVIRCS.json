@@ -1,0 +1,139 @@
+[
+    {
+        "strName":  "ItmMVIRCS01",
+        "strImg":  "ItmMVIRCS01",
+        "strImgNorm":  "ItmMVIRCS01n",
+        "strImgDamaged":  "ItmMVIRCS01Dmg",
+        "strDmgColor":  "DamageTintNone",
+        "fZScale":  1.01,
+        "nCols":  1,
+        "aLights":  [
+                        "RCSCluster"
+                    ],
+        "aSocketAdds":  [
+                            "TILWallDecoAdds",
+                            "TILFixtureAdds",
+                            "TILFixtureAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank", "TILObstruction", "Blank",
+                               "TILObstruction", "TILObstruction", "TILObstruction",
+                               "Blank", "TILFixture", "Blank",
+                               "Blank", "TILObstruction", "Blank",
+                               "Blank", "Blank", "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank",
+                            "Blank", "TILWall", "Blank",
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank"
+                        ]
+    },
+    {
+        "strName":  "ItmMVIRCS01Off",
+        "strImg":  "ItmMVIRCS01",
+        "strImgNorm":  "ItmMVIRCS01n",
+        "strImgDamaged":  "ItmMVIRCS01Dmg",
+        "strDmgColor":  "DamageTintNone",
+        "fZScale":  1.01,
+        "nCols":  1,
+        "aSocketAdds":  [
+                            "TILWallDecoAdds",
+                            "TILFixtureAdds",
+                            "TILFixtureAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank", "TILObstruction", "Blank",
+                               "TILObstruction", "TILObstruction", "TILObstruction",
+                               "Blank", "TILFixture", "Blank",
+                               "Blank", "TILObstruction", "Blank",
+                               "Blank", "Blank", "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank",
+                            "Blank", "TILWall", "Blank",
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank"
+                        ]
+    },
+    {
+        "strName":  "ItmMVIRCS01Loose",
+        "strImg":  "ItmMVIRCS01Loose",
+        "strImgNorm":  "ItmMVIRCS01Loosen",
+        "strImgDamaged":  "ItmMVIRCS01DmgLoose",
+        "strDmgColor":  "DamageTintNone",
+        "fZScale":  0.45,
+        "nCols":  1,
+        "aSocketAdds":  [
+                            "TILItemAdds",
+                            "TILItemAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank", "Blank", "Blank",
+                               "Blank", "TILItemForbids", "Blank",
+                               "Blank", "TILItemForbids", "Blank",
+                               "Blank", "Blank", "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank"
+                        ]
+    },
+    {
+        "strName":  "ItmMVIRCS01Dmg",
+        "strImg":  "ItmMVIRCS01Dmg",
+        "strImgNorm":  "ItmMVIRCS01n",
+        "strImgDamaged":  "",
+        "strDmgColor":  "DamageTintRust",
+        "fZScale":  1.01,
+        "nCols":  1,
+        "aSocketAdds":  [
+                            "TILWallDecoAdds",
+                            "TILFixtureAdds",
+                            "TILFixtureAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank", "TILObstruction", "Blank",
+                               "TILObstruction", "TILObstruction", "TILObstruction",
+                               "Blank", "TILFixture", "Blank",
+                               "Blank", "TILObstruction", "Blank",
+                               "Blank", "Blank", "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank",
+                            "Blank", "TILWall", "Blank",
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank"
+                        ]
+    },
+    {
+        "strName":  "ItmMVIRCS01DmgLoose",
+        "strImg":  "ItmMVIRCS01DmgLoose",
+        "strImgNorm":  "ItmMVIRCS01Loosen",
+        "strImgDamaged":  "",
+        "strDmgColor":  "DamageTintRust",
+        "fZScale":  0.45,
+        "nCols":  1,
+        "aSocketAdds":  [
+                            "TILItemAdds",
+                            "TILItemAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank", "Blank", "Blank",
+                               "Blank", "TILItemForbids", "Blank",
+                               "Blank", "TILItemForbids", "Blank",
+                               "Blank", "Blank", "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank"
+                        ]
+    }
+]

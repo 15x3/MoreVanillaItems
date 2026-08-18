@@ -1,0 +1,248 @@
+[
+    {
+        "strName": "OutfitMVIHeavyEVA",
+        "strImg": "MVIEVASuitHeavy",
+        "strImgNorm": "MVIEVASuitHeavyn",
+        "strImgDamaged": "MVIEVASuitHeavyDmg",
+        "strDmgColor": "DamageTintNone",
+        "fZScale": 0.02,
+        "nCols": 2,
+        "aSocketAdds": [
+            "TILItemAdds",
+            "TILItemAdds"
+        ],
+        "aSocketForbids": [
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "TILItemForbids",
+            "Blank",
+            "Blank",
+            "TILItemForbids",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank"
+        ],
+        "aSocketReqs": [
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank"
+        ]
+    },
+    {
+        "strName": "OutfitMVIHeavyEVAOff",
+        "strImg": "MVIEVASuitHeavy",
+        "strImgNorm": "MVIEVASuitHeavyn",
+        "strImgDamaged": "MVIEVASuitHeavyDmg",
+        "strDmgColor": "DamageTintNone",
+        "fZScale": 0.02,
+        "nCols": 2,
+        "aSocketAdds": [
+            "TILItemAdds",
+            "TILItemAdds"
+        ],
+        "aSocketForbids": [
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "TILItemForbids",
+            "Blank",
+            "Blank",
+            "TILItemForbids",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank"
+        ],
+        "aSocketReqs": [
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank"
+        ]
+    },
+    {
+        "strName": "OutfitMVIHeavyEVADmg",
+        "strImg": "MVIEVASuitHeavyDmg",
+        "strImgNorm": "MVIEVASuitHeavyn",
+        "strImgDamaged": "",
+        "strDmgColor": "DamageTintBlack",
+        "fZScale": 0.02,
+        "nCols": 2,
+        "aSocketAdds": [
+            "TILItemAdds",
+            "TILItemAdds"
+        ],
+        "aSocketForbids": [
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "TILItemForbids",
+            "Blank",
+            "Blank",
+            "TILItemForbids",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank"
+        ],
+        "aSocketReqs": [
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank"
+        ]
+    },
+    {
+        "strName": "OutfitMVICargoEVA",
+        "strImg": "MVIEVASuitCargo",
+        "strImgNorm": "MVIEVASuitCargon",
+        "strImgDamaged": "MVIEVASuitCargoDmg",
+        "strDmgColor": "DamageTintNone",
+        "fZScale": 0.02,
+        "nCols": 2,
+        "aSocketAdds": [
+            "TILItemAdds",
+            "TILItemAdds"
+        ],
+        "aSocketForbids": [
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "TILItemForbids",
+            "Blank",
+            "Blank",
+            "TILItemForbids",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank"
+        ],
+        "aSocketReqs": [
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank"
+        ]
+    },
+    {
+        "strName": "OutfitMVICargoEVAOff",
+        "strImg": "MVIEVASuitCargo",
+        "strImgNorm": "MVIEVASuitCargon",
+        "strImgDamaged": "MVIEVASuitCargoDmg",
+        "strDmgColor": "DamageTintNone",
+        "fZScale": 0.02,
+        "nCols": 2,
+        "aSocketAdds": [
+            "TILItemAdds",
+            "TILItemAdds"
+        ],
+        "aSocketForbids": [
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "TILItemForbids",
+            "Blank",
+            "Blank",
+            "TILItemForbids",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank"
+        ],
+        "aSocketReqs": [
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank"
+        ]
+    },
+    {
+        "strName": "OutfitMVICargoEVADmg",
+        "strImg": "MVIEVASuitCargoDmg",
+        "strImgNorm": "MVIEVASuitCargon",
+        "strImgDamaged": "",
+        "strDmgColor": "DamageTintBlack",
+        "fZScale": 0.02,
+        "nCols": 2,
+        "aSocketAdds": [
+            "TILItemAdds",
+            "TILItemAdds"
+        ],
+        "aSocketForbids": [
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "TILItemForbids",
+            "Blank",
+            "Blank",
+            "TILItemForbids",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank"
+        ],
+        "aSocketReqs": [
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank",
+            "Blank"
+        ]
+    }
+]

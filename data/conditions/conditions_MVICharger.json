@@ -1,0 +1,20 @@
+[
+    {
+        "strName":  "IsChargerMVIUni",
+        "strNameFriendly":  "MVI 通用充电站",
+        "strColor":  "Neutral",
+        "strDesc":  "This object is an MVI universal battery charging station that accepts any battery type.",
+        "nDisplaySelf":  0,
+        "nDisplayOther":  0,
+        "bPersists":  true
+    },
+    {
+        "strName":  "StatFireRisk",
+        "strNameFriendly":  "起火风险计数",
+        "strColor":  "Bad",
+        "strDesc":  "Fire risk accumulation on this device. When it maxes out, a fire-start roll occurs.",
+        "nDisplaySelf":  0,
+        "nDisplayOther":  0,
+        "bPersists":  true
+    }
+]

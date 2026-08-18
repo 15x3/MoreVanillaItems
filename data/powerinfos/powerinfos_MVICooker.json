@@ -1,0 +1,14 @@
+[
+  {
+    "strName": "MVICooker01",
+    "aInputPts": [
+      "PowerSource"
+    ],
+    "fAmount": 0.000000625,
+    "strIntPowerOn": null,
+    "strIntPowerOff": null,
+    "strUsePowerCT": "TIsReadyUsePower",
+    "strRechargeCT": null,
+    "bAllowExtPower": true
+  }
+]

@@ -1,0 +1,120 @@
+[
+  {
+    "strName": "SLOTMVIHeavyEVA",
+    "strDesc": "[us] is slotted on [them].",
+    "aInverse": [
+      "SLOTMVIHeavyEVASkilled,[us],[them]",
+      "SLOTMVIHeavyEVAUnskilled,[us],[them]"
+    ],
+    "strThemType": "Other",
+    "nLogging": 0,
+    "bOpener": true,
+    "LootCondsUs": null,
+    "LootCondsThem": "CONDMVIHeavyEVA",
+    "LootCTsThem": null,
+    "CTTestUs": null,
+    "CTTestThem": null,
+    "aLootItms": [],
+    "bIgnoreFeelings": true
+  },
+  {
+    "strName": "SLOTMVIHeavyEVASkilled",
+    "strDesc": "[us] is slotted on [them].",
+    "aInverse": [],
+    "strThemType": "Other",
+    "nLogging": 0,
+    "LootCondsUs": null,
+    "LootCondsThem": null,
+    "LootCTsThem": null,
+    "CTTestUs": null,
+    "CTTestThem": "TIsSkilledSUIT",
+    "aLootItms": []
+  },
+  {
+    "strName": "SLOTMVIHeavyEVAUnskilled",
+    "strDesc": "[us] is slotted on [them].",
+    "aInverse": [],
+    "strThemType": "Other",
+    "nLogging": 0,
+    "LootCondsUs": null,
+    "LootCondsThem": null,
+    "LootCTsThem": "CTSLOTEVASuitWorkPenalty",
+    "CTTestUs": null,
+    "CTTestThem": null,
+    "aLootItms": []
+  },
+  {
+    "strName": "UNSLOTMVIHeavyEVA",
+    "strDesc": "[us] is unslotted from [them].",
+    "aInverse": [],
+    "strThemType": "Other",
+    "nLogging": 0,
+    "bOpener": true,
+    "LootCondsUs": null,
+    "LootCondsThem": "CONDMVIHeavyEVARemove",
+    "LootCTsThem": null,
+    "CTTestUs": null,
+    "CTTestThem": null,
+    "aLootItms": [],
+    "bIgnoreFeelings": true
+  },
+  {
+    "strName": "SLOTMVIHeavyEVAOff",
+    "strDesc": "[us] is slotted on [them].",
+    "aInverse": [
+      "SLOTMVIHeavyEVAOffSkilled,[us],[them]",
+      "SLOTMVIHeavyEVAOffUnskilled,[us],[them]"
+    ],
+    "strThemType": "Other",
+    "nLogging": 0,
+    "bOpener": true,
+    "LootCondsUs": null,
+    "LootCondsThem": "CONDMVIHeavyEVAOff",
+    "LootCTsThem": null,
+    "CTTestUs": null,
+    "CTTestThem": null,
+    "aLootItms": [],
+    "bIgnoreFeelings": true
+  },
+  {
+    "strName": "SLOTMVIHeavyEVAOffSkilled",
+    "strDesc": "[us] is slotted on [them].",
+    "aInverse": [],
+    "strThemType": "Other",
+    "nLogging": 0,
+    "LootCondsUs": null,
+    "LootCondsThem": null,
+    "LootCTsThem": null,
+    "CTTestUs": null,
+    "CTTestThem": "TIsSkilledSUIT",
+    "aLootItms": []
+  },
+  {
+    "strName": "SLOTMVIHeavyEVAOffUnskilled",
+    "strDesc": "[us] is slotted on [them].",
+    "aInverse": [],
+    "strThemType": "Other",
+    "nLogging": 0,
+    "LootCondsUs": null,
+    "LootCondsThem": null,
+    "LootCTsThem": "CTSLOTEVASuitWorkPenalty",
+    "CTTestUs": null,
+    "CTTestThem": null,
+    "aLootItms": []
+  },
+  {
+    "strName": "UNSLOTMVIHeavyEVAOff",
+    "strDesc": "[us] is unslotted from [them].",
+    "aInverse": [],
+    "strThemType": "Other",
+    "nLogging": 0,
+    "bOpener": true,
+    "LootCondsUs": null,
+    "LootCondsThem": "CONDMVIHeavyEVAOffRemove",
+    "LootCTsThem": null,
+    "CTTestUs": null,
+    "CTTestThem": null,
+    "aLootItms": [],
+    "bIgnoreFeelings": true
+  }
+]

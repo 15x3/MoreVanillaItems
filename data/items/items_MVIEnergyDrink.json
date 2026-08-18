@@ -1,0 +1,36 @@
+[
+    {
+        "strName":  "ItmMVIEnergyDrink",
+        "strImg":  "ItmMVIEnergyDrink",
+        "strImgNorm":  "ItmMVIEnergyDrinkn",
+        "strImgDamaged":  "",
+        "strDmgColor":  "DamageTintNone",
+        "fZScale":  0.25,
+        "nCols":  1,
+        "aSocketAdds":  [
+                            "TILItemAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "TILItemForbids",
+                               "Blank",
+                               "Blank",
+                               "Blank",
+                               "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "TILFloor",
+                            "Blank",
+                            "Blank",
+                            "Blank",
+                            "Blank"
+                        ]
+    }
+]

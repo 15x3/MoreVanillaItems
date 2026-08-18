@@ -1,0 +1,269 @@
+[
+    {
+        "strName":  "ItmChargerMVIUni",
+        "strNameShort":  "通用充电站",
+        "strItemDef":  "ItmChargerMVIUni",
+        "strNameFriendly":  "MVI 通用充电站",
+        "strDesc":  "MVI出品的通用电池充电站，配备自适应充电井，可以兼容任何型号的电池（BB电池、工具电池、EVA电池、激光电池、船用电池）。接入船电后放入电池即可自动充电。",
+        "strType":  "Item",
+        "strLoot":  null,
+        "aInteractions":  [
+                              "Inventory"
+                          ],
+        "aStartingConds":  [
+                               "IsMVI=1.0x1",
+                               "IsChargerMVIUni=1.0x1",
+                               "IsHiddenInv=1.0x1",
+                               "IsInstalled=1.0x1",
+                               "IsPowered=1.0x1",
+                               "IsRechargingContainer=1.0x1",
+                               "IsSolid=1.0x1.0",
+                               "IsReadyHeat=1.0x1",
+                               "StatHeatArea=1.0x0.5",
+                               "StatHeatVol=1.0x0.05",
+                               "StatSolidTemp=1.0x310",
+                               "StatFireRisk=1.0x0",
+                               "StatFireRiskMax=1.0x3600",
+                               "StatBasePrice=1.0x1200.0",
+                               "StatDismantleProgressMax=1.0x300",
+                               "StatInstallProgressMax=1.0x300",
+                               "StatUninstallProgressMax=1.0x300",
+                               "StatMass=1.0x25.0",
+                               "StatDamageMax=1.0x6",
+                               "IsTechnology=1.0x1",
+                               "IsCategoryElectronics=1.0x1",
+                               "IsSignalable=1.0x1"
+                           ],
+        "strContainerCT":  "TIsFitContainerUniversalBattery",
+        "nContainerHeight":  2,
+        "nContainerWidth":  2,
+        "mapAltItemDefs":  [
+                               "IsPowerStorage",
+                               "ItmChargerMVIUniFull"
+                           ],
+        "mapPoints":  [
+                          "use,0,-16",
+                          "PowerSource,0,16"
+                      ],
+        "aUpdateCommands":  [
+                                "Heater,TIsAirtightNoHuman",
+                                "Destructable,StatFireRisk,ACTMVIChargerUniFireRoll,StatFireRiskMax,1.0",
+                                "Destructable,StatDamage,ACTMVIChargerUniDamage,StatDamageMax,1.0",
+                                "Electrical,Electrical"
+                            ],
+        "mapGUIPropMaps":  [
+                               "Panel A",
+                               "HeaterItemGeneric",
+                               "Electrical"
+                           ],
+        "aTickers":  [
+                         "Power",
+                         "MVIChargerUniFireRisk"
+                     ],
+        "strPortraitImg":  "ItmChargerMVIUni",
+        "jsonPI":  "ChargerMVIUni",
+        "strAudioEmitter":  "ItmChargerBattEVASound"
+    },
+    {
+        "strName":  "ItmChargerMVIUniOff",
+        "strNameShort":  "通用充电站",
+        "strItemDef":  "ItmChargerMVIUniOff",
+        "strNameFriendly":  "MVI 通用充电站（关闭）",
+        "strDesc":  "MVI出品的通用电池充电站，配备自适应充电井，可以兼容任何型号的电池。当前处于关闭状态。",
+        "strType":  "Item",
+        "strLoot":  null,
+        "aInteractions":  [
+                              "Inventory"
+                          ],
+        "aStartingConds":  [
+                               "IsMVI=1.0x1",
+                               "IsChargerMVIUni=1.0x1",
+                               "IsHiddenInv=1.0x1",
+                               "IsInstalled=1.0x1",
+                               "IsOff=1.0x1",
+                               "IsSolid=1.0x1.0",
+                               "StatBasePrice=1.0x1200.0",
+                               "StatDismantleProgressMax=1.0x300",
+                               "StatInstallProgressMax=1.0x300",
+                               "StatUninstallProgressMax=1.0x300",
+                               "StatMass=1.0x25.0",
+                               "StatDamageMax=1.0x6",
+                               "IsTechnology=1.0x1",
+                               "IsCategoryElectronics=1.0x1",
+                               "IsSignalable=1.0x1"
+                           ],
+        "strContainerCT":  "TIsFitContainerUniversalBattery",
+        "nContainerHeight":  2,
+        "nContainerWidth":  2,
+        "mapAltItemDefs":  [
+                               "IsPowerStorage",
+                               "ItmChargerMVIUniFullOff"
+                           ],
+        "mapPoints":  [
+                          "use,0,-16",
+                          "PowerSource,0,16"
+                      ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTMVIChargerUniDamage,StatDamageMax,1.0",
+                                "Electrical,Electrical"
+                            ],
+        "mapGUIPropMaps":  [
+                               "Electrical"
+                           ],
+        "aTickers":  [
+                         "Power"
+                     ],
+        "strPortraitImg":  "ItmChargerMVIUni",
+        "jsonPI":  "ChargerMVIUni",
+        "strAudioEmitter":  "ItmChargerBattEVASound"
+    },
+    {
+        "strName":  "ItmChargerMVIUniOffLoose",
+        "strNameShort":  "通用充电站",
+        "strItemDef":  "ItmChargerMVIUniOffLoose",
+        "strNameFriendly":  "MVI 通用充电站（未安装）",
+        "strDesc":  "MVI出品的通用电池充电站，配备自适应充电井，可以兼容任何型号的电池。安装并接通船电后即可使用。",
+        "strType":  "Item",
+        "strLoot":  null,
+        "aInteractions":  [
+                              "Inventory",
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsMVI=1.0x1",
+                               "IsChargerMVIUni=1.0x1",
+                               "IsOff=1.0x1",
+                               "IsSolid=1.0x1.0",
+                               "StatBasePrice=1.0x1200.0",
+                               "StatDismantleProgressMax=1.0x300",
+                               "StatInstallProgressMax=1.0x300",
+                               "StatUninstallProgressMax=1.0x300",
+                               "StatMass=1.0x25.0",
+                               "StatDamageMax=1.0x6",
+                               "IsTechnology=1.0x1",
+                               "IsCategoryElectronics=1.0x1"
+                           ],
+        "strContainerCT":  "TIsFitContainerUniversalBattery",
+        "nContainerHeight":  2,
+        "nContainerWidth":  2,
+        "mapAltItemDefs":  [
+                               "IsPowerStorage",
+                               "ItmChargerMVIUniFullOffLoose"
+                           ],
+        "mapPoints":  [
+                          "use,0,-16"
+                      ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTMVIChargerUniLooseDamage,StatDamageMax,1.0"
+                            ],
+        "mapGUIPropMaps":  [
+                               "Electrical"
+                           ],
+        "strPortraitImg":  "ItmChargerMVIUniLoose",
+        "mapSlotEffects":  [
+                               "heldL",
+                               "HeldItmDefaultL",
+                               "heldR",
+                               "HeldItmDefaultR"
+                           ],
+        "strAudioEmitter":  "ItmChargerBattEVASound"
+    },
+    {
+        "strName":  "ItmChargerMVIUniDmg",
+        "strNameShort":  "通用充电站",
+        "strItemDef":  "ItmChargerMVIUniDmg",
+        "strNameFriendly":  "MVI 通用充电站（受损）",
+        "strDesc":  "MVI出品的通用电池充电站。这个已经损坏，充电功能失效，需要维修。",
+        "strType":  "Item",
+        "strLoot":  null,
+        "aInteractions":  [
+                              "Inventory"
+                          ],
+        "aStartingConds":  [
+                               "IsMVI=1.0x1",
+                               "IsChargerMVIUni=1.0x1",
+                               "IsHiddenInv=1.0x1",
+                               "IsInstalled=1.0x1",
+                               "IsDamaged=1.0x1",
+                               "IsOff=1.0x1",
+                               "IsSolid=1.0x1.0",
+                               "StatBasePrice=1.0x300.0",
+                               "StatDismantleProgressMax=1.0x80",
+                               "StatInstallProgressMax=1.0x300",
+                               "StatUninstallProgressMax=1.0x300",
+                               "StatRepairProgressMax=1.0x900",
+                               "StatMass=1.0x25.0",
+                               "StatDamageMax=1.0x16",
+                               "IsTechnology=1.0x1",
+                               "IsCategoryElectronics=1.0x1"
+                           ],
+        "strContainerCT":  "TIsFitContainerUniversalBattery",
+        "nContainerHeight":  2,
+        "nContainerWidth":  2,
+        "mapAltItemDefs":  [
+                               "IsPowerStorage",
+                               "ItmChargerMVIUniFullDmg"
+                           ],
+        "mapPoints":  [
+                          "use,0,-16"
+                      ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTMVIChargerUniDestroy,StatDamageMax,1.0"
+                            ],
+        "mapGUIPropMaps":  [],
+        "strPortraitImg":  "ItmChargerMVIUniDmg02",
+        "strAudioEmitter":  "ItmChargerBattEVASound"
+    },
+    {
+        "strName":  "ItmChargerMVIUniDmgLoose",
+        "strNameShort":  "通用充电站",
+        "strItemDef":  "ItmChargerMVIUniDmgLoose",
+        "strNameFriendly":  "MVI 通用充电站（未安装，受损）",
+        "strDesc":  "MVI出品的通用电池充电站。这个已经损坏，充电功能失效，需要维修。",
+        "strType":  "Item",
+        "strLoot":  null,
+        "aInteractions":  [
+                              "Inventory",
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsMVI=1.0x1",
+                               "IsChargerMVIUni=1.0x1",
+                               "IsDamaged=1.0x1",
+                               "IsOff=1.0x1",
+                               "IsSolid=1.0x1.0",
+                               "StatBasePrice=1.0x300.0",
+                               "StatDismantleProgressMax=1.0x80",
+                               "StatInstallProgressMax=1.0x300",
+                               "StatUninstallProgressMax=1.0x300",
+                               "StatRepairProgressMax=1.0x900",
+                               "StatMass=1.0x25.0",
+                               "StatDamageMax=1.0x16",
+                               "IsTechnology=1.0x1",
+                               "IsCategoryElectronics=1.0x1"
+                           ],
+        "strContainerCT":  "TIsFitContainerUniversalBattery",
+        "nContainerHeight":  2,
+        "nContainerWidth":  2,
+        "mapAltItemDefs":  [
+                               "IsPowerStorage",
+                               "ItmChargerMVIUniFullDmgLoose"
+                           ],
+        "mapPoints":  [
+                          "use,0,-16"
+                      ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTMVIChargerUniLooseDestroy,StatDamageMax,1.0"
+                            ],
+        "mapGUIPropMaps":  [],
+        "strPortraitImg":  "ItmChargerMVIUniDmg02Loose",
+        "mapSlotEffects":  [
+                               "heldL",
+                               "HeldItmDefaultL",
+                               "heldR",
+                               "HeldItmDefaultR"
+                           ]
+    }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "strName": "BodyMVIHeavyEVA",
+    "strSlotImage": "paperdoll/bodyMVIEVASuitHeavy",
+    "strSlotImageUnder": "paperdoll/bodyMVIEVASuitHeavyDmg",
+    "strIASlot": "SLOTMVIHeavyEVA",
+    "strIAUnslot": "UNSLOTMVIHeavyEVA",
+    "strIASlotParents": null,
+    "strIAUnslotParents": null,
+    "aSlotsSecondary": [
+      "pants_mid", "pants_out", "back", "shoeL", "shoeR", "shirt_mid"
+    ],
+    "mapMeshTextures": [
+      "EVA", "Crew2EVA",
+      "EVABackpack", "Crew2EVA:Crew2EVAn"
+    ]
+  },
+  {
+    "strName": "BodyMVIHeavyEVAOff",
+    "strSlotImage": "paperdoll/bodyMVIEVASuitHeavy",
+    "strSlotImageUnder": "paperdoll/bodyMVIEVASuitHeavyDmg",
+    "strIASlot": "SLOTMVIHeavyEVAOff",
+    "strIAUnslot": "UNSLOTMVIHeavyEVAOff",
+    "strIASlotParents": null,
+    "strIAUnslotParents": null,
+    "aSlotsSecondary": [
+      "pants_mid", "pants_out", "back", "shoeL", "shoeR", "shirt_mid"
+    ],
+    "mapMeshTextures": [
+      "EVA", "Crew2EVA",
+      "EVABackpack", "Crew2EVA:Crew2EVAn"
+    ]
+  },
+  {
+    "strName": "BodyMVIHeavyEVADmg",
+    "strSlotImage": "paperdoll/bodyMVIEVASuitHeavyDmg",
+    "strSlotImageUnder": null,
+    "strIASlot": "SLOTEVASuit01Dmg",
+    "strIAUnslot": "UNSLOTEVASuit01Dmg",
+    "strIASlotParents": null,
+    "strIAUnslotParents": null,
+    "aSlotsSecondary": [
+      "pants_mid", "pants_out", "back", "shoeL", "shoeR", "shirt_mid"
+    ],
+    "mapMeshTextures": [
+      "EVA", "Crew2EVA",
+      "EVABackpack", "Crew2EVA:Crew2EVAn"
+    ]
+  },
+  {
+    "strName": "BodyMVICargoEVA",
+    "strSlotImage": "paperdoll/bodyMVIEVASuitCargo",
+    "strSlotImageUnder": "paperdoll/bodyMVIEVASuitCargoDmg",
+    "strIASlot": "SLOTEVASuit01",
+    "strIAUnslot": "UNSLOTEVASuit01",
+    "strIASlotParents": null,
+    "strIAUnslotParents": null,
+    "aSlotsSecondary": [
+      "pants_mid", "pants_out", "back", "shoeL", "shoeR", "shirt_mid"
+    ],
+    "mapMeshTextures": [
+      "EVA", "Crew2EVA",
+      "EVABackpack", "Crew2EVA:Crew2EVAn"
+    ]
+  },
+  {
+    "strName": "BodyMVICargoEVAOff",
+    "strSlotImage": "paperdoll/bodyMVIEVASuitCargo",
+    "strSlotImageUnder": "paperdoll/bodyMVIEVASuitCargoDmg",
+    "strIASlot": "SLOTEVASuit01Off",
+    "strIAUnslot": "UNSLOTEVASuit01Off",
+    "strIASlotParents": null,
+    "strIAUnslotParents": null,
+    "aSlotsSecondary": [
+      "pants_mid", "pants_out", "back", "shoeL", "shoeR", "shirt_mid"
+    ],
+    "mapMeshTextures": [
+      "EVA", "Crew2EVA",
+      "EVABackpack", "Crew2EVA:Crew2EVAn"
+    ]
+  },
+  {
+    "strName": "BodyMVICargoEVADmg",
+    "strSlotImage": "paperdoll/bodyMVIEVASuitCargoDmg",
+    "strSlotImageUnder": null,
+    "strIASlot": "SLOTEVASuit01Dmg",
+    "strIAUnslot": "UNSLOTEVASuit01Dmg",
+    "strIASlotParents": null,
+    "strIAUnslotParents": null,
+    "aSlotsSecondary": [
+      "pants_mid", "pants_out", "back", "shoeL", "shoeR", "shirt_mid"
+    ],
+    "mapMeshTextures": [
+      "EVA", "Crew2EVA",
+      "EVABackpack", "Crew2EVA:Crew2EVAn"
+    ]
+  }
+]

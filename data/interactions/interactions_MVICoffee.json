@@ -1,0 +1,60 @@
+[
+  {
+    "strName": "ACTBrewCoffee",
+    "strTitle": "煮咖啡",
+    "strDesc": "[us] 开始用 [them] 煮咖啡。",
+    "strTooltip": "煮出一袋灌装咖啡。需要通电。",
+    "strActionGroup": "Use",
+    "strTargetPoint": "use",
+    "fTargetPointRange": 2,
+    "strAnim": "Tooling",
+    "strBubble": null,
+    "aInverse": [
+      "ACTBrewCoffeeAllow,[us],[them]"
+    ],
+    "fDuration": 0.00015,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "strRaiseUI": null,
+    "nLogging": 1,
+    "bHumanOnly": true,
+    "bOpener": true,
+    "LootCTsUs": null,
+    "LootCTsThem": null,
+    "LootCondsUs": null,
+    "LootCondsThem": null,
+    "CTTestUs": "TIsHumanAwake",
+    "CTTestThem": "TIsMVICoffeeMachine01Installed",
+    "aLootItms": [],
+    "objLootModeSwitch": null
+  },
+  {
+    "strName": "ACTBrewCoffeeAllow",
+    "strTitle": "",
+    "strDesc": "[us] 用 [them] 煮好了一杯咖啡。",
+    "strTooltip": "",
+    "strActionGroup": "Use",
+    "strTargetPoint": null,
+    "fTargetPointRange": 2,
+    "strAnim": "Tooling",
+    "strBubble": null,
+    "aInverse": [],
+    "fDuration": 0.003,
+    "strThemType": "Other",
+    "bIgnoreFeelings": true,
+    "strRaiseUI": null,
+    "nLogging": 1,
+    "bHumanOnly": true,
+    "bOpener": true,
+    "LootCTsUs": null,
+    "LootCTsThem": null,
+    "LootCondsUs": null,
+    "LootCondsThem": null,
+    "CTTestUs": "TIsHumanAwake",
+    "CTTestThem": "TIsMVICoffeeMachine01Installed",
+    "aLootItms": [
+      "addus,ItmDrinkCoffeePouchNew"
+    ],
+    "objLootModeSwitch": null
+  }
+]

@@ -1,0 +1,60 @@
+[
+    {
+        "strName":  "TIsMVICoffeeMachine01Uninstalled",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVICoffeeMachine01"
+                  ],
+        "aForbids":  [
+                         "IsInstalled",
+                         "IsDamaged"
+                     ],
+        "aTriggers":  [],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVICoffeeMachine01UninstalledDmg",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVICoffeeMachine01",
+                      "IsDamaged"
+                  ],
+        "aForbids":  [
+                         "IsInstalled"
+                     ],
+        "aTriggers":  [],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVICoffeeMachine01Installed",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVICoffeeMachine01",
+                      "IsInstalled",
+                      "IsPowered"
+                  ],
+        "aForbids":  [],
+        "aTriggers":  [],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVICoffeeMachine01InstalledDmg",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVICoffeeMachine01",
+                      "IsInstalled",
+                      "IsDamaged"
+                  ],
+        "aForbids":  [],
+        "aTriggers":  [],
+        "bAND":  true
+    }
+]

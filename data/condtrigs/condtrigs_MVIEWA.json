@@ -1,0 +1,56 @@
+[
+    {
+        "strName":  "TIsMVIHeavyEVAOn",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVIHeavyEVA"
+                  ],
+        "aForbids":  [
+                         "IsOff"
+                     ],
+        "aTriggers":  [],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVIHeavyEVAOff",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVIHeavyEVA",
+                      "IsOff"
+                  ],
+        "aForbids":  [],
+        "aTriggers":  [],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVICargoEVAOn",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVICargoEVA"
+                  ],
+        "aForbids":  [
+                         "IsOff"
+                     ],
+        "aTriggers":  [],
+        "bAND":  true
+    },
+    {
+        "strName":  "TIsMVICargoEVAOff",
+        "strCondName":  "",
+        "fChance":  1.0,
+        "fCount":  1.0,
+        "aReqs":  [
+                      "IsMVICargoEVA",
+                      "IsOff"
+                  ],
+        "aForbids":  [],
+        "aTriggers":  [],
+        "bAND":  true
+    }
+]

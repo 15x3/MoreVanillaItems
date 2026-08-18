@@ -1,0 +1,115 @@
+[
+    {
+        "strName":  "ItmMVILamp01",
+        "strNameShort":  "泛光灯",
+        "strItemDef":  "ItmMVILamp01",
+        "strNameFriendly":  "泛光灯（关闭）",
+        "strDesc":  "大照射半径的工业泛光灯。超大反光罩的照射距离远超标准工作灯，但笨重的体型使它无法手持或收纳——只能拖到需要的位置。使用 BB 系列电池供电。",
+        "strType":  "Item",
+        "strLoot":  null,
+        "aInteractions":  [
+                              "Inventory",
+                              "ACTTogglePowerMVILamp01",
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsMVILamp01=1.0x1",
+                               "IsElectronic=1.0x1",
+                               "IsOff=1.0x1",
+                               "IsOverrideOff=1.0x1",
+                               "IsMVI=1.0x1",
+                               "IsRigid=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "IsCumbersome=1.0x1.0",
+                               "StatMass=1.0x8.0",
+                               "StatBasePrice=1.0x180.0",
+                               "StatDamageMax=1.0x5",
+                               "StatDismantleProgressMax=1.0x20",
+                               "IsPowerObservable=1.0x1",
+                               "IsTechnology=1.0x1",
+                               "IsCategoryTools=1.0x1"
+                           ],
+        "strContainerCT":  "TIsFitContainerBattDisp01",
+        "nContainerHeight":  1,
+        "nContainerWidth":  1,
+        "aTickers":  [
+                         "Power"
+                     ],
+        "mapChargeProfiles":  [
+                                  "Melee",
+                                  "MeleeAttackDefaultFragile"
+                              ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTDefaultDestroy,StatDamageMax,1.0"
+                            ],
+        "mapSlotEffects":  [
+                               "drag",
+                               "Blank"
+                           ],
+        "strPortraitImg":  "ItmMVILamp01",
+        "jsonPI":  "MVILamp01",
+        "strAudioEmitter":  "ItmMediumPartsGeneralSound02"
+    },
+    {
+        "strName":  "ItmMVILamp01On",
+        "strNameShort":  "泛光灯",
+        "strItemDef":  "ItmMVILamp01On",
+        "strNameFriendly":  "泛光灯",
+        "strDesc":  "大照射半径的工业泛光灯，当前正在点亮照明。超大反光罩的照射距离远超标准工作灯，但笨重的体型使它无法手持或收纳——只能拖到需要的位置。使用 BB 系列电池供电。",
+        "strType":  "Item",
+        "strLoot":  null,
+        "aInteractions":  [
+                              "Inventory",
+                              "ACTTogglePowerMVILamp01",
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsMVILamp01=1.0x1",
+                               "IsElectronic=1.0x1",
+                               "IsLightSource=1.0x1.0",
+                               "IsMVI=1.0x1",
+                               "IsRigid=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "IsCumbersome=1.0x1.0",
+                               "IsPowered=1.0x1",
+                               "IsReadyHeat=1.0x1",
+                               "StatHeatArea=1.0x0.25",
+                               "StatHeatVol=1.0x0.02",
+                               "StatSolidTemp=1.0x310",
+                               "StatMass=1.0x8.0",
+                               "StatBasePrice=1.0x180.0",
+                               "StatDamageMax=1.0x5",
+                               "StatDismantleProgressMax=1.0x20",
+                               "IsPowerObservable=1.0x1",
+                               "IsTechnology=1.0x1",
+                               "IsCategoryTools=1.0x1"
+                           ],
+        "strContainerCT":  "TIsFitContainerBattDisp01",
+        "nContainerHeight":  1,
+        "nContainerWidth":  1,
+        "aTickers":  [
+                         "Power"
+                     ],
+        "mapChargeProfiles":  [
+                                  "Melee",
+                                  "MeleeAttackDefaultFragile"
+                              ],
+        "aUpdateCommands":  [
+                                "Heater,TIsAirtightNoHuman",
+                                "Destructable,StatDamage,ACTDefaultDestroy,StatDamageMax,1.0"
+                            ],
+        "mapGUIPropMaps":  [
+                               "Panel A",
+                               "HeaterItemGeneric"
+                           ],
+        "mapSlotEffects":  [
+                               "drag",
+                               "Blank"
+                           ],
+        "strPortraitImg":  "ItmMVILamp01On",
+        "jsonPI":  "MVILamp01",
+        "strAudioEmitter":  "ItmToolWorkLamp01OnSound"
+    }
+]

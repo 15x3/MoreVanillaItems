@@ -1,0 +1,430 @@
+[
+    {
+        "strName":  "MVICryoTank01Install",
+        "strActionCO":  "ItmMVICryoTank01Loose",
+        "strActionGroup":  "Work",
+        "strTooltip":  "Installs the Cryo Storage Tank.",
+        "strInteractionTemplate":  "ACTInstallTEMP",
+        "CTThem":  "TIsMVICryoTank01Uninstalled",
+        "aInputs":  [
+                        "TIsMVICryoTank01Uninstalled=1.0x1"
+                    ],
+        "fTargetPointRange":  2.0,
+        "fDuration":  0.001,
+        "bSparks":  true,
+        "aToolCTsUse":  [
+                            "TIsToolMortorq"
+                        ],
+        "aLootCOs":  [
+                         "ItmMVICryoTank01"
+                     ],
+        "strStartInstall":  "ItmMVICryoTank01",
+        "strBuildType":  "HVAC",
+        "strJobType":  "install",
+        "strAllowLootCTsUs":  "CTWorkProgressHVAC",
+        "strAllowLootCTsThem":  "CONDInstallProgressx5",
+        "strProgressStat":  "StatInstallProgress",
+        "strCTThemMultCondTools":  "IsToolMortorq",
+        "strCTThemMultCondUs":  "StatInstallRateHVAC"
+    },
+    {
+        "strName":  "MVICryoTank01DmgInstall",
+        "strActionCO":  "ItmMVICryoTank01DmgLoose",
+        "strActionGroup":  "Work",
+        "strTooltip":  "Installs the damaged Cryo Storage Tank.",
+        "strInteractionTemplate":  "ACTInstallTEMP",
+        "CTThem":  "TIsMVICryoTank01UninstalledDmg",
+        "aInputs":  [
+                        "TIsMVICryoTank01UninstalledDmg=1.0x1"
+                    ],
+        "fTargetPointRange":  2.0,
+        "fDuration":  0.001,
+        "bSparks":  true,
+        "aToolCTsUse":  [
+                            "TIsToolMortorq"
+                        ],
+        "aLootCOs":  [
+                         "ItmMVICryoTank01Dmg"
+                     ],
+        "strStartInstall":  "ItmMVICryoTank01Dmg",
+        "strBuildType":  "",
+        "strJobType":  "install",
+        "strAllowLootCTsUs":  "CTWorkProgressHVAC",
+        "strAllowLootCTsThem":  "CONDInstallProgressx5",
+        "strProgressStat":  "StatInstallProgress",
+        "strCTThemMultCondTools":  "IsToolMortorq",
+        "strCTThemMultCondUs":  "StatInstallRateHVAC"
+    },
+    {
+        "strName":  "MVICryoTank01Uninstall",
+        "strActionCO":  "ItmMVICryoTank01",
+        "strActionGroup":  "Work",
+        "strTooltip":  "Uninstalls the Cryo Storage Tank.",
+        "strInteractionTemplate":  "ACTUninstallTEMP",
+        "CTThem":  "TIsMVICryoTank01Installed",
+        "aInputs":  [
+
+                    ],
+        "fTargetPointRange":  2.0,
+        "fDuration":  0.001,
+        "bSparks":  true,
+        "aToolCTsUse":  [
+                            "TIsToolMortorq"
+                        ],
+        "aLootCOs":  [
+                         "ItmMVICryoTank01Loose"
+                     ],
+        "strJobType":  "uninstall",
+        "strAllowLootCTsUs":  "CTWorkProgressHVAC",
+        "strAllowLootCTsThem":  "CONDUninstallProgressx5",
+        "strProgressStat":  "StatUninstallProgress",
+        "strCTThemMultCondTools":  "IsToolMortorq",
+        "strCTThemMultCondUs":  "StatInstallRateHVAC"
+    },
+    {
+        "strName":  "MVICryoTank01DmgUninstall",
+        "strActionCO":  "ItmMVICryoTank01Dmg",
+        "strActionGroup":  "Work",
+        "strTooltip":  "Uninstalls the damaged Cryo Storage Tank.",
+        "strInteractionTemplate":  "ACTUninstallTEMP",
+        "CTThem":  "TIsMVICryoTank01InstalledDmg",
+        "aInputs":  [
+
+                    ],
+        "fTargetPointRange":  2.0,
+        "fDuration":  0.001,
+        "bSparks":  true,
+        "aToolCTsUse":  [
+                            "TIsToolMortorq"
+                        ],
+        "aLootCOs":  [
+                         "ItmMVICryoTank01DmgLoose"
+                     ],
+        "strJobType":  "uninstall",
+        "strAllowLootCTsUs":  "CTWorkProgressHVAC",
+        "strAllowLootCTsThem":  "CONDUninstallProgressx5",
+        "strProgressStat":  "StatUninstallProgress",
+        "strCTThemMultCondTools":  "IsToolMortorq",
+        "strCTThemMultCondUs":  "StatInstallRateHVAC"
+    },
+    {
+        "strName":  "MVID2OTank01Install",
+        "strActionCO":  "ItmMVID2OTank01Loose",
+        "strActionGroup":  "Work",
+        "strTooltip":  "Installs item.",
+        "strInteractionTemplate":  "ACTInstallTEMP",
+        "CTThem":  "TIsMVID2OTank01Uninstalled",
+        "aInputs":  [
+                        "TIsMVID2OTank01Uninstalled=1.0x1"
+                    ],
+        "fTargetPointRange":  3.0,
+        "fDuration":  0.001,
+        "bSparks":  true,
+        "aToolCTsUse":  [
+                            "TIsToolMortorq"
+                        ],
+        "aLootCOs":  [
+                         "ItmMVID2OTank01"
+                     ],
+        "strBuildType":  "HVAC",
+        "strJobType":  "install",
+        "strAllowLootCTsUs":  "CTWorkProgressHVAC",
+        "strAllowLootCTsThem":  "CONDInstallProgressx5",
+        "strProgressStat":  "StatInstallProgress",
+        "strCTThemMultCondTools":  "IsToolMortorq",
+        "strCTThemMultCondUs":  "StatInstallRateHVAC",
+        "strStartInstall":  "ItmMVID2OTank01"
+    },
+    {
+        "strName":  "MVID2OTank01Uninstall",
+        "strActionCO":  "ItmMVID2OTank01",
+        "strActionGroup":  "Work",
+        "strTooltip":  "Uninstalls item.",
+        "strInteractionTemplate":  "ACTUninstallTEMP",
+        "CTThem":  "TIsMVID2OTank01Installed",
+        "aInputs":  [
+
+                    ],
+        "fTargetPointRange":  3.0,
+        "fDuration":  0.001,
+        "bSparks":  true,
+        "aToolCTsUse":  [
+                            "TIsToolMortorq"
+                        ],
+        "aLootCOs":  [
+                         "ItmMVID2OTank01Loose"
+                     ],
+        "strJobType":  "uninstall",
+        "strAllowLootCTsUs":  "CTWorkProgressHVAC",
+        "strAllowLootCTsThem":  "CONDUninstallProgressx5",
+        "strProgressStat":  "StatUninstallProgress",
+        "strCTThemMultCondTools":  "IsToolMortorq",
+        "strCTThemMultCondUs":  "StatInstallRateHVAC"
+    },
+    {
+        "strName":  "MVIHe3Tank01Install",
+        "strActionCO":  "ItmMVIHe3Tank01Loose",
+        "strActionGroup":  "Work",
+        "strTooltip":  "Installs item.",
+        "strInteractionTemplate":  "ACTInstallTEMP",
+        "CTThem":  "TIsMVIHe3Tank01Uninstalled",
+        "aInputs":  [
+                        "TIsMVIHe3Tank01Uninstalled=1.0x1"
+                    ],
+        "fTargetPointRange":  3.0,
+        "fDuration":  0.001,
+        "bSparks":  true,
+        "aToolCTsUse":  [
+                            "TIsToolMortorq"
+                        ],
+        "aLootCOs":  [
+                         "ItmMVIHe3Tank01"
+                     ],
+        "strBuildType":  "HVAC",
+        "strJobType":  "install",
+        "strAllowLootCTsUs":  "CTWorkProgressHVAC",
+        "strAllowLootCTsThem":  "CONDInstallProgressx5",
+        "strProgressStat":  "StatInstallProgress",
+        "strCTThemMultCondTools":  "IsToolMortorq",
+        "strCTThemMultCondUs":  "StatInstallRateHVAC",
+        "strStartInstall":  "ItmMVIHe3Tank01"
+    },
+    {
+        "strName":  "MVIHe3Tank01Uninstall",
+        "strActionCO":  "ItmMVIHe3Tank01",
+        "strActionGroup":  "Work",
+        "strTooltip":  "Uninstalls item.",
+        "strInteractionTemplate":  "ACTUninstallTEMP",
+        "CTThem":  "TIsMVIHe3Tank01Installed",
+        "aInputs":  [
+
+                    ],
+        "fTargetPointRange":  3.0,
+        "fDuration":  0.001,
+        "bSparks":  true,
+        "aToolCTsUse":  [
+                            "TIsToolMortorq"
+                        ],
+        "aLootCOs":  [
+                         "ItmMVIHe3Tank01Loose"
+                     ],
+        "strJobType":  "uninstall",
+        "strAllowLootCTsUs":  "CTWorkProgressHVAC",
+        "strAllowLootCTsThem":  "CONDUninstallProgressx5",
+        "strProgressStat":  "StatUninstallProgress",
+        "strCTThemMultCondTools":  "IsToolMortorq",
+        "strCTThemMultCondUs":  "StatInstallRateHVAC"
+    },
+    {
+        "strName":  "MVICooker01Install",
+        "strActionCO":  "ItmMVICooker01Loose",
+        "strActionGroup":  "Work",
+        "strTooltip":  "Installs the MVI Cooker.",
+        "strInteractionTemplate":  "ACTInstallTEMP",
+        "CTThem":  "TIsMVICooker01Uninstalled",
+        "aInputs":  [
+                        "TIsMVICooker01Uninstalled=1.0x1"
+                    ],
+        "fTargetPointRange":  2.0,
+        "fDuration":  0.001,
+        "bSparks":  true,
+        "aToolCTsUse":  [
+                            "TIsToolMortorq"
+                        ],
+        "aLootCOs":  [
+                         "ItmMVICooker01"
+                     ],
+        "strStartInstall":  "ItmMVICooker01",
+        "strBuildType":  "APPS",
+        "strJobType":  "install",
+        "strAllowLootCTsUs":  "CTWorkProgressAPPS",
+        "strAllowLootCTsThem":  "CONDInstallProgressx5",
+        "strProgressStat":  "StatInstallProgress",
+        "strCTThemMultCondTools":  "IsToolMortorq",
+        "strCTThemMultCondUs":  "StatInstallRateAPPS"
+    },
+    {
+        "strName":  "MVICooker01DmgInstall",
+        "strActionCO":  "ItmMVICooker01DmgLoose",
+        "strActionGroup":  "Work",
+        "strTooltip":  "Installs the damaged MVI Cooker.",
+        "strInteractionTemplate":  "ACTInstallTEMP",
+        "CTThem":  "TIsMVICooker01UninstalledDmg",
+        "aInputs":  [
+                        "TIsMVICooker01UninstalledDmg=1.0x1"
+                    ],
+        "fTargetPointRange":  2.0,
+        "fDuration":  0.001,
+        "bSparks":  true,
+        "aToolCTsUse":  [
+                            "TIsToolMortorq"
+                        ],
+        "aLootCOs":  [
+                         "ItmMVICooker01Dmg"
+                     ],
+        "strStartInstall":  "ItmMVICooker01Dmg",
+        "strBuildType":  "",
+        "strJobType":  "install",
+        "strAllowLootCTsUs":  "CTWorkProgressAPPS",
+        "strAllowLootCTsThem":  "CONDInstallProgressx5",
+        "strProgressStat":  "StatInstallProgress",
+        "strCTThemMultCondTools":  "IsToolMortorq",
+        "strCTThemMultCondUs":  "StatInstallRateAPPS"
+    },
+    {
+        "strName":  "MVICooker01Uninstall",
+        "strActionCO":  "ItmMVICooker01",
+        "strActionGroup":  "Work",
+        "strTooltip":  "Uninstalls the MVI Cooker.",
+        "strInteractionTemplate":  "ACTUninstallTEMP",
+        "CTThem":  "TIsMVICooker01Installed",
+        "aInputs":  [
+
+                    ],
+        "fTargetPointRange":  2.0,
+        "fDuration":  0.001,
+        "bSparks":  true,
+        "aToolCTsUse":  [
+                            "TIsToolMortorq"
+                        ],
+        "aLootCOs":  [
+                         "ItmMVICooker01Loose"
+                     ],
+        "strJobType":  "uninstall",
+        "strAllowLootCTsUs":  "CTWorkProgressAPPS",
+        "strAllowLootCTsThem":  "CONDUninstallProgressx5",
+        "strProgressStat":  "StatUninstallProgress",
+        "strCTThemMultCondTools":  "IsToolMortorq",
+        "strCTThemMultCondUs":  "StatInstallRateAPPS"
+    },
+    {
+        "strName":  "MVICooker01DmgUninstall",
+        "strActionCO":  "ItmMVICooker01Dmg",
+        "strActionGroup":  "Work",
+        "strTooltip":  "Uninstalls the damaged MVI Cooker.",
+        "strInteractionTemplate":  "ACTUninstallTEMP",
+        "CTThem":  "TIsMVICooker01InstalledDmg",
+        "aInputs":  [
+
+                    ],
+        "fTargetPointRange":  2.0,
+        "fDuration":  0.001,
+        "bSparks":  true,
+        "aToolCTsUse":  [
+                            "TIsToolMortorq"
+                        ],
+        "aLootCOs":  [
+                         "ItmMVICooker01DmgLoose"
+                     ],
+        "strJobType":  "uninstall",
+        "strAllowLootCTsUs":  "CTWorkProgressAPPS",
+        "strAllowLootCTsThem":  "CONDUninstallProgressx5",
+        "strProgressStat":  "StatUninstallProgress",
+        "strCTThemMultCondTools":  "IsToolMortorq",
+        "strCTThemMultCondUs":  "StatInstallRateAPPS"
+    },
+    {
+        "strName":  "MVICoffeeMachine01Install",
+        "strActionCO":  "ItmMVICoffeeMachine01Loose",
+        "strActionGroup":  "Work",
+        "strTooltip":  "Installs the MVI Coffee Machine.",
+        "strInteractionTemplate":  "ACTInstallTEMP",
+        "CTThem":  "TIsMVICoffeeMachine01Uninstalled",
+        "aInputs":  [
+                        "TIsMVICoffeeMachine01Uninstalled=1.0x1"
+                    ],
+        "fTargetPointRange":  2.0,
+        "fDuration":  0.001,
+        "bSparks":  true,
+        "aToolCTsUse":  [
+                            "TIsToolMortorq"
+                        ],
+        "aLootCOs":  [
+                         "ItmMVICoffeeMachine01"
+                     ],
+        "strStartInstall":  "ItmMVICoffeeMachine01",
+        "strBuildType":  "APPS",
+        "strJobType":  "install",
+        "strAllowLootCTsUs":  "CTWorkProgressAPPS",
+        "strAllowLootCTsThem":  "CONDInstallProgressx5",
+        "strProgressStat":  "StatInstallProgress",
+        "strCTThemMultCondTools":  "IsToolMortorq",
+        "strCTThemMultCondUs":  "StatInstallRateAPPS"
+    },
+    {
+        "strName":  "MVICoffeeMachine01DmgInstall",
+        "strActionCO":  "ItmMVICoffeeMachine01DmgLoose",
+        "strActionGroup":  "Work",
+        "strTooltip":  "Installs the damaged MVI Coffee Machine.",
+        "strInteractionTemplate":  "ACTInstallTEMP",
+        "CTThem":  "TIsMVICoffeeMachine01UninstalledDmg",
+        "aInputs":  [
+                        "TIsMVICoffeeMachine01UninstalledDmg=1.0x1"
+                    ],
+        "fTargetPointRange":  2.0,
+        "fDuration":  0.001,
+        "bSparks":  true,
+        "aToolCTsUse":  [
+                            "TIsToolMortorq"
+                        ],
+        "aLootCOs":  [
+                         "ItmMVICoffeeMachine01Dmg"
+                     ],
+        "strStartInstall":  "ItmMVICoffeeMachine01Dmg",
+        "strBuildType":  "",
+        "strJobType":  "install",
+        "strAllowLootCTsUs":  "CTWorkProgressAPPS",
+        "strAllowLootCTsThem":  "CONDInstallProgressx5",
+        "strProgressStat":  "StatInstallProgress",
+        "strCTThemMultCondTools":  "IsToolMortorq",
+        "strCTThemMultCondUs":  "StatInstallRateAPPS"
+    },
+    {
+        "strName":  "MVICoffeeMachine01Uninstall",
+        "strActionCO":  "ItmMVICoffeeMachine01",
+        "strActionGroup":  "Work",
+        "strTooltip":  "Uninstalls the MVI Coffee Machine.",
+        "strInteractionTemplate":  "ACTUninstallTEMP",
+        "CTThem":  "TIsMVICoffeeMachine01Installed",
+        "aInputs":  [],
+        "fTargetPointRange":  2.0,
+        "fDuration":  0.001,
+        "bSparks":  true,
+        "aToolCTsUse":  [
+                            "TIsToolMortorq"
+                        ],
+        "aLootCOs":  [
+                         "ItmMVICoffeeMachine01Loose"
+                     ],
+        "strJobType":  "uninstall",
+        "strAllowLootCTsUs":  "CTWorkProgressAPPS",
+        "strAllowLootCTsThem":  "CONDUninstallProgressx5",
+        "strProgressStat":  "StatUninstallProgress",
+        "strCTThemMultCondTools":  "IsToolMortorq",
+        "strCTThemMultCondUs":  "StatInstallRateAPPS"
+    },
+    {
+        "strName":  "MVICoffeeMachine01DmgUninstall",
+        "strActionCO":  "ItmMVICoffeeMachine01Dmg",
+        "strActionGroup":  "Work",
+        "strTooltip":  "Uninstalls the damaged MVI Coffee Machine.",
+        "strInteractionTemplate":  "ACTUninstallTEMP",
+        "CTThem":  "TIsMVICoffeeMachine01InstalledDmg",
+        "aInputs":  [],
+        "fTargetPointRange":  2.0,
+        "fDuration":  0.001,
+        "bSparks":  true,
+        "aToolCTsUse":  [
+                            "TIsToolMortorq"
+                        ],
+        "aLootCOs":  [
+                         "ItmMVICoffeeMachine01DmgLoose"
+                     ],
+        "strJobType":  "uninstall",
+        "strAllowLootCTsUs":  "CTWorkProgressAPPS",
+        "strAllowLootCTsThem":  "CONDUninstallProgressx5",
+        "strProgressStat":  "StatUninstallProgress",
+        "strCTThemMultCondTools":  "IsToolMortorq",
+        "strCTThemMultCondUs":  "StatInstallRateAPPS"
+    }
+]

@@ -1,0 +1,11 @@
+[
+    {
+        "strName":  "IsMVICig",
+        "strNameFriendly":  "MVI Cigarette",
+        "strColor":  "Neutral",
+        "strDesc":  "This object is an MVI-brand smokeless cigarette.",
+        "nDisplaySelf":  0,
+        "nDisplayOther":  0,
+        "bPersists":  true
+    }
+]

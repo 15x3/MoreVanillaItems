@@ -1,0 +1,15 @@
+[
+  {
+    "strName": "ChargerMVIUni",
+    "aInputPts": [
+      "PowerSource"
+    ],
+    "fAmount": 0.00000013,
+    "strIntPowerOn": "MSChargerMVIUniSwitchOnAllow",
+    "strIntPowerOff": "MSChargerMVIUniSwitchOffAllow",
+    "strShutDownCT": "TIsConnctedSignalledOff",
+    "strUsePowerCT": "TIsReadyUsePower",
+    "strRechargeCT": null,
+    "bAllowExtPower": true
+  }
+]

@@ -1,0 +1,161 @@
+[
+    {
+        "strName":  "ItmMVICoffeeMachine01",
+        "strNameShort":  "全自动咖啡机",
+        "strItemDef":  "ItmMVICoffeeMachine01",
+        "strNameFriendly":  "莫雷蒂 全自动咖啡机",
+        "strDesc":  "一个可以自动烹制咖啡的机器，类似于站点的咖啡机",
+        "strType":  "Item",
+        "aInteractions":  [
+                              "Inventory",
+                              "ACTBrewCoffee"
+                          ],
+        "aStartingConds":  [
+                               "IsMVICoffeeMachine01=1.0x1",
+                               "IsHiddenInv=1.0x1",
+                               "IsInstalled=1.0x1",
+                               "IsContainer=1.0x1",
+                               "IsPowered=1.0x1",
+                               "IsOversized=1.0x1.0",
+                               "IsSalvageValueHigh=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "StatBasePrice=1.0x11000.0",
+                               "StatDismantleProgressMax=1.0x240",
+                               "StatInstallProgressMax=1.0x300",
+                               "StatUninstallProgressMax=1.0x300",
+                               "StatMass=1.0x28.0",
+                               "StatDamageMax=1.0x15",
+                               "IsMechanical=1.0x1",
+                               "IsCategoryFurniture=1.0x1"
+                           ],
+        "strContainerCT":  "TIsFitContainerCoffeePouch",
+        "nContainerWidth":  1,
+        "nContainerHeight":  1,
+        "mapPoints":  [
+                          "use,0,-8",
+                          "PowerSource,0,8"
+                      ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTMechDestroy,StatDamageMax,1.0"
+                            ],
+        "mapGUIPropMaps":  null,
+        "strPortraitImg":  "ItmMVICoffeeMachine01",
+        "aTickers":  [
+                         "Power"
+                     ],
+        "jsonPI":  "MVICoffeeMachine01",
+        "strAudioEmitter":  "ItmToolGeneralSound"
+    },
+    {
+        "strName":  "ItmMVICoffeeMachine01Loose",
+        "strNameShort":  "全自动咖啡机",
+        "strItemDef":  "ItmMVICoffeeMachine01Loose",
+        "strNameFriendly":  "莫雷蒂 全自动咖啡机",
+        "strDesc":  "一个可以自动烹制咖啡的机器，类似于站点的咖啡机",
+        "strType":  "Item",
+        "aInteractions":  [
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsMVICoffeeMachine01=1.0x1",
+                               "IsOversized=1.0x1.0",
+                               "IsSalvageValueHigh=1.0x1.0",
+                               "IsSolid=1.0x1.0",
+                               "IsCumbersome=1.0x1.0",
+                               "StatBasePrice=1.0x11000.0",
+                               "StatDismantleProgressMax=1.0x240",
+                               "StatInstallProgressMax=1.0x300",
+                               "StatUninstallProgressMax=1.0x300",
+                               "StatMass=1.0x28.0",
+                               "StatDamageMax=1.0x15",
+                               "IsMechanical=1.0x1",
+                               "IsCategoryFurniture=1.0x1"
+                           ],
+        "mapPoints":  [
+                          "use,0,-8"
+                      ],
+        "mapSlotEffects":  [
+                               "drag",
+                               "Blank"
+                           ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTMechDestroy,StatDamageMax,1.0"
+                            ],
+        "strPortraitImg":  "ItmMVICoffeeMachine01Loose",
+        "jsonPI":  null
+    },
+    {
+        "strName":  "ItmMVICoffeeMachine01Dmg",
+        "strNameShort":  "全自动咖啡机",
+        "strItemDef":  "ItmMVICoffeeMachine01Dmg",
+        "strNameFriendly":  "莫雷蒂 全自动咖啡机",
+        "strDesc":  "一个可以自动烹制咖啡的机器，类似于站点的咖啡机",
+        "strType":  "Item",
+        "aInteractions":  [],
+        "aStartingConds":  [
+                               "IsDamaged=1.0x1",
+                               "IsMVICoffeeMachine01=1.0x1",
+                               "IsHiddenInv=1.0x1",
+                               "IsInstalled=1.0x1",
+                               "IsSolid=1.0x1.0",
+                               "StatBasePrice=1.0x1700.0",
+                               "StatDismantleProgressMax=1.0x40",
+                               "StatInstallProgressMax=1.0x300",
+                               "StatUninstallProgressMax=1.0x300",
+                               "StatRepairProgressMax=1.0x900",
+                               "StatMass=1.0x28.0",
+                               "StatDamageMax=1.0x45",
+                               "IsMechanical=1.0x1",
+                               "IsCategoryFurniture=1.0x1"
+                           ],
+        "mapPoints":  [
+                          "use,0,-8"
+                      ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTMechDestroy,StatDamageMax,1.0"
+                            ],
+        "mapGUIPropMaps":  null,
+        "strPortraitImg":  "ItmMVICoffeeMachine01Dmg",
+        "jsonPI":  null
+    },
+    {
+        "strName":  "ItmMVICoffeeMachine01DmgLoose",
+        "strNameShort":  "全自动咖啡机",
+        "strItemDef":  "ItmMVICoffeeMachine01DmgLoose",
+        "strNameFriendly":  "莫雷蒂 全自动咖啡机",
+        "strDesc":  "一个可以自动烹制咖啡的机器，类似于站点的咖啡机",
+        "strType":  "Item",
+        "aInteractions":  [
+                              "DropItem",
+                              "PickupItem"
+                          ],
+        "aStartingConds":  [
+                               "IsDamaged=1.0x1",
+                               "IsMVICoffeeMachine01=1.0x1",
+                               "IsSolid=1.0x1.0",
+                               "IsCumbersome=1.0x1.0",
+                               "StatBasePrice=1.0x1700.0",
+                               "StatDismantleProgressMax=1.0x40",
+                               "StatInstallProgressMax=1.0x300",
+                               "StatUninstallProgressMax=1.0x300",
+                               "StatRepairProgressMax=1.0x900",
+                               "StatMass=1.0x28.0",
+                               "StatDamageMax=1.0x45",
+                               "IsMechanical=1.0x1",
+                               "IsCategoryFurniture=1.0x1"
+                           ],
+        "mapPoints":  [
+                          "use,0,-8"
+                      ],
+        "mapSlotEffects":  [
+                               "drag",
+                               "Blank"
+                           ],
+        "aUpdateCommands":  [
+                                "Destructable,StatDamage,ACTMechDestroy,StatDamageMax,1.0"
+                            ],
+        "strPortraitImg":  "ItmMVICoffeeMachine01DmgLoose",
+        "jsonPI":  null
+    }
+]

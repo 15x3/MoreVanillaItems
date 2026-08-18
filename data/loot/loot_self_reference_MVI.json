@@ -1,0 +1,338 @@
+[
+  {
+    "strName": "ItmMVIGlowStick01On",
+    "aCOs": [
+      "ItmMVIGlowStick01On=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVICooker01",
+    "aCOs": [
+      "ItmMVICooker01=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVICooker01Loose",
+    "aCOs": [
+      "ItmMVICooker01Loose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVICooker01Dmg",
+    "aCOs": [
+      "ItmMVICooker01Dmg=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVICooker01DmgLoose",
+    "aCOs": [
+      "ItmMVICooker01DmgLoose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVICoffeeMachine01",
+    "aCOs": [
+      "ItmMVICoffeeMachine01=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVICoffeeMachine01Loose",
+    "aCOs": [
+      "ItmMVICoffeeMachine01Loose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVICoffeeMachine01Dmg",
+    "aCOs": [
+      "ItmMVICoffeeMachine01Dmg=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVICoffeeMachine01DmgLoose",
+    "aCOs": [
+      "ItmMVICoffeeMachine01DmgLoose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVIEnergyDrink",
+    "aCOs": [
+      "ItmMVIEnergyDrink=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVIBackpack01",
+    "aCOs": [
+      "ItmMVIBackpack01=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVIVent01",
+    "aCOs": [
+      "ItmMVIVent01=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVIVent01Off",
+    "aCOs": [
+      "ItmMVIVent01Off=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVIVent01Open",
+    "aCOs": [
+      "ItmMVIVent01Open=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVIVent01Loose",
+    "aCOs": [
+      "ItmMVIVent01Loose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVILamp01",
+    "aCOs": [
+      "ItmMVILamp01=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVILamp01On",
+    "aCOs": [
+      "ItmMVILamp01On=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVICig01",
+    "aCOs": [
+      "ItmMVICig01=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVICig01Lit",
+    "aCOs": [
+      "ItmMVICig01Lit=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVICigBox01",
+    "aCOs": [
+      "ItmMVICigBox01=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVIShower01",
+    "aCOs": [
+      "ItmMVIShower01=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVIShower01Loose",
+    "aCOs": [
+      "ItmMVIShower01Loose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVIPDA01",
+    "aCOs": [
+      "ItmMVIPDA01=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVIPDA01Dmg",
+    "aCOs": [
+      "ItmMVIPDA01Dmg=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "PocketPDACarts01MVI",
+    "aCOs": [
+      "PocketPDACarts01MVI=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVIRCS01",
+    "aCOs": [
+      "ItmMVIRCS01=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVIRCS01Off",
+    "aCOs": [
+      "ItmMVIRCS01Off=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVIRCS01Loose",
+    "aCOs": [
+      "ItmMVIRCS01Loose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVIRCS01Dmg",
+    "aCOs": [
+      "ItmMVIRCS01Dmg=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmMVIRCS01DmgLoose",
+    "aCOs": [
+      "ItmMVIRCS01DmgLoose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "OutfitMVIHeavyEVA",
+    "aCOs": [
+      "OutfitMVIHeavyEVA=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "OutfitMVIHeavyEVAOff",
+    "aCOs": [
+      "OutfitMVIHeavyEVAOff=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "OutfitMVIHeavyEVADmg",
+    "aCOs": [
+      "OutfitMVIHeavyEVADmg=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "OutfitMVICargoEVA",
+    "aCOs": [
+      "OutfitMVICargoEVA=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "OutfitMVICargoEVAOff",
+    "aCOs": [
+      "OutfitMVICargoEVAOff=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "OutfitMVICargoEVADmg",
+    "aCOs": [
+      "OutfitMVICargoEVADmg=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "PocketMVICargoHold",
+    "aCOs": [
+      "PocketMVICargoHold=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmChargerMVIUni",
+    "aCOs": [
+      "ItmChargerMVIUni=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmChargerMVIUniOff",
+    "aCOs": [
+      "ItmChargerMVIUniOff=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmChargerMVIUniOffLoose",
+    "aCOs": [
+      "ItmChargerMVIUniOffLoose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmChargerMVIUniDmg",
+    "aCOs": [
+      "ItmChargerMVIUniDmg=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  },
+  {
+    "strName": "ItmChargerMVIUniDmgLoose",
+    "aCOs": [
+      "ItmChargerMVIUniDmgLoose=1.0x1"
+    ],
+    "aLoots": [],
+    "strType": "item"
+  }
+]

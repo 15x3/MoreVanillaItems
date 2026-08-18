@@ -1,0 +1,52 @@
+[
+    {
+        "strName":  "ItmMVIShower01",
+        "strImg":  "ItmMVIShower01",
+        "strImgNorm":  "ItmMVIShower01n",
+        "strImgDamaged":  "",
+        "strDmgColor":  "DamageTintNone",
+        "fZScale":  0.75,
+        "nCols":  2,
+        "aSocketAdds":  [
+                            "TILFixtureAdds", "TILFixtureAdds",
+                            "TILFixtureAdds", "TILFixtureAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank", "Blank", "Blank", "Blank",
+                               "Blank", "TILObstruction", "TILObstruction", "Blank",
+                               "Blank", "TILObstruction", "TILObstruction", "Blank",
+                               "Blank", "Blank", "Blank", "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank", "Blank", "Blank", "Blank",
+                            "Blank", "TILFloor", "TILFloor", "Blank",
+                            "Blank", "TILFloor", "TILFloor", "Blank",
+                            "Blank", "Blank", "Blank", "Blank"
+                        ]
+    },
+    {
+        "strName":  "ItmMVIShower01Loose",
+        "strImg":  "ItmMVIShower01Loose",
+        "strImgNorm":  "ItmMVIShower01Loosen",
+        "strImgDamaged":  "",
+        "strDmgColor":  "DamageTintNone",
+        "fZScale":  0.5,
+        "nCols":  2,
+        "aSocketAdds":  [
+                            "TILItemAdds", "TILItemAdds",
+                            "TILItemAdds", "TILItemAdds"
+                        ],
+        "aSocketForbids":  [
+                               "Blank", "Blank", "Blank", "Blank",
+                               "Blank", "TILItemForbids", "TILItemForbids", "Blank",
+                               "Blank", "TILItemForbids", "TILItemForbids", "Blank",
+                               "Blank", "Blank", "Blank", "Blank"
+                           ],
+        "aSocketReqs":  [
+                            "Blank", "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank", "Blank",
+                            "Blank", "Blank", "Blank", "Blank"
+                        ]
+    }
+]

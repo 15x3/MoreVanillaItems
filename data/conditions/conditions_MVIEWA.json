@@ -1,0 +1,20 @@
+[
+    {
+        "strName":  "IsMVIHeavyEVA",
+        "strNameFriendly":  "MVI 重装EVA服",
+        "strColor":  "Neutral",
+        "strDesc":  "This object is an MVI heavy EVA suit with doubled durability but reduced mobility.",
+        "nDisplaySelf":  0,
+        "nDisplayOther":  0,
+        "bPersists":  true
+    },
+    {
+        "strName":  "IsMVICargoEVA",
+        "strNameFriendly":  "MVI 载货EVA服",
+        "strColor":  "Neutral",
+        "strDesc":  "This object is an MVI cargo EVA suit with an expanded 3x4 carry pocket.",
+        "nDisplaySelf":  0,
+        "nDisplayOther":  0,
+        "bPersists":  true
+    }
+]

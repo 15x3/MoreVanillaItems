@@ -1,0 +1,308 @@
+[
+  {
+    "strName": "MVIRCS01OffInstall",
+    "strActionCO": "ItmMVIRCS01Loose",
+    "strActionGroup": "Work",
+    "strTooltip": "安装 MVI 强化型RCS推进器组件。",
+    "strInteractionTemplate": "ACTInstallTEMP",
+    "CTThem": "TIsMVIRCS01Uninstalled",
+    "aInputs": [
+      "TIsMVIRCS01Uninstalled=1.0x1"
+    ],
+    "fTargetPointRange": 3.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmMVIRCS01Off"
+    ],
+    "strStartInstall": "ItmMVIRCS01Off",
+    "strBuildType": "CTRL",
+    "strJobType": "install",
+    "strAllowLootCTsUs": "CTWorkProgressCTRL",
+    "strAllowLootCTsThem": "CONDInstallProgressx5",
+    "strProgressStat": "StatInstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateCTRL"
+  },
+  {
+    "strName": "MVIRCS01DmgInstall",
+    "strActionCO": "ItmMVIRCS01DmgLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "安装受损的 MVI 强化型RCS推进器组件。",
+    "strInteractionTemplate": "ACTInstallTEMP",
+    "CTThem": "TIsMVIRCS01UninstalledDmg",
+    "aInputs": [
+      "TIsMVIRCS01UninstalledDmg=1.0x1"
+    ],
+    "fTargetPointRange": 3.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmMVIRCS01Dmg"
+    ],
+    "strStartInstall": "ItmMVIRCS01Dmg",
+    "strBuildType": "",
+    "strJobType": "install",
+    "strAllowLootCTsUs": "CTWorkProgressCTRL",
+    "strAllowLootCTsThem": "CONDInstallProgressx5",
+    "strProgressStat": "StatInstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateCTRL"
+  },
+  {
+    "strName": "MVIRCS01OffUninstall",
+    "strActionCO": "ItmMVIRCS01Off",
+    "strActionGroup": "Work",
+    "strTooltip": "卸载 MVI 强化型RCS推进器组件。",
+    "strInteractionTemplate": "ACTUninstallTEMP",
+    "CTThem": "TIsMVIRCS01InstalledOff",
+    "aInputs": [],
+    "fTargetPointRange": 3.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmMVIRCS01Loose"
+    ],
+    "strJobType": "uninstall",
+    "strAllowLootCTsUs": "CTWorkProgressCTRL",
+    "strAllowLootCTsThem": "CONDUninstallProgressx5",
+    "strProgressStat": "StatUninstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateCTRL"
+  },
+  {
+    "strName": "MVIRCS01Uninstall",
+    "strActionCO": "ItmMVIRCS01",
+    "strActionGroup": "Work",
+    "strTooltip": "卸载 MVI 强化型RCS推进器组件。",
+    "strInteractionTemplate": "ACTUninstallTEMP",
+    "CTThem": "TIsMVIRCS01Installed",
+    "aInputs": [],
+    "fTargetPointRange": 3.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmMVIRCS01Loose"
+    ],
+    "strJobType": "uninstall",
+    "strAllowLootCTsUs": "CTWorkProgressCTRL",
+    "strAllowLootCTsThem": "CONDUninstallProgressx5",
+    "strProgressStat": "StatUninstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateCTRL"
+  },
+  {
+    "strName": "MVIRCS01DmgUninstall",
+    "strActionCO": "ItmMVIRCS01Dmg",
+    "strActionGroup": "Work",
+    "strTooltip": "卸载受损的 MVI 强化型RCS推进器组件。",
+    "strInteractionTemplate": "ACTUninstallTEMP",
+    "CTThem": "TIsMVIRCS01InstalledDmg",
+    "aInputs": [],
+    "fTargetPointRange": 3.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmMVIRCS01DmgLoose"
+    ],
+    "strJobType": "uninstall",
+    "strAllowLootCTsUs": "CTWorkProgressCTRL",
+    "strAllowLootCTsThem": "CONDUninstallProgressx5",
+    "strProgressStat": "StatUninstallProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateCTRL"
+  },
+  {
+    "strName": "MVIRCS01DmgRepair",
+    "strActionCO": "ItmMVIRCS01Dmg",
+    "strActionGroup": "Work",
+    "strTooltip": "修复 MVI 强化型RCS推进器组件。",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsRepairableNotContained",
+    "aInputs": [
+      "TIsMotor=1.0x1",
+      "TIsPartsMechSmall=1.0x3",
+      "TIsScrapAluminum=1.0x1",
+      "TIsScrapCarbonFiber=1.0x1"
+    ],
+    "fTargetPointRange": 3.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmMVIRCS01"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressCTRL",
+    "strAllowLootCTsThem": "CONDRepairProgressx5",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateCTRL"
+  },
+  {
+    "strName": "MVIRCS01DmgLooseRepair",
+    "strActionCO": "ItmMVIRCS01DmgLoose",
+    "strActionGroup": "Work",
+    "strTooltip": "修复未安装的 MVI 强化型RCS推进器组件。",
+    "strInteractionTemplate": "ACTRepairTEMP",
+    "CTThem": "TIsRepairableNotContained",
+    "aInputs": [
+      "TIsMotor=1.0x1",
+      "TIsPartsMechSmall=1.0x3",
+      "TIsScrapAluminum=1.0x1",
+      "TIsScrapCarbonFiber=1.0x1"
+    ],
+    "fTargetPointRange": 3.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "aLootCOs": [
+      "ItmMVIRCS01Loose"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressCTRL",
+    "strAllowLootCTsThem": "CONDRepairProgressx5",
+    "strProgressStat": "StatRepairProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateCTRL"
+  },
+  {
+    "strName": "MVIRCS01OffUndamage",
+    "strActionCO": "ItmMVIRCS01Off",
+    "strActionGroup": "Work",
+    "strTooltip": "维护 MVI 强化型RCS推进器组件。",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 3.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmMVIRCS01Off"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressCTRL",
+    "strAllowLootCTsThem": "CONDUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateCTRL"
+  },
+  {
+    "strName": "MVIRCS01Undamage",
+    "strActionCO": "ItmMVIRCS01",
+    "strActionGroup": "Work",
+    "strTooltip": "维护 MVI 强化型RCS推进器组件。",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 3.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmMVIRCS01"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressCTRL",
+    "strAllowLootCTsThem": "CONDUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateCTRL"
+  },
+  {
+    "strName": "MVIRCS01LooseUndamage",
+    "strActionCO": "ItmMVIRCS01Loose",
+    "strActionGroup": "Work",
+    "strTooltip": "维护未安装的 MVI 强化型RCS推进器组件。",
+    "strInteractionTemplate": "ACTUndamageTEMP",
+    "CTThem": "TIsUndamageableNotContained",
+    "aInputs": [],
+    "fTargetPointRange": 3.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq"
+    ],
+    "aLootCOs": [
+      "ItmMVIRCS01Loose"
+    ],
+    "strJobType": "repair",
+    "strAllowLootCTsUs": "CTWorkProgressCTRL",
+    "strAllowLootCTsThem": "CONDUndamageProgress",
+    "strProgressStat": "StatDamage",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateCTRL"
+  },
+  {
+    "strName": "MVIRCS01OffDismantle",
+    "strActionCO": "ItmMVIRCS01Off",
+    "strActionGroup": "Work",
+    "strTooltip": "拆解 MVI 强化型RCS推进器组件（不可逆）。",
+    "strInteractionTemplate": "ACTDismantleTEMP",
+    "CTThem": "TCanBeDismantled",
+    "aInputs": [],
+    "fTargetPointRange": 3.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "strLootOut": "ItmThrusterDismantle",
+    "strJobType": "dismantle",
+    "strAllowLootCTsUs": "CTWorkProgressCTRL",
+    "strAllowLootCTsThem": "CONDDismantleProgress",
+    "strProgressStat": "StatDismantleProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateCTRL"
+  },
+  {
+    "strName": "MVIRCS01LooseDismantle",
+    "strActionCO": "ItmMVIRCS01Loose",
+    "strActionGroup": "Work",
+    "strTooltip": "拆解 MVI 强化型RCS推进器组件（不可逆）。",
+    "strInteractionTemplate": "ACTDismantleTEMP",
+    "CTThem": "TCanBeDismantled",
+    "aInputs": [],
+    "fTargetPointRange": 3.0,
+    "fDuration": 0.001,
+    "bSparks": true,
+    "aToolCTsUse": [
+      "TIsToolMortorq",
+      "TIsToolSoldering"
+    ],
+    "strLootOut": "ItmThrusterDismantle",
+    "strJobType": "dismantle",
+    "strAllowLootCTsUs": "CTWorkProgressCTRL",
+    "strAllowLootCTsThem": "CONDDismantleProgress",
+    "strProgressStat": "StatDismantleProgress",
+    "strCTThemMultCondTools": "IsToolMortorq",
+    "strCTThemMultCondUs": "StatInstallRateCTRL"
+  }
+]
